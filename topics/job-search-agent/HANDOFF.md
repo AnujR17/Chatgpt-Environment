@@ -2,7 +2,7 @@
 
 Updated 29 November 2026. Continue in the existing checkout on branch `topic/job-search-agent`. The latest release is recorded immediately below; older sections retain historical snapshots.
 
-## 29 November independent research — publication pending
+## 29 November independent research — published
 
 Four new held cards: Swaniki remote India UI/UX internship (paid amount unknown, one-month probation plus six months, mandatory Swapiki project-audio screening); Cityfurnish YC internship (original23December2025, current inventory, INR monthly header versus USD annual metadata conflict); Arham Surat0–1year full-time UI/UX employment (Gujarat applicants, salary/student terms unknown); Saasta Salem0–1year trainee (indexed full-time/Internship tag conflict, official index lacks exact role). No new verified stipend match. Five company profiles include physical-only Humanising awareness, not a UX internship.
 
@@ -10,7 +10,7 @@ Four new held cards: Swaniki remote India UI/UX internship (paid amount unknown,
 
 111 planned+24 adaptive queries executed,135 total;independent tracks,discovery first,social originals15–29November.36of54coverage checked. Accounting PASS600 supplied matches/389 unresolved including noise;public ledger347 entries/135 unresolved. Query/audit counts are not completeness or vacancy verification. Actual receipts outside Git at/workspace/job-refresh-nov29/. Supported exports regenerated;all178 prior roles and353 companies preserved,pay/date/requirements/source history unchanged. No UI,task,schedule,private-state,application ormessage change.
 
-Preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;legacy data fixture expects exactlytwo YC roles and fails on legitimate third Cityfurnish. Test source unchanged under data-only scope;isolated legacyYC validation and independent new-record checks PASS. Exact production publication/live QA pending. [Full report](app/public/data/collection-report.md).
+Preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;legacy data fixture expects exactlytwo YC roles and fails on legitimate third Cityfurnish. Test source unchanged under data-only scope;isolated legacyYC validation and independent new-record checks PASS. Production READY on exact data commit `e8a0ff6c3a76109e3f10902879f01e7de48b04cf`, deployment `dpl_B7Du1mXL8Paz7GTheWm5Cyd9iz2x`, verified29November on the existing project/account/topic branch and live alias. All ten public feed/export/watchlist/plan/ledger files HTTP200 and byte-identical to that commit. Live320/390/1440 role categories, keyboard/filters, original annual units, archives and synthetic saved applications/blacklist/notes preservation PASS; no runtime errors or submissions. Sources view overflow observed (scroll width928px at320/390 and1644px at1440);Discover layouts fit. No UI changes. Protection/project settings unchanged;default authenticated scope,no teamId;one explicit production deploy. This publication-proof documentation commit changes no feeds and needs no redeploy. The public collection report is the pre-deployment research snapshot;this paragraph records completed publication. Full npm test remains limited by the legacy two-YC fixture described above. [Full report](app/public/data/collection-report.md).
 
 ## 28 November targeted boAt / Tech Mahindra follow-up — published
 

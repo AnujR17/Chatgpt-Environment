@@ -2,13 +2,13 @@
 
 Live board: https://chatgpt-environment.vercel.app
 
-Production is READY from `topic/job-search-agent` follow-up data commit `d43693da913904d17de12dfc260471766f1be6cf`. Verified 28 November 2026: 178 retained/140 active-held/38 archived roles, 112 internships/28 junior-fresher, 353 companies and54 coverage records. Ten live data/export files byte-identical; live desktop/mobile saved-progress tests pass. Protection unchanged; assistant remains removed.
+Production is READY from `topic/job-search-agent` data commit `e8a0ff6c3a76109e3f10902879f01e7de48b04cf`. Verified29November2026:182 retained/144 active-held/38 archived roles,114 internships/30 junior-fresher,358 companies and54 coverage rows. Ten live data/export files byte-identical;live desktop/mobile category and synthetic saved-progress checks pass. Four new held roles;no new verified stipend match. Protection unchanged;assistant remains removed.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
 
-## 29 November independent research — publication pending
+## 29 November independent research — published
 
 Four new held cards: Swaniki remote India UI/UX internship (paid amount unknown, one-month probation plus six months, mandatory Swapiki project-audio screening); Cityfurnish YC internship (original23December2025, current inventory, INR monthly header versus USD annual metadata conflict); Arham Surat0–1year full-time UI/UX employment (Gujarat applicants, salary/student terms unknown); Saasta Salem0–1year trainee (indexed full-time/Internship tag conflict, official index lacks exact role). No new verified stipend match. Five company profiles include physical-only Humanising awareness, not a UX internship.
 
@@ -16,7 +16,7 @@ Four new held cards: Swaniki remote India UI/UX internship (paid amount unknown,
 
 111 planned+24 adaptive queries executed,135 total;independent tracks,discovery first,social originals15–29November.36of54coverage checked. Accounting PASS600 supplied matches/389 unresolved including noise;public ledger347 entries/135 unresolved. Query/audit counts are not completeness or vacancy verification. Actual receipts outside Git at/workspace/job-refresh-nov29/. Supported exports regenerated;all178 prior roles and353 companies preserved,pay/date/requirements/source history unchanged. No UI,task,schedule,private-state,application ormessage change.
 
-Preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;legacy data fixture expects exactlytwo YC roles and fails on legitimate third Cityfurnish. Test source unchanged under data-only scope;isolated legacyYC validation and independent new-record checks PASS. Exact production publication/live QA pending. [Full report](public/data/collection-report.md).
+Preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;legacy data fixture expects exactlytwo YC roles and fails on legitimate third Cityfurnish. Test source unchanged under data-only scope;isolated legacyYC validation and independent new-record checks PASS. Production READY on exact data commit `e8a0ff6c3a76109e3f10902879f01e7de48b04cf`, deployment `dpl_B7Du1mXL8Paz7GTheWm5Cyd9iz2x`, verified29November on the existing project/account/topic branch and live alias. All ten public feed/export/watchlist/plan/ledger files HTTP200 and byte-identical to that commit. Live320/390/1440 role categories, keyboard/filters, original annual units, archives and synthetic saved applications/blacklist/notes preservation PASS; no runtime errors or submissions. Sources view overflow observed (scroll width928px at320/390 and1644px at1440);Discover layouts fit. No UI changes. Protection/project settings unchanged;default authenticated scope,no teamId;one explicit production deploy. This publication-proof documentation commit changes no feeds and needs no redeploy. The public collection report is the pre-deployment research snapshot;this paragraph records completed publication. Full npm test remains limited by the legacy two-YC fixture described above. [Full report](public/data/collection-report.md).
 
 ## 28 November targeted boAt / Tech Mahindra follow-up — published
 
