@@ -8,6 +8,16 @@ Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The p
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
 
+## 29 November independent research — publication pending
+
+Four new held cards: Swaniki remote India UI/UX internship (paid amount unknown, one-month probation plus six months, mandatory Swapiki project-audio screening); Cityfurnish YC internship (original23December2025, current inventory, INR monthly header versus USD annual metadata conflict); Arham Surat0–1year full-time UI/UX employment (Gujarat applicants, salary/student terms unknown); Saasta Salem0–1year trainee (indexed full-time/Internship tag conflict, official index lacks exact role). No new verified stipend match. Five company profiles include physical-only Humanising awareness, not a UX internship.
+
+182 retained/144 active-held/38 archived;114 internships/30 junior;358 companies,5808 sources,54 coverage rows,1011 requirements.139 retained primary attempts:108 responses including shells,22 restricted,nine missing;no new confirmed closure. All49 pending URLs retried,next30November. boAt25November held original rechecked/form401;Snapdeal/Brahmaverse/TechMahindra history and access/experience limits preserved. No fresh intake inferred from mirrors or generic careers pages.
+
+111 planned+24 adaptive queries executed,135 total;independent tracks,discovery first,social originals15–29November.36of54coverage checked. Accounting PASS600 supplied matches/389 unresolved including noise;public ledger347 entries/135 unresolved. Query/audit counts are not completeness or vacancy verification. Actual receipts outside Git at/workspace/job-refresh-nov29/. Supported exports regenerated;all178 prior roles and353 companies preserved,pay/date/requirements/source history unchanged. No UI,task,schedule,private-state,application ormessage change.
+
+Preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;legacy data fixture expects exactlytwo YC roles and fails on legitimate third Cityfurnish. Test source unchanged under data-only scope;isolated legacyYC validation and independent new-record checks PASS. Exact production publication/live QA pending. [Full report](public/data/collection-report.md).
+
 ## 28 November targeted boAt / Tech Mahindra follow-up — published
 
 The earlier published sweep omitted these employer dispositions. Normal public author-profile follow-through exposed boAt's25November post7531279582461673472 while a cached research profile showed only its older25September internship post. Added one held Visual/UIUX internship card: verified original publication25November08:56:16.866UTC;location,pay,duration/student terms unknown;exact published Googleform401. Full-time design positions are stated in the same post,but junior experience eligibility is not;no extra junior vacancy invented. Gurugram in other adverts does not establish this post location or extend the named NCR exception.

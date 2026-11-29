@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-11-28",
+  "researchedAt": "2026-11-29",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -28303,17 +28303,380 @@
         "note": "No message sent;current intake unconfirmed"
       },
       "notes": "Public research only;private application stages,preferences and assessments remain browser-local."
+    },
+    {
+      "id": "swaniki",
+      "name": "Swaniki Technologies",
+      "company": "Swaniki Technologies",
+      "companyType": "Services team",
+      "sector": "SaaS products,AI automation andclient platforms;UI/UX internship",
+      "focus": "SaaS products,AI automation andclient platforms;UI/UX internship",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based onsource-backed design scope/location;not hiring probability,verified applicant fit orworkplace endorsement.",
+      "careersUrl": "https://swaniki.com/careers",
+      "locationNote": "Remote India;3–8 hours/day flexible;one-month probation followed by six-month internship",
+      "openingStatus": "UI/UX Design Intern — remote, part time;pay,current cohort andemployment eligibility need confirmation.",
+      "currentOpeningVerified": true,
+      "payNote": "No role-specific numerical currentpay orreliable design-intern benchmark established. Do not infer fromother-role pay.",
+      "payConfidence": "Unconfirmed;source limits explicit",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
+      "researchedAt": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://swaniki.com/careers",
+          "label": "29November public role research",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Normal official careers page and research extract advertise a distinct UI/UX Design Intern:remote,part-time,3–8hours/day,one-month probation followed by six-month paid internship. UI/UX role has no numerical salary in its visible body or role-specific JobPosting schema. The INR3–15k/month range belongs to Full-Stack Developer Intern,not UI/UX;no cross-role salary inference. UI/UX schema explicitly limits applicants toIndia;validThrough31December2027 is metadata,not a verified cohort or original posting date. Figma,prototypes,SaaS interfaces anddesign tokens. Applicants must create a Swapiki profile andrecord at least two project audios per FAQ;no profile/account/recording created. Careers Apply button opens the public on-page process;no separate exact application URL is published. Probation pay,no-fee terms,monthly minimum,current student cohort andwhether total commitment can fit six months need confirmation."
+        }
+      ],
+      "roles": [
+        {
+          "id": "careers-swaniki-uiux-design-intern-requirements",
+          "title": "UI/UX Design Intern — remote, part time",
+          "seniority": "Internship;current terms unresolved",
+          "url": "https://swaniki.com/careers",
+          "location": "Remote India;3–8 hours/day flexible;one-month probation followed by six-month internship",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Normal official careers page and research extract advertise a distinct UI/UX Design Intern:remote,part-time,3–8hours/day,one-month probation followed by six-month paid internship. UI/UX role has no numerical salary in its visible body or role-specific JobPosting schema. The INR3–15k/month range belongs to Full-Stack Developer Intern,not UI/UX;no cross-role salary inference. UI/UX schema explicitly limits applicants toIndia;validThrough31December2027 is metadata,not a verified cohort or original posting date. Figma,prototypes,SaaS interfaces anddesign tokens. Applicants must create a Swapiki profile andrecord at least two project audios per FAQ;no profile/account/recording created. Careers Apply button opens the public on-page process;no separate exact application URL is published. Probation pay,no-fee terms,monthly minimum,current student cohort andwhether total commitment can fit six months need confirmation.",
+          "requirements": [
+            {
+              "id": "c866b355a677",
+              "text": "Figma layouts,components andinteractive prototypes",
+              "sourceUrl": "https://swaniki.com/careers"
+            },
+            {
+              "id": "d8aa3ed85b80",
+              "text": "Map user journeys;design responsive SaaS interfaces",
+              "sourceUrl": "https://swaniki.com/careers"
+            },
+            {
+              "id": "495d98960ea8",
+              "text": "Contribute reusable design tokens anddesign systems;explain choices anditerate",
+              "sourceUrl": "https://swaniki.com/careers"
+            },
+            {
+              "id": "2d3040b7f469",
+              "text": "Remote India,part-time3–8hours/day;one-month probation then six-month internship;amount unknown",
+              "sourceUrl": "https://swaniki.com/careers"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://swaniki.com/careers",
+        "kind": "Published careers/application route;no submission ormessage",
+        "sourceUrl": "https://swaniki.com/careers"
+      },
+      "notes": "UI/UX hasno numerical baseSalary. Full-stackINR3–15k/month andSeniorWordPress5–7LPA belong toother roles andarenot designintern pay. One-month probation then6months;Swapiki profile/two project audios requiredscreening,not evidence offees orworkplace culture."
+    },
+    {
+      "id": "arham-web-works",
+      "name": "Arham Web Works",
+      "company": "Arham Web Works",
+      "companyType": "Services team",
+      "sector": "Web/e-commerce agency;UI/UX product andresponsive webdesign",
+      "focus": "Web/e-commerce agency;UI/UX product andresponsive webdesign",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based onsource-backed design scope/location;not hiring probability,verified applicant fit orworkplace endorsement.",
+      "careersUrl": "https://arhamwebworks.com/career/",
+      "locationNote": "Surat,Gujarat;on-site;9am–6pm Monday–Friday;applicants must be fromGujarat",
+      "openingStatus": "UI/UX Designer — fresher to one year;pay,current cohort andemployment eligibility need confirmation.",
+      "currentOpeningVerified": true,
+      "payNote": "No role-specific numerical currentpay orreliable design-intern benchmark established. Do not infer fromother-role pay.",
+      "payConfidence": "Unconfirmed;source limits explicit",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
+      "researchedAt": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://arhamwebworks.com/career/ui-ux-designer/",
+          "label": "29November public role research",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Normal official current careers index lists one UI/UX Designer position,0–1years,Surat office. Exact published role confirms full-time,freshers withstrong portfolios welcome,9am–6pm Monday–Friday,andCandidates must be fromGujarat. Figma/XD/Sketch,user research,responsive UI,prototypes,usability,design systems,developer collaboration andAI-assisted concepts. HTML/CSS/front-end workflows andrelated bachelor degree preferred. Employment salary,joining andcurrent student full-time eligibility unstated. Public ApplyForThisJob form isonexactrole page;no submission. Original posting date unverified;check/discovery date isnot publication. Corporate self-described culture statements are not independent workplace evidence."
+        }
+      ],
+      "roles": [
+        {
+          "id": "careers-arham-web-works-uiux-designer-requirements",
+          "title": "UI/UX Designer — fresher to one year",
+          "seniority": "Junior/fresher;paid employment terms unresolved",
+          "url": "https://arhamwebworks.com/career/ui-ux-designer/",
+          "location": "Surat,Gujarat;on-site;9am–6pm Monday–Friday;applicants must be fromGujarat",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Normal official current careers index lists one UI/UX Designer position,0–1years,Surat office. Exact published role confirms full-time,freshers withstrong portfolios welcome,9am–6pm Monday–Friday,andCandidates must be fromGujarat. Figma/XD/Sketch,user research,responsive UI,prototypes,usability,design systems,developer collaboration andAI-assisted concepts. HTML/CSS/front-end workflows andrelated bachelor degree preferred. Employment salary,joining andcurrent student full-time eligibility unstated. Public ApplyForThisJob form isonexactrole page;no submission. Original posting date unverified;check/discovery date isnot publication. Corporate self-described culture statements are not independent workplace evidence.",
+          "requirements": [
+            {
+              "id": "1fa37b1a4bfa",
+              "text": "0–1years;freshers withstrong portfolio welcome",
+              "sourceUrl": "https://arhamwebworks.com/career/ui-ux-designer/"
+            },
+            {
+              "id": "e2d17919a7a9",
+              "text": "Applicants must be fromGujarat;Surat on-site,full-time9am–6pm Monday–Friday",
+              "sourceUrl": "https://arhamwebworks.com/career/ui-ux-designer/"
+            },
+            {
+              "id": "d38b9eff2053",
+              "text": "Figma,AdobeXD orSketch;research,wireframes,prototypes,responsive UI andusability",
+              "sourceUrl": "https://arhamwebworks.com/career/ui-ux-designer/"
+            },
+            {
+              "id": "0e115278f1fd",
+              "text": "Design systems,developer handoff andAI-assisted design tools",
+              "sourceUrl": "https://arhamwebworks.com/career/ui-ux-designer/"
+            },
+            {
+              "id": "981542ea4e96",
+              "text": "HTML/CSS/front-end workflows andrelated bachelor degree preferred",
+              "sourceUrl": "https://arhamwebworks.com/career/ui-ux-designer/"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://arhamwebworks.com/career/",
+        "kind": "Published careers/application route;no submission ormessage",
+        "sourceUrl": "https://arhamwebworks.com/career/"
+      }
+    },
+    {
+      "id": "saasta-software-services",
+      "name": "Saasta Software & Services",
+      "company": "Saasta Software & Services",
+      "companyType": "Services team",
+      "sector": "AI/SaaS andsoftware services;product engineering/UIUX trainee",
+      "focus": "AI/SaaS andsoftware services;product engineering/UIUX trainee",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based onsource-backed design scope/location;not hiring probability,verified applicant fit orworkplace endorsement.",
+      "careersUrl": "https://www.saastatech.com/careers",
+      "locationNote": "Salem,TamilNadu;mirror says on-site;exact work arrangement andcontract to confirm",
+      "openingStatus": "UI UX Designer Trainee — fresher employment terms to confirm;pay,current cohort andemployment eligibility need confirmation.",
+      "currentOpeningVerified": false,
+      "payNote": "No role-specific numerical currentpay orreliable design-intern benchmark established. Do not infer fromother-role pay.",
+      "payConfidence": "Unconfirmed;source limits explicit",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
+      "researchedAt": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainee-at-saasta-software-services-4495376188",
+          "label": "29November public role research",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Exact indexed employer LinkedIn4495376188 body asks0–1year,fresh graduates/strong1–2project portfolios,related bachelor degree,Figma,flows,personas,IA,design systems,responsive SaaS/AI interfaces anddeveloper handoff. EmploymenttypeFull-time conflicts withseniorityInternship tag;duration andpaid employment/intern contract unknown. Salary unstated;normal exact read restricted byrobots policy. Matching FirstHire shows28November2026 16:54IST asmirror date,on-site overview;notverified employer-original publication. Company Update links this advertised title;normal original companycareers listsfour engineering roles andzero internships,not exact UXtrainee. Absence fromthat genericindex doesnotproveclosure;cross-source intake conflict remains explicit. Official saastatech.com confirms services/Salem identity,not independent verification ofeachadvert. Older Jobs4453234065 retained separately inresearch;different ID/body wording doesnot prove an extra headcount orrenewed oldcohort."
+        },
+        {
+          "url": "https://www.saastatech.com/careers",
+          "label": "Official careers",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Four engineeringroles,zero internships;doesnot independentlylistUXtrainee,not closure proof."
+        }
+      ],
+      "roles": [
+        {
+          "id": "linkedin-saasta-uiux-designer-trainee-4495376188-requirements",
+          "title": "UI UX Designer Trainee — fresher employment terms to confirm",
+          "seniority": "Junior/fresher;paid employment terms unresolved",
+          "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainee-at-saasta-software-services-4495376188",
+          "location": "Salem,TamilNadu;mirror says on-site;exact work arrangement andcontract to confirm",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Exact indexed employer LinkedIn4495376188 body asks0–1year,fresh graduates/strong1–2project portfolios,related bachelor degree,Figma,flows,personas,IA,design systems,responsive SaaS/AI interfaces anddeveloper handoff. EmploymenttypeFull-time conflicts withseniorityInternship tag;duration andpaid employment/intern contract unknown. Salary unstated;normal exact read restricted byrobots policy. Matching FirstHire shows28November2026 16:54IST asmirror date,on-site overview;notverified employer-original publication. Company Update links this advertised title;normal original companycareers listsfour engineering roles andzero internships,not exact UXtrainee. Absence fromthat genericindex doesnotproveclosure;cross-source intake conflict remains explicit. Official saastatech.com confirms services/Salem identity,not independent verification ofeachadvert. Older Jobs4453234065 retained separately inresearch;different ID/body wording doesnot prove an extra headcount orrenewed oldcohort.",
+          "requirements": [
+            {
+              "id": "3ca44e8a8644",
+              "text": "0–1year;fresh graduates withstrong1–2UI/UX project portfolio",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainee-at-saasta-software-services-4495376188"
+            },
+            {
+              "id": "64707d8afdfd",
+              "text": "Related bachelor degree;Figma,wireframes,prototypes,user flows andinformation architecture",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainee-at-saasta-software-services-4495376188"
+            },
+            {
+              "id": "b672530a9ea0",
+              "text": "Design systems,responsive web/mobile,SaaS/AI dashboards anddeveloper handoff",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainee-at-saasta-software-services-4495376188"
+            },
+            {
+              "id": "22c2e216dc35",
+              "text": "Research,usability/accessibility andvisual fundamentals;HTML/CSS preferred",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainee-at-saasta-software-services-4495376188"
+            },
+            {
+              "id": "e23a8153d22f",
+              "text": "Full-time body;Internship seniority tag;paid contract andstudent eligibility unconfirmed",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-trainee-at-saasta-software-services-4495376188"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://www.saastatech.com/careers",
+        "kind": "Recruiting address explicitly published onofficial careers page;exactUXtrainee intake unconfirmed",
+        "sourceUrl": "https://www.saastatech.com/careers",
+        "email": "hr@saastatech.com"
+      }
+    },
+    {
+      "id": "cityfurnish",
+      "name": "Cityfurnish",
+      "company": "Cityfurnish",
+      "companyType": "Product company",
+      "sector": "Consumer furniture/appliance rental platform;digital UIUX product journeys",
+      "focus": "Consumer furniture/appliance rental platform;digital UIUX product journeys",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based onsource-backed design scope/location;not hiring probability,verified applicant fit orworkplace endorsement.",
+      "careersUrl": "https://www.ycombinator.com/companies/cityfurnish/jobs",
+      "locationNote": "Remote India listed alongsideGurugram;confirm fully remote arrangement andcurrent cohort",
+      "openingStatus": "UI/UX Design Intern — older listing, compensation conflict;pay,current cohort andemployment eligibility need confirmation.",
+      "currentOpeningVerified": false,
+      "payNote": "ConflictingINRmonthlyheader versusUSDannualmetadata;no verified current stipend.",
+      "payConfidence": "Unconfirmed;source limits explicit",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
+      "researchedAt": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern",
+          "label": "29November public role research",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Normal exact employer-managed YC role andcurrent Cityfurnish Jobs inventory both listUI/UXDesignIntern,Remote alongsideGurugram,Any schoolyear,students/recentDesign/HCI/CS graduates andacademic/professional portfolios. Original JobPosting datePosted23December2025,not a fresh2026 opening;current companyindex corroborates the retained advertisement,but eligible current cohort still needs confirmation. Visible exact role/current index showINR15–20k/month while exact structuredbaseSalary saysUSD15–20k/YEAR. Conflict retained;payMin/payMaxnull,payVerifiedfalse;no conversion orverified stipend match. Remote metadata explicitly applicantCountryIN;confirm fullyremoteIndia andno mandatoryGurugram office intake. No NCR exception inferred. Figma/XD/Sketch/Illustrator/Photoshop,flows,prototypes,user research,usability anddeveloper/marketing collaboration. YCApply requires account;no sign-in/profile/application performed."
+        }
+      ],
+      "roles": [
+        {
+          "id": "yc-cityfurnish-Lv5ZJGE-requirements",
+          "title": "UI/UX Design Intern — older listing, compensation conflict",
+          "seniority": "Internship;current terms unresolved",
+          "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern",
+          "location": "Remote India listed alongsideGurugram;confirm fully remote arrangement andcurrent cohort",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Normal exact employer-managed YC role andcurrent Cityfurnish Jobs inventory both listUI/UXDesignIntern,Remote alongsideGurugram,Any schoolyear,students/recentDesign/HCI/CS graduates andacademic/professional portfolios. Original JobPosting datePosted23December2025,not a fresh2026 opening;current companyindex corroborates the retained advertisement,but eligible current cohort still needs confirmation. Visible exact role/current index showINR15–20k/month while exact structuredbaseSalary saysUSD15–20k/YEAR. Conflict retained;payMin/payMaxnull,payVerifiedfalse;no conversion orverified stipend match. Remote metadata explicitly applicantCountryIN;confirm fullyremoteIndia andno mandatoryGurugram office intake. No NCR exception inferred. Figma/XD/Sketch/Illustrator/Photoshop,flows,prototypes,user research,usability anddeveloper/marketing collaboration. YCApply requires account;no sign-in/profile/application performed.",
+          "requirements": [
+            {
+              "id": "af94d38fdd60",
+              "text": "Students orrecent graduates inDesign,HCI,ComputerScience orrelated;Any schoolyear",
+              "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern"
+            },
+            {
+              "id": "f04c950c3009",
+              "text": "Portfolio ofacademic orprofessional designprojects preferred",
+              "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern"
+            },
+            {
+              "id": "bd37c1d7dead",
+              "text": "Figma,Sketch,XD,Illustrator orPhotoshop;flows,wireframes andprototypes",
+              "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern"
+            },
+            {
+              "id": "d72d9c81f3bd",
+              "text": "User research,usability,responsive design andcross-functional collaboration",
+              "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish/jobs/Lv5ZJGE-ui-ux-design-intern"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://www.ycombinator.com/companies/cityfurnish/jobs",
+        "kind": "Published careers/application route;no submission ormessage",
+        "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish/jobs"
+      }
+    },
+    {
+      "id": "humanising-design",
+      "name": "Humanising Design",
+      "company": "Humanising Design",
+      "companyType": "Design studio",
+      "sector": "Industrial/physical product design andmanufacturing enablement",
+      "focus": "Industrial/physical products;currentinternship explicitly notUI/UX",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Awareness ofresearch-led product studio;currentphysical roleisoutside digitalUXshortlist. Preference suggestion,not vacancy fit orhiring probability.",
+      "careersUrl": "https://www.humanisingdesign.com/careers",
+      "locationNote": "Hyderabad on-site forphysicalProductDesignIntern;no eligible digitalUXvacancy verified",
+      "openingStatus": "Official currentindustrial ProductDesignIntern isexplicitly notUI/UX;company awareness only.",
+      "currentOpeningVerified": false,
+      "payNote": "Currentphysicalintern pay unstated;no digitaldesign stipend inferred.",
+      "payConfidence": "Unknown",
+      "likelyRoles": [
+        "Industrial Product Designer",
+        "Product Design Intern"
+      ],
+      "likelyRolesEvidence": "Inferred future industrialrole families,not additional currentvacancies.",
+      "researchedAt": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://www.humanisingdesign.com/careers/product-design-intern",
+          "label": "Official exactrole",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Explicit industrial/physical role,notUIUX;no active UXcard inferred."
+        }
+      ],
+      "roles": [
+        {
+          "id": "humanising-physical-product-intern",
+          "title": "Product Design Intern — industrial/physical scope only",
+          "seniority": "Internship;not digitalUIUX",
+          "url": "https://www.humanisingdesign.com/careers/product-design-intern",
+          "location": "Hyderabad,on-site",
+          "checkedAt": "2026-11-29",
+          "evidenceStatus": "Official exact roleexplicitly saysnotUI/UX-focused;pay unknown;company-only awareness.",
+          "requirements": [
+            {
+              "id": "0f698eb9d7cf",
+              "text": "Industrial/physical product design;explicitly notUI/UX-focused",
+              "sourceUrl": "https://www.humanisingdesign.com/careers/product-design-intern"
+            },
+            {
+              "id": "5da1cb000f7f",
+              "text": "3Dmodels/renders,mechanisms,materials/manufacturing andphysicalprototypes",
+              "sourceUrl": "https://www.humanisingdesign.com/careers/product-design-intern"
+            },
+            {
+              "id": "606878b6d20f",
+              "text": "Research,conceptdevelopment andcollaboration withdesign/engineering teams",
+              "sourceUrl": "https://www.humanisingdesign.com/careers/product-design-intern"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://www.humanisingdesign.com/careers/product-design-intern",
+        "kind": "Published role/form route;no application",
+        "sourceUrl": "https://www.humanisingdesign.com/careers/product-design-intern"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-11-28",
+    "researchedAt": "2026-11-29",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 353,
+    "directoryCount": 358,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-11-28"
+    "lastResearchRefresh": "2026-11-29"
   }
 }
