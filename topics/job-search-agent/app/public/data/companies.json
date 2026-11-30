@@ -7427,7 +7427,7 @@
       "rationale": "Mobile applications and product design design team to research through published career routes; this is a suggested target, not a hiring probability.",
       "careersUrl": "https://energise.pro/",
       "locationNote": "Worldwide remote stated by board; Ukraine-based company. India accepted by board country/timezone restrictions.",
-      "openingStatus": "Board-verified junior UI/UX role; employer corroboration and pay pending",
+      "openingStatus": "Retained dated design advert archived from active recommendations after its listed deadline. No renewed eligible intake verified; no employer-wide closure inferred.",
       "notes": "Himalayas detail and documented public API both accessible; API per-job check returned200. Detail explicitly permits all countries and API has no country restrictions plus UTC+05:30. Original company site was opened but only ASO/User Acquisition roles were visible, so the UX vacancy is not corroborated on its site. Pay undisclosed. Board labels entry-level while body requires1–2 commercial years.",
       "payNote": "Current qualifying internship stipend not established. Salary evidence from old or board-only listings is not a current employer offer.",
       "likelyRoles": [
@@ -7436,7 +7436,7 @@
         "Interaction Designer"
       ],
       "likelyRolesEvidence": "Inferred role families; only the explicitly listed role records are observed advertisements.",
-      "researchedAt": "2026-10-24",
+      "researchedAt": "2026-11-30",
       "roles": [
         {
           "id": "himalayas-energise-pro-uiux-designer",
@@ -7477,8 +7477,9 @@
           ],
           "seniority": "Junior / experienced:1–2 commercial years",
           "location": "Worldwide remote; listing explicitly allows all countries",
-          "evidenceStatus": "Public role detail and per-job API 200; official site did not expose this role",
-          "notes": "Apply-before5November 2026; sign-in at board apply step; no stipend amount published."
+          "evidenceStatus": "Research archive: listed application deadline 2026-11-05 has passed. Previously recorded Himalayas deadline; current normal exact URL redirects to a generic missing-job route. This removes the dated advert from active recommendations; it does not claim the employer closed or filled a role. Reopen only a verified renewed eligible intake.",
+          "notes": "Apply-before5November 2026; sign-in at board apply step; no stipend amount published.",
+          "checkedAt": "2026-11-30"
         }
       ],
       "sources": [
@@ -7505,13 +7506,27 @@
           "label": "7 November retained evidence",
           "checkedAt": "2026-11-07",
           "evidenceStatus": "Normal exact source redirects to generic Himalayas/jobs. This does not reconfirm role availability or terms; no independent employer closure established, so preserve on_hold and source history."
+        },
+        {
+          "url": "https://himalayas.app/companies/energise-pro/jobs/ui-ux-designer",
+          "label": "Passed listed deadline recheck",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Research archive: listed application deadline 2026-11-05 has passed. Previously recorded Himalayas deadline; current normal exact URL redirects to a generic missing-job route. This removes the dated advert from active recommendations; it does not claim the employer closed or filled a role. Reopen only a verified renewed eligible intake."
         }
       ],
       "contact": {
         "url": "https://energise.pro/",
         "kind": "Published application/contact route; no recruiting email guessed"
       },
-      "personalFitStatus": "Unassessed; no applicant details in public research."
+      "personalFitStatus": "Unassessed; no applicant details in public research.",
+      "researchHistory": [
+        {
+          "checkedAt": "2026-11-30",
+          "openingStatus": "Board-verified junior UI/UX role; employer corroboration and pay pending",
+          "currentOpeningVerified": null
+        }
+      ],
+      "currentOpeningVerified": false
     },
     {
       "id": "gitlab",
@@ -10450,8 +10465,8 @@
               "sourceUrl": "https://suthartech.com/internships/ui-ux-design-intern"
             }
           ],
-          "checkedAt": "2026-11-05",
-          "evidenceStatus": "Fresh original and employer index retain remoteIndia,12weeks,December2026 and24November deadline. Stipend amount and cohort dates unconfirmed."
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Research archive: listed application deadline 2026-11-24 has passed. Previously recorded employer application deadline; current normal exact URL is404. This removes the dated advert from active recommendations; it does not claim the employer closed or filled a role. Reopen only a verified renewed eligible intake."
         }
       ],
       "sources": [
@@ -10496,6 +10511,12 @@
           "label": "19 November public research",
           "checkedAt": "2026-11-19",
           "evidenceStatus": "Normal exact employer advert retains remoteIndia12weeks, December2026 start and apply-by24November. Students/recent graduates accepted; paid status, numerical stipend, exact joining and legal employment terms unconfirmed."
+        },
+        {
+          "url": "https://suthartech.com/internships/ui-ux-design-intern",
+          "label": "Passed listed deadline recheck",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Research archive: listed application deadline 2026-11-24 has passed. Previously recorded employer application deadline; current normal exact URL is404. This removes the dated advert from active recommendations; it does not claim the employer closed or filled a role. Reopen only a verified renewed eligible intake."
         }
       ],
       "contact": {
@@ -10503,10 +10524,17 @@
         "kind": "Published careers/application route",
         "sourceUrl": "https://suthartech.com/internships/ui-ux-design-intern"
       },
-      "openingStatus": "Official role detail read directly over verified HTTPS. December2026 cohort,12 weeks and one opening stated. Exact start day, working hours and stipend are not stated. Web research tool could not render the page; direct employer text was accessible.",
+      "openingStatus": "Retained dated design advert archived from active recommendations after its listed deadline. No renewed eligible intake verified; no employer-wide closure inferred.",
       "payNote": "Current role compensation amount unstated; keep separate from any historical benchmark.",
-      "researchedAt": "2026-11-19",
-      "currentOpeningVerified": true
+      "researchedAt": "2026-11-30",
+      "currentOpeningVerified": false,
+      "researchHistory": [
+        {
+          "checkedAt": "2026-11-30",
+          "openingStatus": "Official role detail read directly over verified HTTPS. December2026 cohort,12 weeks and one opening stated. Exact start day, working hours and stipend are not stated. Web research tool could not render the page; direct employer text was accessible.",
+          "currentOpeningVerified": true
+        }
+      ]
     },
     {
       "id": "creuto-nihar",
@@ -13513,14 +13541,14 @@
       "careersUrl": "https://www.shine.com/jobs/product-designer-ui-ux-fresher-wfh/kaho/19923791",
       "locationNote": "Remote India according to Shine full-time advert",
       "payNote": "Shine body explicitly5.25–9lakhINR/year; header Salary Not Disclosed. Not monthly internship pay or received offer.",
-      "openingStatus": "Fresher full-time board lead; employer vacancy/eligibility unverified",
+      "openingStatus": "Retained dated design advert archived from active recommendations after its listed deadline. No renewed eligible intake verified; no employer-wide closure inferred.",
       "evidenceConfidence": "Medium for board requirements and annual units; low for current employer intake.",
       "likelyRoles": [
         "UX Designer",
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families; only the named sourced role is evidenced.",
-      "researchedAt": "2026-10-31",
+      "researchedAt": "2026-11-30",
       "sources": [
         {
           "url": "https://www.shine.com/jobs/product-designer-ui-ux-fresher-wfh/kaho/19923791",
@@ -13539,6 +13567,12 @@
           "label": "Public evidence observation",
           "checkedAt": "2026-10-31",
           "evidenceStatus": "Matching full-time remote Kaho fresher copy with5.25–9lakh p.a.; mirror, not employer confirmation."
+        },
+        {
+          "url": "https://www.shine.com/jobs/product-designer-ui-ux-fresher-wfh/kaho/19923791",
+          "label": "Passed listed deadline recheck",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Research archive: listed application deadline 2026-11-18 has passed. Normal exact Shine body still explicitly shows18November2026 at23:59:59; employer-original intake remains unverified. This removes the dated advert from active recommendations; it does not claim the employer closed or filled a role. Reopen only a verified renewed eligible intake."
         }
       ],
       "roles": [
@@ -13570,8 +13604,9 @@
               "sourceUrl": "https://www.shine.com/jobs/product-designer-ui-ux-fresher-wfh/kaho/19923791"
             }
           ],
-          "evidenceStatus": "Shine exact19923791 full-time remote India body lists5.25–9lakhINR/year, no experience and18November2026 application deadline; header salary undisclosed/0–4years differs. Jooble matches copy. Official kaho.ai corroborates product only, not vacancy. Relative mirror ages vary; original date, employer intake and student/start eligibility unverified.",
-          "jobId": "shine-kaho-product-designer-fresher-19923791"
+          "evidenceStatus": "Research archive: listed application deadline 2026-11-18 has passed. Normal exact Shine body still explicitly shows18November2026 at23:59:59; employer-original intake remains unverified. This removes the dated advert from active recommendations; it does not claim the employer closed or filled a role. Reopen only a verified renewed eligible intake.",
+          "jobId": "shine-kaho-product-designer-fresher-19923791",
+          "checkedAt": "2026-11-30"
         }
       ],
       "officialWebsite": "https://kaho.ai/",
@@ -13581,7 +13616,15 @@
         "url": "https://www.shine.com/jobs/product-designer-ui-ux-fresher-wfh/kaho/19923791",
         "kind": "Public job-board application route; official employer route unverified",
         "sourceUrl": "https://www.shine.com/jobs/product-designer-ui-ux-fresher-wfh/kaho/19923791"
-      }
+      },
+      "researchHistory": [
+        {
+          "checkedAt": "2026-11-30",
+          "openingStatus": "Fresher full-time board lead; employer vacancy/eligibility unverified",
+          "currentOpeningVerified": null
+        }
+      ],
+      "currentOpeningVerified": false
     },
     {
       "id": "worksent",
@@ -29101,6 +29144,126 @@
         "kind": "Published careers/role route; no message or submission",
         "sourceUrl": "https://tech.genmitra.com/careers"
       }
+    },
+    {
+      "id": "valura-ai",
+      "name": "Valura.ai",
+      "company": "Valura.ai",
+      "companyType": "Product company",
+      "sector": "Wealthtech and investment-platform interfaces",
+      "focus": "Investment discovery,dashboards,web/mobile journeys andbrand interfaces",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable product-design/location preference,not hiring probability orworkplace endorsement. Current directory retains two older adverts with distinct terms.",
+      "careersUrl": "https://careers.valura.ai/",
+      "locationNote": "India remote design advert;other company roles mentionGIFT City/Mumbai/Bangalore/Dubai. Those locations do not override exact design-role terms.",
+      "openingStatus": "Two older design adverts remain in current inventory;renewed student intake unconfirmed. One20k/month,one stipend unspecified. Not two verified headcounts.",
+      "currentOpeningVerified": false,
+      "payNote": "Exact453d710d listsINR20,000/month;original17September2025. Separate52aa1684 has no numerical stipend. Neither is a received offer.",
+      "payConfidence": "Exact employer advert;current cohort/contract unverified;not a salary sample",
+      "likelyRoles": [
+        "Product Designer",
+        "UI/UX Designer",
+        "Design Intern"
+      ],
+      "likelyRolesEvidence": "Inferred future families,not additional vacancies.",
+      "researchedAt": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738",
+          "label": "Exact employer role",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal exact employer role and current inventory page6 both retain UI/UX Design Intern453d710d,India,remote,0years. Original publication17September2025 is preserved;not freshly posted. Advert states INR20,000/month,2–3months with possible extension up to6,remote/on-site preferred andweb/app/marketing design. Listed pay is verified advert evidence,not a received offer or confirmed renewed cohort. Figma,Illustrator,Photoshop,responsive design anduser research;portfolio required. Separate page3 role52aa1684 is originally8January2026,has undisclosed stipend,remote/hybrid conflict and ambiguous literal36months;no20k transfer or extra headcount inferred. Current intake,start,date,duration andstudent terms require confirmation. Hidden thank-you template is not evidence an application was submitted."
+        },
+        {
+          "url": "https://careers.valura.ai/?page=6",
+          "label": "Current normal employer inventory",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Exact453d710d linked inpage6;old posting date retained."
+        },
+        {
+          "url": "https://careers.valura.ai/52aa1684-8adb-42ab-a300-12c296d5cbb4",
+          "label": "Distinct older design advert",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Separate employer advert,original8January2026:stipend unspecified,Remote body/Hybrid metadata,ambiguous literal36months. No pay transfer or additional headcount inferred."
+        },
+        {
+          "url": "https://www.valura.ai/",
+          "label": "Official product context",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Official wealthtech platform product presence;not independent regulatory orworkplace verification."
+        }
+      ],
+      "roles": [
+        {
+          "id": "careers-valura-uiux-intern-453d710d-requirements",
+          "title": "UI/UX Design Intern — current inventory, older original",
+          "seniority": "Internship;current cohort unverified",
+          "url": "https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738",
+          "location": "India remote listed;on-site preferred wording;exact arrangement to confirm",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal exact employer role and current inventory page6 both retain UI/UX Design Intern453d710d,India,remote,0years. Original publication17September2025 is preserved;not freshly posted. Advert states INR20,000/month,2–3months with possible extension up to6,remote/on-site preferred andweb/app/marketing design. Listed pay is verified advert evidence,not a received offer or confirmed renewed cohort. Figma,Illustrator,Photoshop,responsive design anduser research;portfolio required. Separate page3 role52aa1684 is originally8January2026,has undisclosed stipend,remote/hybrid conflict and ambiguous literal36months;no20k transfer or extra headcount inferred. Current intake,start,date,duration andstudent terms require confirmation. Hidden thank-you template is not evidence an application was submitted.",
+          "requirements": [
+            {
+              "id": "560d7c0e51d2",
+              "text": "Portfolio of web UI/UX work; Figma, Illustrator and Photoshop",
+              "sourceUrl": "https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738"
+            },
+            {
+              "id": "2d2c18dbeb74",
+              "text": "Responsive layouts, visual hierarchy and basic user research",
+              "sourceUrl": "https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738"
+            },
+            {
+              "id": "70d7c7b1652d",
+              "text": "Web/app/brand design and developer implementation collaboration",
+              "sourceUrl": "https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738"
+            },
+            {
+              "id": "227cc35d48e2",
+              "text": "India remote listed;on-site preferred wording needs clarification",
+              "sourceUrl": "https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738"
+            },
+            {
+              "id": "99b9fdb7bcfa",
+              "text": "Two to three months,extendable up to six;current student cohort and renewed intake to confirm",
+              "sourceUrl": "https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738"
+            }
+          ]
+        },
+        {
+          "id": "valura-uxui-52aa1684-requirements",
+          "title": "UX/UI Design Intern — separate older advert,terms unconfirmed",
+          "seniority": "Student/recent-graduate internship;duration ambiguous",
+          "url": "https://careers.valura.ai/52aa1684-8adb-42ab-a300-12c296d5cbb4",
+          "location": "Remote body;Hybrid metadata",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Separate employer advert,original8January2026:stipend unspecified,Remote body/Hybrid metadata,ambiguous literal36months. No pay transfer or additional headcount inferred.",
+          "requirements": [
+            {
+              "id": "6ad29a86e514",
+              "text": "Design/HCI-related student or recent graduate;portfolio required",
+              "sourceUrl": "https://careers.valura.ai/52aa1684-8adb-42ab-a300-12c296d5cbb4"
+            },
+            {
+              "id": "20602a2242a0",
+              "text": "Basic Figma,XD orSketch andinterest inresearch/prototyping",
+              "sourceUrl": "https://careers.valura.ai/52aa1684-8adb-42ab-a300-12c296d5cbb4"
+            },
+            {
+              "id": "294a4cf48857",
+              "text": "Duration rendered36months;stipend unspecified;terms must be clarified",
+              "sourceUrl": "https://careers.valura.ai/52aa1684-8adb-42ab-a300-12c296d5cbb4"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://careers.valura.ai/",
+        "kind": "Published careers/application routes;no messages or submissions",
+        "sourceUrl": "https://careers.valura.ai/"
+      }
     }
   ],
   "meta": {
@@ -29108,7 +29271,7 @@
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 364,
+    "directoryCount": 365,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",

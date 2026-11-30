@@ -6,6 +6,7 @@ import CompanyDirectory from './CompanyDirectory';
 import {EmployerBadges} from './EmployerScreening';
 import {establishedEmployer} from './employerScreening';
 import {isCaptureFile,prepareCapturedJobs} from './captures';
+import {mergeApplicationUpdate} from './applicationUpdates';
 
 const PAY_LABELS={meets:'Pay confirmed',consider:'Conditional pay',estimated:'Reported pay only',unconfirmed:'Pay to confirm',below:'Below target',annual:'Annual salary listed'};
 const TIERS={Dream:{description:'Aspirational design teams to keep on your radar.',icon:Sparkles},Workable:{description:'Practical targets with relevant roles or pay evidence.',icon:Target},Possible:{description:'Worth exploring once pay, eligibility or timing is clearer.',icon:Compass}};
@@ -64,6 +65,12 @@ export default function App(){
   try{
    if(file.size>MAX_BACKUP_BYTES)throw Error('JSON file is too large.');
    const payload=JSON.parse(await file.text());
+   if(payload?.kind==='private-application-update'){
+    const result=mergeApplicationUpdate({feed,custom,overrides},payload);
+    setOverrides(result.overrides);setCustom(result.custom);
+    setToast(`Merged ${result.count} application reports. Notes, dates and later stages preserved.`);
+    return;
+   }
    if(isCaptureFile(payload)){
     const result=await prepareCapturedJobs(payload,{jobs,companies});
     setCustom(old=>[...old,...result.jobs.filter(job=>!old.some(existing=>existing.id===job.id))]);

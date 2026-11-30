@@ -1,3 +1,19 @@
+# Supplemental cleanup — 30 November 2026
+
+Three old dated adverts moved to archive: **Energise.pro (5 November),SutharTech (24 November),Kaho (18 November)**. Stable records,source/pay/requirements and application-history compatibility retained. This is a research-deadline archive,not an employer-closure claim. Wibits closes today and remains visible. WholeTruth's exact employer advert remains held despite an expired historical crosspost;GalaxEye mirror expiry is not an employer deadline.
+
+New **[Valura UI/UX Design Intern](https://careers.valura.ai/453d710d-8bd5-4ca2-86f1-e4bc65ace738)** is held:INR20,000/month,India remote listed,2–3months with possible extension to6. Original17September2025 remains explicit;current employer inventorypage6 links the advert,not proof of renewed eligible cohort. Confirm exact current intake,remote versus preferred office,student eligibility and duration. Separate employer52aa1684 has no numerical stipend andambiguous duration/work-mode wording;do not transfer20k to it or infer additional headcount.
+
+Existing **[TheInterviews](https://www.theinterviews.ai/careers/product-design-intern-ux-accessibility-india)** (remoteIndia,12weeks,November/December intake,paid amount unknown) and **[Gnixar](https://www.gnixar.in/careers/product-design-intern)** (remoteIndia,sixmonths,advertised25–40k/month,current student cohort to confirm) remain alternatives. They are rechecked/retained roles,not new discoveries. No applications or messages were sent.
+
+24 supplemental queries and bounded exact-role follows completed. Morning source results reused with timestamps;this is not another full daily sweep. Accounting PASS260 supplied keyword matches/189unresolved including noise,not260vacancies or exhaustive recall. SarvM's generally unpaid evaluation,QuantumByte/Sunsys/LeMiCi/Strom unpaid roles,expired Indeed adverts andReNoteAI below-floor one-monthHyderabad role excluded. KrisAtWork indexedtwo-monthrole/exact404 unresolved. Original dates,mirror dates andpay conflicts remain distinct.
+
+186 retained roles,145 active-held (115 internships,30junior),41archived;365companies,6147sources,54coverage,1044requirements. Source/ID/history/policy preservation audit and exports pass. Generic browser-local application-update import preserves notes,dates,profile,company preferences andadvanced stages;private files/events are not included in public data. Structured deadline preflight now0past/1today and is required by the existing research workflow. Six JavaScript test files,17Python tests,build and synthetic import browser checks pass;no layout redesign. Exact publication/live verification pending;README/HANDOFF will record completed proof. Actual receipts/HTML/audit/QA outsideGit:/workspace/job-cleanup-nov30/.
+
+The earlier full daily sweep below is retained as a historical same-day snapshot.
+
+---
+
 # Design research refresh — 30 November 2026
 
 Three new employer-sourced cards are on hold: two junior employment roles and one internship. Nofeez has a verified advertised employment salary; this is not an internship stipend match or received offer. No new verified internship stipend match and no new reliable closure established.

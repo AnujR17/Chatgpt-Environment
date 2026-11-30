@@ -28,6 +28,15 @@ saved documents can remain in JSON backups; there is no document-generation UI.
 
 ## Research and publication
 
+Run `python app/scripts/audit_deadlines.py --date YYYY-MM-DD` from the topic
+directory before finishing each refresh. Resolve active records with past listed
+deadlines using source evidence and renewed-intake checks. Archive stale dated
+adverts with an explicit research-deadline reason, preserving IDs/history and
+browser overrides; do not claim employer closure from a deadline alone. A deadline
+today stays visible until its actual cutoff is established. Ignore posting dates
+and aggregator validThrough as expiry. Review dates embedded only in source prose
+separately. The audit reads public research only and never edits application stages.
+
 Follow the latest user instructions for roles, geography, stipend floors,
 source coverage, exclusions and privacy. Current instructions take precedence
 over earlier dated criteria. Read actual source evidence; never invent an open
