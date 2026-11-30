@@ -2,7 +2,7 @@
 
 Updated 30 November 2026. Continue in the existing checkout on branch `topic/job-search-agent`. The latest release is recorded immediately below; older sections retain historical snapshots.
 
-## 30 November independent research — publication pending
+## 30 November independent research — published
 
 Three new employer-sourced held cards: Nofeez Hyderabad junior (INR20–35k/month employment salary,6months–2years,current student/office terms unconfirmed);AppUp remote India junior (salary unknown,mobile/design-system requirements,application Loading shell);Rentit Chennai UI/UX internship (student/fresher,pay only if applicable,Immediate joining,date/duration/workmode unknown). No new verified internship stipend match. Moon Indeed7aad1192a3a50838 and CredX Cutshort axhpl3Lh retained as related sources,not new headcounts;annual salary conflict preserved.
 
@@ -10,7 +10,7 @@ Three new employer-sourced held cards: Nofeez Hyderabad junior (INR20–35k/mont
 
 111 planned+41 adaptive successful queries,152 total;three transient409 batches/12 failed query attempts successfully retried. Independent tracks,discovery first,social originals16–30November;36of54coverage checked. Accounting PASS689 supplied matches/423 unresolved including noise;public ledger416/175 unresolved. Actual receipts/HTML/decisions outside Git:/workspace/job-refresh-nov30/. Counts are not completeness or vacancy verification. Existing182 roles/pay/dates/requirements/status and358 companies preserved;related-source additions additive. No UI,private-state,task,schedule,application ormessage changes.
 
-Supported exports regenerated;preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;known legacy two-YC fixture still fails on Cityfurnish,source unchanged. Isolated legacy validation and independent new-data checks PASS. Exact production publication/live QA pending. [Full report](app/public/data/collection-report.md).
+Supported exports regenerated;preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;known legacy two-YC fixture still fails on Cityfurnish,source unchanged. Isolated legacy validation and independent new-data checks PASS. Production READY on exact data commit `d44cafb79b3d5884e67935c975640b1a01d12c63`,deployment `dpl_4z69pmuJkAmxeEfzJXMj7M37nFWe`,verified30November on the existing project/account/topic branch and live alias. All ten public feed/export/watchlist/plan/ledger files HTTP200 and byte-identical. Live320/390/1440 role categories,keyboard selection,filters,original annual salary units,archives and synthetic saved applications/blacklist/notes checks PASS;no runtime errors or submissions. Discover layouts fit;Sources scroll width545px at320/390 remains,1440 fits. No UI changes. Protection/project settings unchanged;default authenticated scope,no teamId;one explicit production deployment. This documentation-only publication proof changes no feeds and needs no redeploy. Public collection-report is the pre-deployment research snapshot;this paragraph records completed publication. Full npm test remains limited by the known legacy two-YC fixture. [Full report](app/public/data/collection-report.md).
 
 ## 29 November independent research — published
 
