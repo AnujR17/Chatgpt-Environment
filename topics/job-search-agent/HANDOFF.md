@@ -1,6 +1,16 @@
 # Job search agent handoff
 
-Updated 29 November 2026. Continue in the existing checkout on branch `topic/job-search-agent`. The latest release is recorded immediately below; older sections retain historical snapshots.
+Updated 30 November 2026. Continue in the existing checkout on branch `topic/job-search-agent`. The latest release is recorded immediately below; older sections retain historical snapshots.
+
+## 30 November independent research — publication pending
+
+Three new employer-sourced held cards: Nofeez Hyderabad junior (INR20–35k/month employment salary,6months–2years,current student/office terms unconfirmed);AppUp remote India junior (salary unknown,mobile/design-system requirements,application Loading shell);Rentit Chennai UI/UX internship (student/fresher,pay only if applicable,Immediate joining,date/duration/workmode unknown). No new verified internship stipend match. Moon Indeed7aad1192a3a50838 and CredX Cutshort axhpl3Lh retained as related sources,not new headcounts;annual salary conflict preserved.
+
+185 retained/147 active-held/38 archived;115 internships/32 junior;364 companies,6124 sources,54 coverage rows,1036 requirements. Six new profiles:three role employers Workable;Metix/HelloZEE/GenMitra Possible awareness with India/pay/unpaid limits.143 active primary attempts:109 responses including shells,23 restricted,11 missing;no new reliable closure. All135 due URLs retried,next1December. boAt25November original checked;current form tool-unavailable,prior401 historical. No publication dates renewed from crawls/edits.
+
+111 planned+41 adaptive successful queries,152 total;three transient409 batches/12 failed query attempts successfully retried. Independent tracks,discovery first,social originals16–30November;36of54coverage checked. Accounting PASS689 supplied matches/423 unresolved including noise;public ledger416/175 unresolved. Actual receipts/HTML/decisions outside Git:/workspace/job-refresh-nov30/. Counts are not completeness or vacancy verification. Existing182 roles/pay/dates/requirements/status and358 companies preserved;related-source additions additive. No UI,private-state,task,schedule,application ormessage changes.
+
+Supported exports regenerated;preservation audit,15 Python tests and build PASS. Four of five JavaScript test files PASS;known legacy two-YC fixture still fails on Cityfurnish,source unchanged. Isolated legacy validation and independent new-data checks PASS. Exact production publication/live QA pending. [Full report](app/public/data/collection-report.md).
 
 ## 29 November independent research — published
 

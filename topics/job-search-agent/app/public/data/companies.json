@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-11-29",
+  "researchedAt": "2026-11-30",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -28666,17 +28666,452 @@
         "kind": "Published role/form route;no application",
         "sourceUrl": "https://www.humanisingdesign.com/careers/product-design-intern"
       }
+    },
+    {
+      "id": "nofeez",
+      "name": "Nofeez",
+      "company": "Nofeez",
+      "companyType": "Product company",
+      "sector": "Proptech: property discovery, owner/renter workflows and real-estate intelligence",
+      "focus": "Proptech: property discovery, owner/renter workflows and real-estate intelligence",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on documented product/design scope and geography; not a hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://www.nofeez.com/careers/",
+      "locationNote": "Hyderabad, Telangana; Jubilee Hills/Rai Durg office; full time",
+      "openingStatus": "Official junior employment advert: INR 20,000–35,000/month salary; 6 months–2 years of relevant UX experience and office eligibility need checking.",
+      "currentOpeningVerified": true,
+      "payNote": "INR 20,000–35,000/month employment salary; not internship pay.",
+      "payConfidence": "Employer listing evidence with stated limits; no independent pay sample or offer verification",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
+      "researchedAt": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/",
+          "label": "30 November public employer research",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal exact employer role and current careers index advertise full-time Junior UI/UX Designer in Hyderabad, with 6 months–2 years of relevant UI/UX experience and a mandatory portfolio. Monthly employment salary is INR 20,000–35,000, depending on skills, experience and portfolio. This is salary, not an internship stipend or received offer. Scope covers mobile/web/dashboard design, Figma systems, research, branding and developer handoff. Generic careers flexibility does not override the exact on-site requirement. Current-student employment, whether internships count toward experience, joining and original publication are unverified. Employer product/culture statements are self-published, not independently audited."
+        }
+      ],
+      "roles": [
+        {
+          "id": "careers-nofeez-junior-uiux-hyderabad-requirements",
+          "title": "Junior UI/UX Designer — 6 months to 2 years",
+          "seniority": "Junior / fresher; eligibility/contract terms to confirm",
+          "url": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/",
+          "location": "Hyderabad, Telangana; Jubilee Hills/Rai Durg office; full time",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal exact employer role and current careers index advertise full-time Junior UI/UX Designer in Hyderabad, with 6 months–2 years of relevant UI/UX experience and a mandatory portfolio. Monthly employment salary is INR 20,000–35,000, depending on skills, experience and portfolio. This is salary, not an internship stipend or received offer. Scope covers mobile/web/dashboard design, Figma systems, research, branding and developer handoff. Generic careers flexibility does not override the exact on-site requirement. Current-student employment, whether internships count toward experience, joining and original publication are unverified. Employer product/culture statements are self-published, not independently audited.",
+          "requirements": [
+            {
+              "id": "93129a8ff2b3",
+              "text": "6 months–2 years of relevant UI/UX experience; mandatory portfolio",
+              "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+            },
+            {
+              "id": "d9cde9269987",
+              "text": "Figma Auto Layout, components and design systems",
+              "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+            },
+            {
+              "id": "5e5e55b5df8f",
+              "text": "Mobile, web and dashboard design; responsive/mobile-first patterns",
+              "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+            },
+            {
+              "id": "b8cbc9e70c16",
+              "text": "Basic research/usability, branding and developer handoff",
+              "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+            },
+            {
+              "id": "c3fa899a81ae",
+              "text": "Full-time Hyderabad office; Photoshop/Illustrator preferred",
+              "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://www.nofeez.com/careers/",
+        "kind": "Published careers/role route; no message or submission",
+        "sourceUrl": "https://www.nofeez.com/careers/"
+      }
+    },
+    {
+      "id": "appup-labs",
+      "name": "AppUp Labs",
+      "company": "AppUp Labs",
+      "companyType": "Services team",
+      "sector": "Mobile app development/design for fintech, healthtech, commerce and SaaS clients",
+      "focus": "Mobile app development/design for fintech, healthtech, commerce and SaaS clients",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on documented product/design scope and geography; not a hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://www.appuplabs.com/careers",
+      "locationNote": "Remote India; full time; core collaboration hours not specified",
+      "openingStatus": "Official remote India junior employment opening; salary undisclosed. Mobile design-system experience and independent delivery are expected.",
+      "currentOpeningVerified": true,
+      "payNote": "Current role pay unknown. Allowances, learning budget and general company salary statements are not current role compensation.",
+      "payConfidence": "Employer listing evidence with stated limits; no independent pay sample or offer verification",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
+      "researchedAt": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://www.appuplabs.com/careers/uiux-designer",
+          "label": "30 November public employer research",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal exact AppUp Labs advert explicitly seeks a Junior UI/UX Designer for full-time remote India work, reporting to a lead designer/founder. Must-haves include a mobile portfolio, Figma, prior design-system work, iOS HIG/Material Design, communication and independent delivery. No numerical years requirement or salary is stated. Employer lists a one-time INR 15k workspace allowance and INR 20k/year learning budget: neither is salary or stipend. Exact published application route returns a Loading shell in normal/index extraction; the detail remains readable. Student employment, joining, core hours and application functionality need confirmation. Team size/culture/benefits are employer claims, not workplace verification."
+        }
+      ],
+      "roles": [
+        {
+          "id": "careers-appup-labs-junior-uiux-requirements",
+          "title": "Junior UI/UX Designer — mobile apps, remote India",
+          "seniority": "Junior / fresher; eligibility/contract terms to confirm",
+          "url": "https://www.appuplabs.com/careers/uiux-designer",
+          "location": "Remote India; full time; core collaboration hours not specified",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal exact AppUp Labs advert explicitly seeks a Junior UI/UX Designer for full-time remote India work, reporting to a lead designer/founder. Must-haves include a mobile portfolio, Figma, prior design-system work, iOS HIG/Material Design, communication and independent delivery. No numerical years requirement or salary is stated. Employer lists a one-time INR 15k workspace allowance and INR 20k/year learning budget: neither is salary or stipend. Exact published application route returns a Loading shell in normal/index extraction; the detail remains readable. Student employment, joining, core hours and application functionality need confirmation. Team size/culture/benefits are employer claims, not workplace verification.",
+          "requirements": [
+            {
+              "id": "1d43be0df18e",
+              "text": "Strong mobile Figma portfolio and experience building or maintaining design systems",
+              "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+            },
+            {
+              "id": "a8e1999cfad4",
+              "text": "iOS HIG and Material Design; mobile-first interface delivery",
+              "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+            },
+            {
+              "id": "af09e22f34b9",
+              "text": "Explain decisions and collaborate with developers/clients independently",
+              "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+            },
+            {
+              "id": "0c66a0f62607",
+              "text": "Full-time remote India; core hours need confirmation",
+              "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+            },
+            {
+              "id": "1fb3bf3e125e",
+              "text": "Prototyping and handoff tools preferred; role may involve 2–3 concurrent projects",
+              "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://www.appuplabs.com/careers",
+        "kind": "Published careers/role route; no message or submission",
+        "sourceUrl": "https://www.appuplabs.com/careers"
+      }
+    },
+    {
+      "id": "rentit-technologies",
+      "name": "Rentit Technologies",
+      "company": "Rentit Technologies",
+      "companyType": "Product company",
+      "sector": "Proptech rental marketplace: property discovery, mobile/web journeys and owner/renter experiences",
+      "focus": "Proptech rental marketplace: property discovery, mobile/web journeys and owner/renter experiences",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on documented product/design scope and geography; not a hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://www.myrentitapp.com/careers",
+      "locationNote": "Chennai, Tamil Nadu; exact internship work arrangement unconfirmed",
+      "openingStatus": "Official student/fresher internship; stipend unconfirmed (remuneration only if applicable). Immediate joining, duration and work mode need confirmation.",
+      "currentOpeningVerified": true,
+      "payNote": "Current role pay unknown. Allowances, learning budget and general company salary statements are not current role compensation.",
+      "payConfidence": "Employer listing evidence with stated limits; no independent pay sample or offer verification",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
+      "researchedAt": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://www.myrentitapp.com/careers/ui-ux-design-intern",
+          "label": "30 November public employer research",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal official careers index advertises UI/UX Design Intern #06 in Chennai. Reading the public role card opened the exact employer detail route, also fetched normally. It accepts college students/freshers, with a Design/CS/HCI-related degree pursued, and covers research, flows, wireframes, prototypes, usability, consistent components and developer specifications. Original publication and duration are absent. Start is Immediate without an absolute deadline; flexibility must be confirmed. Remuneration is communicated during selection only if applicable, so paid status and amount are not established. Generic remote-first/perks statements on the company page are not confirmed terms of this specific Chennai internship. Public role was read without login or submission; no personal data or application was sent."
+        }
+      ],
+      "roles": [
+        {
+          "id": "careers-rentit-uiux-design-intern-requirements",
+          "title": "UI/UX Design Intern — Chennai, immediate joining to confirm",
+          "seniority": "Internship; eligibility/contract terms to confirm",
+          "url": "https://www.myrentitapp.com/careers/ui-ux-design-intern",
+          "location": "Chennai, Tamil Nadu; exact internship work arrangement unconfirmed",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Normal official careers index advertises UI/UX Design Intern #06 in Chennai. Reading the public role card opened the exact employer detail route, also fetched normally. It accepts college students/freshers, with a Design/CS/HCI-related degree pursued, and covers research, flows, wireframes, prototypes, usability, consistent components and developer specifications. Original publication and duration are absent. Start is Immediate without an absolute deadline; flexibility must be confirmed. Remuneration is communicated during selection only if applicable, so paid status and amount are not established. Generic remote-first/perks statements on the company page are not confirmed terms of this specific Chennai internship. Public role was read without login or submission; no personal data or application was sent.",
+          "requirements": [
+            {
+              "id": "b006de5df870",
+              "text": "Pursuing Design, Computer Science, HCI or related studies; college students/freshers listed",
+              "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+            },
+            {
+              "id": "ecd2329f299c",
+              "text": "Layout, typography, colour and visual hierarchy fundamentals",
+              "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+            },
+            {
+              "id": "13e4eb86a4f6",
+              "text": "Wireframing, prototyping, user-centred design and feedback iteration",
+              "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+            },
+            {
+              "id": "6dd84b624915",
+              "text": "Collaboration, attention to detail and design specification communication",
+              "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+            },
+            {
+              "id": "020fea85939d",
+              "text": "Figma/FigJam/XD, academic prototypes and responsive design preferred",
+              "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+            },
+            {
+              "id": "7a264e8f53df",
+              "text": "Chennai internship with Immediate joining; actual date, duration and paid terms unconfirmed",
+              "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://www.myrentitapp.com/careers",
+        "kind": "Published careers/role route; no message or submission",
+        "sourceUrl": "https://www.myrentitapp.com/careers"
+      }
+    },
+    {
+      "id": "metix-ai",
+      "name": "Metix AI",
+      "company": "Metix AI",
+      "companyType": "Product company",
+      "sector": "AI recruiting SaaS; interaction design and AI-assisted product prototypes",
+      "focus": "AI recruiting SaaS; interaction design and AI-assisted product prototypes",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on documented product/design scope and geography; not a hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://metix.ai/careers",
+      "locationNote": "San Francisco preferred; remote considered, but India eligibility/timezones not established",
+      "openingStatus": "Current official Product Design Intern exists; India-eligible intake unverified, company awareness only.",
+      "currentOpeningVerified": false,
+      "payNote": "Pay undisclosed; AI-tool reimbursement is not stipend.",
+      "payConfidence": "Employer listing evidence with stated limits; no independent pay sample or offer verification",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
+      "researchedAt": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://metix.ai/careers#product-design-intern",
+          "label": "30 November public employer research",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Official page says formerly OpenJobs AI; this is published brand context, not independent legal ownership proof. Product Design Intern minimum 3 months, 4–5 days/week. Remote considered for strong candidates, not an explicit India invitation. Full-time founding designer is San Francisco on-site and not a fresher recommendation."
+        },
+        {
+          "url": "https://metix.ai/careers/product-design-intern",
+          "label": "Published exact employer role followed",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Exact Product Design Intern: minimum3months,4–5days/week,SF preferred/remote considered;India eligibility and paid amount unverified. Published recruiter Yaqi Wu route;no contact sent."
+        }
+      ],
+      "roles": [
+        {
+          "id": "metix-ai-design-intern-awareness",
+          "title": "UI/UX / Product Design Intern — company awareness only",
+          "seniority": "Internship; geography/pay restrictions prevent active recommendation",
+          "url": "https://metix.ai/careers/product-design-intern",
+          "location": "San Francisco preferred; remote considered, but India eligibility/timezones not established",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Official page says formerly OpenJobs AI; this is published brand context, not independent legal ownership proof. Product Design Intern minimum 3 months, 4–5 days/week. Remote considered for strong candidates, not an explicit India invitation. Full-time founding designer is San Francisco on-site and not a fresher recommendation.",
+          "requirements": [
+            {
+              "id": "e2062765f331",
+              "text": "Interaction flows, states and edge cases; Figma prototypes",
+              "sourceUrl": "https://metix.ai/careers/product-design-intern"
+            },
+            {
+              "id": "1addda1d9165",
+              "text": "Hands-on AI tools to build interactive demonstrations; English work",
+              "sourceUrl": "https://metix.ai/careers/product-design-intern"
+            },
+            {
+              "id": "fed8f5e45d87",
+              "text": "Minimum three months, four to five days/week; SF preferred, remote considered",
+              "sourceUrl": "https://metix.ai/careers/product-design-intern"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "email": "yaqi.wu@metix.ai",
+        "url": "https://metix.ai/careers",
+        "kind": "Published recruiting contact: Yaqi Wu, HR; no employer message sent",
+        "sourceUrl": "https://metix.ai/careers"
+      },
+      "aliases": [
+        "OpenJobs AI"
+      ]
+    },
+    {
+      "id": "hellozee",
+      "name": "HelloZEE",
+      "company": "HelloZEE",
+      "companyType": "Services team",
+      "sector": "Custom web/mobile software, ERP and digital product design",
+      "focus": "Custom web/mobile software, ERP and digital product design",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on documented product/design scope and geography; not a hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://hellozee.com/careers",
+      "locationNote": "Employer contact address Colombo, Sri Lanka; remote role does not establish India hiring",
+      "openingStatus": "Official remote fresher Intern UI/UX Designer is advertised; India payroll/cohort eligibility unresolved.",
+      "currentOpeningVerified": false,
+      "payNote": "Employer says paid but gives no amount; no monthly INR stipend established.",
+      "payConfidence": "Employer listing evidence with stated limits; no independent pay sample or offer verification",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
+      "researchedAt": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://hellozee.com/careers/intern-ui-ux-designer",
+          "label": "30 November public employer research",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Exact employer advert gives original 22 August 2026 date, paid remote fresher internship. Employer address is Sri Lanka; India eligibility, currency, amount and current cohort not verified."
+        }
+      ],
+      "roles": [
+        {
+          "id": "hellozee-design-intern-awareness",
+          "title": "UI/UX / Product Design Intern — company awareness only",
+          "seniority": "Internship; geography/pay restrictions prevent active recommendation",
+          "url": "https://hellozee.com/careers/intern-ui-ux-designer",
+          "location": "Employer contact address Colombo, Sri Lanka; remote role does not establish India hiring",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Exact employer advert gives original 22 August 2026 date, paid remote fresher internship. Employer address is Sri Lanka; India eligibility, currency, amount and current cohort not verified.",
+          "requirements": [
+            {
+              "id": "db68253db2bf",
+              "text": "Figma, flows, wireframes and responsive interfaces",
+              "sourceUrl": "https://hellozee.com/careers/intern-ui-ux-designer"
+            },
+            {
+              "id": "95dee5771560",
+              "text": "Portfolio/sample work preferred; components and basic usability",
+              "sourceUrl": "https://hellozee.com/careers/intern-ui-ux-designer"
+            },
+            {
+              "id": "8901e092a24e",
+              "text": "Freshers; remote country/payment/student terms unconfirmed",
+              "sourceUrl": "https://hellozee.com/careers/intern-ui-ux-designer"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://hellozee.com/careers",
+        "kind": "Published careers/role route; no message or submission",
+        "sourceUrl": "https://hellozee.com/careers"
+      }
+    },
+    {
+      "id": "genmitra-technologies",
+      "name": "GenMitra Technologies",
+      "company": "GenMitra Technologies",
+      "companyType": "Services team",
+      "sector": "Software/product engineering and in-house education/operations platforms",
+      "focus": "Software/product engineering and in-house education/operations platforms",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on documented product/design scope and geography; not a hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://tech.genmitra.com/careers",
+      "locationNote": "Sri Sathya Sai/Andhra Pradesh; remote or hybrid on exact role",
+      "openingStatus": "Current UI/UX Designer Intern is explicitly unpaid; excluded from active paid recommendations.",
+      "currentOpeningVerified": false,
+      "payNote": "Exact role states Unpaid Internship. Full-time 40 hours/week, 3–6 months.",
+      "payConfidence": "Employer listing evidence with stated limits; no independent pay sample or offer verification",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
+      "researchedAt": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://tech.genmitra.com/careers/ui-ux-designer",
+          "label": "30 November public employer research",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Official site describes GenMitra Technologies as a brand of GenMitra Innovations LLP. Exact current student/fresher role is unpaid despite active-opening label. No paid UX vacancy or workplace-quality conclusion inferred."
+        }
+      ],
+      "roles": [
+        {
+          "id": "genmitra-technologies-design-intern-awareness",
+          "title": "UI/UX / Product Design Intern — company awareness only",
+          "seniority": "Internship; geography/pay restrictions prevent active recommendation",
+          "url": "https://tech.genmitra.com/careers/ui-ux-designer",
+          "location": "Sri Sathya Sai/Andhra Pradesh; remote or hybrid on exact role",
+          "checkedAt": "2026-11-30",
+          "evidenceStatus": "Official site describes GenMitra Technologies as a brand of GenMitra Innovations LLP. Exact current student/fresher role is unpaid despite active-opening label. No paid UX vacancy or workplace-quality conclusion inferred.",
+          "requirements": [
+            {
+              "id": "ff2dab92a2d3",
+              "text": "Design/HCI/CS or related study, pursuing or completed",
+              "sourceUrl": "https://tech.genmitra.com/careers/ui-ux-designer"
+            },
+            {
+              "id": "91f317780d0f",
+              "text": "Figma components, auto layout, prototypes and responsive design",
+              "sourceUrl": "https://tech.genmitra.com/careers/ui-ux-designer"
+            },
+            {
+              "id": "553e115e4805",
+              "text": "Three to six months, 40 hours/week; explicitly unpaid",
+              "sourceUrl": "https://tech.genmitra.com/careers/ui-ux-designer"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://tech.genmitra.com/careers",
+        "kind": "Published careers/role route; no message or submission",
+        "sourceUrl": "https://tech.genmitra.com/careers"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-11-29",
+    "researchedAt": "2026-11-30",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 358,
+    "directoryCount": 364,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-11-29"
+    "lastResearchRefresh": "2026-11-30"
   }
 }

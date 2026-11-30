@@ -1,6 +1,6 @@
 {
   "meta": {
-    "researchedAt": "2026-11-29",
+    "researchedAt": "2026-11-30",
     "collectorLastRun": "2026-10-23T15:37:35+00:00",
     "scheduleStatus": "Daily exact07:00 Asia/Kolkata search enabled from26October2026. Existing browser-local blacklist/progress preserved; background task cannot read private overrides.",
     "coverage": "Employer careers and public ATS, Indeed, Naukri, X, LinkedIn, YC, startup directories, Wellfound, India job boards, remote boards and Hacker News; access and zero-result limitations are recorded in sources.json.",
@@ -2013,7 +2013,7 @@
       "summary": "Figma, reusable components, design tokens, responsive and accessible interfaces, research and Hindi/English communication.",
       "nextAction": "Confirm current intake and three-to-six-month start window; employer description states remote India and INR30,000/month.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -2174,6 +2174,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "termReviewHistory": [
@@ -2366,7 +2371,7 @@
       "summary": "Portfolio showing design decisions and process, Figma, user research and design systems.",
       "nextAction": "Confirm cohort start date and three-to-six-month Bengaluru office commitment; INR35,000/month remains stated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -2527,6 +2532,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "termReviewHistory": [
@@ -3097,9 +3107,9 @@
       "companyId": "chiblu",
       "listingVerification": "older-listing",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "b783134b0da9d278cd04e1671250f3f1cda62b296863d8b7b4ac2eef465033c2"
       },
       "sourceCheckHistory": [
@@ -3261,6 +3271,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3953 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "b783134b0da9d278cd04e1671250f3f1cda62b296863d8b7b4ac2eef465033c2"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -3310,9 +3326,9 @@
       "lastPageFetched": "2026-11-28",
       "companyId": "neuralpath-technologies",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "1f1c008d0dea56e8388d0472a0a6db078d1e467dd2b35f9bb8e47ad499e9ca85"
       },
       "sourceCheckHistory": [
@@ -3474,6 +3490,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 6178 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "1f1c008d0dea56e8388d0472a0a6db078d1e467dd2b35f9bb8e47ad499e9ca85"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -3516,9 +3538,9 @@
       "summary": "Portfolio showing layout, typography and colour; Figma auto-layout and prototypes; component documentation and development handoff..",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "8bff83fdb1d6eb49e4150795960a59c5d238d2240c1e4768b61888552107391c"
       },
       "sourceCheckHistory": [
@@ -3680,6 +3702,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1082 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "8bff83fdb1d6eb49e4150795960a59c5d238d2240c1e4768b61888552107391c"
         }
       ],
       "companyId": "fit-krmrsolutions",
@@ -3736,9 +3764,9 @@
       "lastPageFetched": "2026-11-28",
       "companyId": "zavio",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "6f9eade4e9bc6d83cea66c3346479bd3d0076d645f81e629b81bad761adc984c"
       },
       "sourceCheckHistory": [
@@ -3900,6 +3928,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2591 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "6f9eade4e9bc6d83cea66c3346479bd3d0076d645f81e629b81bad761adc984c"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -3944,10 +3978,10 @@
       "listingVerification": "employer-original-advertised-pay-current-cohort-unconfirmed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "cf45a7f2f684b7f00073101414f250dd2f071d5aa0081a499ff6c369dfcdf0e0"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "55b62cb171e0d06704b6aa4ce84fb4027b2b7961c21dbbe1bc5f73ba944446ba"
       },
       "sourceCheckHistory": [
         {
@@ -4108,6 +4142,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2601 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "cf45a7f2f684b7f00073101414f250dd2f071d5aa0081a499ff6c369dfcdf0e0"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -4483,10 +4523,10 @@
       "benchmarkSummary": "Reported 15000–29000 INR/month; current listing pay undisclosed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "b2bd5144ec8513b3f65149b70bbe6a24808231b72bfffeeaf1621290690c3b8b"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "5e7452dd5f4e91c730f40000254908acf0b6411a3ad81e3371ef6e29a47ef5d6"
       },
       "sourceCheckHistory": [
         {
@@ -4647,6 +4687,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5465 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "b2bd5144ec8513b3f65149b70bbe6a24808231b72bfffeeaf1621290690c3b8b"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -4748,9 +4794,9 @@
       "benchmarkSummary": "Reported 10000–10000 INR/month; current listing pay undisclosed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "fb539b9691598a8ba5945a39cef9d73b8768ef668ef1f76eb365baf5a2b50a29"
       },
       "sourceCheckHistory": [
@@ -4912,6 +4958,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4250 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "fb539b9691598a8ba5945a39cef9d73b8768ef668ef1f76eb365baf5a2b50a29"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -5239,9 +5291,9 @@
       "benchmarkSummary": "Reported 19000–21000 INR/month; current listing pay undisclosed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
       "sourceCheckHistory": [
@@ -5403,6 +5455,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 0 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -6010,9 +6068,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "2b135ec1fb344800c86084b54a986dd74a4f4e0df79a7b390f6bd50ddb24cfb6"
       },
       "sourceCheckHistory": [
@@ -6174,6 +6232,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2078 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "2b135ec1fb344800c86084b54a986dd74a4f4e0df79a7b390f6bd50ddb24cfb6"
         }
       ],
       "termReviewHistory": [
@@ -6384,9 +6448,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "c5bda4eaf53ffc35afabcaa8c9066ab8268136a8e70b4f360946727cc00b13dc"
       },
       "sourceCheckHistory": [
@@ -6548,6 +6612,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3776 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "c5bda4eaf53ffc35afabcaa8c9066ab8268136a8e70b4f360946727cc00b13dc"
         }
       ],
       "researchObservations": [
@@ -6683,7 +6753,7 @@
       ],
       "lastPageFetched": "2026-11-08",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -6844,6 +6914,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "researchObservations": [
@@ -6908,9 +6983,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
       },
       "sourceCheckHistory": [
@@ -7072,6 +7147,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3153 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
         }
       ],
       "researchObservations": [
@@ -7122,9 +7203,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
       },
       "sourceCheckHistory": [
@@ -7286,6 +7367,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3153 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
         }
       ],
       "researchObservations": [
@@ -7386,9 +7473,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "35409a171a48cc7b790574f71f1809b936e22080d8b9ea38621d0e9f2a8d2b85"
       },
       "sourceCheckHistory": [
@@ -7550,6 +7637,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4900 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "35409a171a48cc7b790574f71f1809b936e22080d8b9ea38621d0e9f2a8d2b85"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -7638,9 +7731,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "442900f830a81d143dea754fd9a7b2935d82fd9ec71a5f51bccc09dea03ca2ff"
       },
       "sourceCheckHistory": [
@@ -7802,6 +7895,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4627 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "442900f830a81d143dea754fd9a7b2935d82fd9ec71a5f51bccc09dea03ca2ff"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -8046,9 +8145,9 @@
       "companyId": "victorflow",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "2cd6fb3fa3797dfadb8f5b93d70382a68f56f2fda5ad772f5c1495ecc0a5d197"
       },
       "sourceCheckHistory": [
@@ -8210,6 +8309,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3525 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "2cd6fb3fa3797dfadb8f5b93d70382a68f56f2fda5ad772f5c1495ecc0a5d197"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -8359,9 +8464,9 @@
       "companyId": "gunadhya-software-solutions",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "e0e29b776c1fc878a19ccf3a7f5f78a86592fd59a6dcf5a03d349c339b4d2ec1"
       },
       "sourceCheckHistory": [
@@ -8523,6 +8628,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4661 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "e0e29b776c1fc878a19ccf3a7f5f78a86592fd59a6dcf5a03d349c339b4d2ec1"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -8618,9 +8729,9 @@
       "companyId": "qoruz",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "ea862be81bf18c66ee213d5566cb4f8d225c42caf45188eb6a403ff7a385afaf"
       },
       "dateObservation": {
@@ -8788,6 +8899,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1609 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "ea862be81bf18c66ee213d5566cb4f8d225c42caf45188eb6a403ff7a385afaf"
         }
       ],
       "dateObservations": [
@@ -8917,10 +9034,10 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "4290c7fd030d113617aec6548b3e43643bd49d36e1f93fe91d1712b32233b65e"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "79839473f626bde4ca3c162a960f5f4d137ada4753b24fa58c418ae705c6fcfe"
       },
       "sourceCheckHistory": [
         {
@@ -9081,6 +9198,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 10265 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4290c7fd030d113617aec6548b3e43643bd49d36e1f93fe91d1712b32233b65e"
         }
       ],
       "researchObservations": [
@@ -9175,9 +9298,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "39ff5c77cc5e12ecaac2a74713e5e5149274d8441260c703341de315ea11f5e5"
       },
       "sourceCheckHistory": [
@@ -9337,6 +9460,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 16714 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "39ff5c77cc5e12ecaac2a74713e5e5149274d8441260c703341de315ea11f5e5"
         }
       ],
       "researchObservations": [
@@ -9529,9 +9658,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "642e14fc0590315ded7624824b2818dd59afb151c38b1a5964f3e85be7db03cf"
       },
       "sourceCheckHistory": [
@@ -9693,6 +9822,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 376 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "642e14fc0590315ded7624824b2818dd59afb151c38b1a5964f3e85be7db03cf"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -10093,10 +10228,10 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "dd8341a7b750b1924c5e42e2dd7bf88c0c8cb328ec1eb995036b85cff1936ee1"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "b626a503d61103c10a8e4c471c414118b98b5c8e89a7a6c0caab3dc2b54be426"
       },
       "sourceCheckHistory": [
         {
@@ -10257,6 +10392,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 6599 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "dd8341a7b750b1924c5e42e2dd7bf88c0c8cb328ec1eb995036b85cff1936ee1"
         }
       ],
       "termReviewHistory": [
@@ -10372,9 +10513,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "78217041c21d65bb440fc6ddd6b794edc7ff2f8462eb304dc2900df760c2d7ec"
       },
       "sourceCheckHistory": [
@@ -10536,6 +10677,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 22 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "78217041c21d65bb440fc6ddd6b794edc7ff2f8462eb304dc2900df760c2d7ec"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -10592,9 +10739,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "c7dcc9416a449f1f3f9ac45e44951063caf3157a4521da39d8d8cad7da54cefd"
       },
       "sourceCheckHistory": [
@@ -10756,6 +10903,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 22171 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "c7dcc9416a449f1f3f9ac45e44951063caf3157a4521da39d8d8cad7da54cefd"
         }
       ],
       "researchObservations": [
@@ -10826,9 +10979,9 @@
       "applicationInstructions": "Employer requests portfolio, resume and a short note about design technology and AI.",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "07a626b47d12633a7d73cac72358373ea82413ec181af266c3105fbbf9a32e7e"
       },
       "sourceCheckHistory": [
@@ -10990,6 +11143,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 52040 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "07a626b47d12633a7d73cac72358373ea82413ec181af266c3105fbbf9a32e7e"
         }
       ],
       "researchObservations": [
@@ -11065,9 +11224,9 @@
       "applicationInstructions": "Published careers contact for the Hyderabad product/UI internship; confirm paid terms before sending an application.",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "f0468b5f10a663eb33e6acc499b9247b412e962657381bdfef3292d9660fa0af"
       },
       "sourceCheckHistory": [
@@ -11229,6 +11388,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 13173 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "f0468b5f10a663eb33e6acc499b9247b412e962657381bdfef3292d9660fa0af"
         }
       ],
       "researchObservations": [
@@ -11297,9 +11462,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "171280029fb356e994641ea6be9dfba81aca82fab29cf73aa370eff47e99472d"
       },
       "sourceCheckHistory": [
@@ -11461,6 +11626,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5112 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "171280029fb356e994641ea6be9dfba81aca82fab29cf73aa370eff47e99472d"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -11522,9 +11693,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "4c1f09a3f025a0e7dfe0aa3aeb5ad0d3827fc44522e68cdb799c1158dba592b5"
       },
       "sourceCheckHistory": [
@@ -11686,6 +11857,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2448 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4c1f09a3f025a0e7dfe0aa3aeb5ad0d3827fc44522e68cdb799c1158dba592b5"
         }
       ],
       "researchObservations": [
@@ -11759,9 +11936,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "990302d0b69b703fa1a2c5982346367eb37644f91174b4b7a7786fa05a32959a"
       },
       "sourceCheckHistory": [
@@ -11923,6 +12100,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2106 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "990302d0b69b703fa1a2c5982346367eb37644f91174b4b7a7786fa05a32959a"
         }
       ],
       "researchObservations": [
@@ -12251,7 +12434,7 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-25",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -12414,6 +12597,11 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 404. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "researchObservations": [
@@ -12431,6 +12619,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://www.aeronsystems.com/careers/design-intern-visuals-ui-ux/",
           "note": "Normal exact original remainsHTTP 404;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://www.aeronsystems.com/careers/design-intern-visuals-ui-ux/",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -12492,9 +12685,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "6c1e19e3bffe52216efb198a207f60a470892784ca01ae88479f750528157456"
       },
       "sourceCheckHistory": [
@@ -12656,6 +12849,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2735 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "6c1e19e3bffe52216efb198a207f60a470892784ca01ae88479f750528157456"
         }
       ],
       "termReviewHistory": [
@@ -12747,7 +12946,7 @@
       "duration": "12 weeks",
       "lastPageFetched": "2026-11-24",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -12910,6 +13109,11 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 404. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "termReviewHistory": [
@@ -12997,6 +13201,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://suthartech.com/internships/ui-ux-design-intern",
           "note": "Normal exact original remainsHTTP 404;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://suthartech.com/internships/ui-ux-design-intern",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -13058,9 +13267,9 @@
       "applicationDeadline": "2027-01-24",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "85f3428a5c162c954ace4f745cfdcd4ecd5476e6e101cdef36dc4028655c6f9e"
       },
       "sourceCheckHistory": [
@@ -13222,6 +13431,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 13429 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "85f3428a5c162c954ace4f745cfdcd4ecd5476e6e101cdef36dc4028655c6f9e"
         }
       ],
       "termReviewHistory": [
@@ -13296,9 +13511,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "fd611ee3d104e27db689585b76222af7b19304335832baae5ae70d16ea34a87d"
       },
       "sourceCheckHistory": [
@@ -13460,6 +13675,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2873 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "fd611ee3d104e27db689585b76222af7b19304335832baae5ae70d16ea34a87d"
         }
       ],
       "researchObservations": [
@@ -13553,7 +13774,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -13592,6 +13813,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "listingHistory": [
@@ -13751,7 +13977,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -13912,6 +14138,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "researchObservations": [
@@ -13982,7 +14213,7 @@
       "automationNotes": "Read-only research; no application, form or employer message submitted.",
       "listingVerification": "board-detail",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -14143,6 +14374,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -14272,9 +14508,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "9eb1f04553f30799c423647323dcbc898efe1ed1610178496f3fcfc29215746e"
       },
       "sourceCheckHistory": [
@@ -14436,6 +14672,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4677 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "9eb1f04553f30799c423647323dcbc898efe1ed1610178496f3fcfc29215746e"
         }
       ],
       "researchObservations": [
@@ -14509,9 +14751,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "ddc798a8d9df0782fe7f19577318ba81f192ebfea56863e19993ce4ab914425d"
       },
       "sourceCheckHistory": [
@@ -14673,6 +14915,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1923 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "ddc798a8d9df0782fe7f19577318ba81f192ebfea56863e19993ce4ab914425d"
         }
       ],
       "researchObservations": [
@@ -14750,9 +14998,9 @@
       "email": "careers@alignminds.com",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "35e712741eff47c4bd9bde086f20c5b67f2089ba85eb29dbbcc8ffdf58ff72e9"
       },
       "sourceCheckHistory": [
@@ -14914,6 +15162,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1803 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "35e712741eff47c4bd9bde086f20c5b67f2089ba85eb29dbbcc8ffdf58ff72e9"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -14967,7 +15221,7 @@
       "automationNotes": "Read-only public research; no application, form or employer message submitted.",
       "listingVerification": "public-job-detail",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -15128,6 +15382,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -15187,9 +15446,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "d699f91d60261167d1f4950073e8de46f0fb0147969c2c16215cbbfa0fa8e525"
       },
       "sourceCheckHistory": [
@@ -15351,6 +15610,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 6369 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "d699f91d60261167d1f4950073e8de46f0fb0147969c2c16215cbbfa0fa8e525"
         }
       ],
       "termReviewHistory": [
@@ -15467,9 +15732,9 @@
       "automationNotes": "Public read-only research. No form, application or employer message sent.",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "67688edca9782bac151d0c28cb1128a18de53cda0527855284e05400e6c2dd7e"
       },
       "sourceCheckHistory": [
@@ -15626,6 +15891,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2275 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "67688edca9782bac151d0c28cb1128a18de53cda0527855284e05400e6c2dd7e"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -15713,9 +15984,9 @@
       },
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "16cd0e837da5420e19b8174836f63ca1863245c9585b7b5b464c2a4ae29aef3c"
       },
       "sourceCheckHistory": [
@@ -15872,6 +16143,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3254 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "16cd0e837da5420e19b8174836f63ca1863245c9585b7b5b464c2a4ae29aef3c"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -15931,9 +16208,9 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, form or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "4ef5860349c837e2a6ce88d7a8e926a7f0e3a0374fa7b6872dd9428c3c5a386e"
       },
       "lastPageFetched": "2026-11-28",
@@ -16086,6 +16363,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5312 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4ef5860349c837e2a6ce88d7a8e926a7f0e3a0374fa7b6872dd9428c3c5a386e"
         }
       ],
       "termReviewHistory": [
@@ -16226,7 +16509,7 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, form or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -16380,6 +16663,11 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 404. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "researchObservations": [
@@ -16408,6 +16696,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://www.humanx.io/job-roles/product-design-intern",
           "note": "Normal exact original remainsHTTP 404;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://www.humanx.io/job-roles/product-design-intern",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -16466,7 +16759,7 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, form or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -16620,6 +16913,11 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 404. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "researchObservations": [
@@ -16643,6 +16941,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://www.humanx.io/job-roles/product-designer-1",
           "note": "Normal exact original remainsHTTP 404;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://www.humanx.io/job-roles/product-designer-1",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -16697,9 +17000,9 @@
       "email": "careers@storestory.in",
       "applicationMethod": "Published role application email; no email sent",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "54fbdafa05da6f702620c22685a87e9132d65d6501d3232b79c915045adba1d3"
       },
       "lastPageFetched": "2026-11-28",
@@ -16847,6 +17150,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1897 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "54fbdafa05da6f702620c22685a87e9132d65d6501d3232b79c915045adba1d3"
         }
       ],
       "researchObservations": [
@@ -16941,9 +17250,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "bb3cbef06e9f872a18afd47e0b301d95469214c72403e07c94566b6132d21d4a"
       },
       "lastPageFetched": "2026-11-28",
@@ -17091,6 +17400,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 92 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "bb3cbef06e9f872a18afd47e0b301d95469214c72403e07c94566b6132d21d4a"
         }
       ],
       "termReviewHistory": [
@@ -17159,9 +17474,9 @@
       "automationNotes": "Public read-only research; no application, form or employer message sent.",
       "email": "hrpaoyaila@gmail.com",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "d3c33bcedd3e901636841866e917dc1f03fcbaee2d13b68a5c1c16b520c4dc58"
       },
       "lastPageFetched": "2026-11-28",
@@ -17309,6 +17624,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3501 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "d3c33bcedd3e901636841866e917dc1f03fcbaee2d13b68a5c1c16b520c4dc58"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -17390,10 +17711,10 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "8f3fba415945390230d944928c70991b90d1da3f20fcd8842194a77a3fdab290"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "4b25365b19d0bd89e25ae55de8f9b85cfec4ed6943080c248f5f26e52e70f272"
       },
       "lastPageFetched": "2026-11-28",
       "sourceCheckHistory": [
@@ -17540,6 +17861,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4079 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "8f3fba415945390230d944928c70991b90d1da3f20fcd8842194a77a3fdab290"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -17592,9 +17919,9 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, message or form submission initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "320c20dd8e41a3a8105874c78e8703b6e4eb98ff05dd2438e0b155d86a871d46"
       },
       "lastPageFetched": "2026-11-28",
@@ -17745,6 +18072,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1904 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "320c20dd8e41a3a8105874c78e8703b6e4eb98ff05dd2438e0b155d86a871d46"
         }
       ],
       "researchObservations": [
@@ -17808,9 +18141,9 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, message or form submission initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "a1400f70145b6a13eac2a77d37c337bf8f16ab8eee02b7caddaee975dd9cbfd2"
       },
       "lastPageFetched": "2026-11-28",
@@ -17959,6 +18292,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1924 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "a1400f70145b6a13eac2a77d37c337bf8f16ab8eee02b7caddaee975dd9cbfd2"
         }
       ],
       "researchObservations": [
@@ -18058,9 +18397,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "522d2581cf224b7319306593170d7ca7e595ab162b39ac4d0f360523b2ec1575"
       },
       "lastPageFetched": "2026-11-28",
@@ -18213,6 +18552,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3190 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "522d2581cf224b7319306593170d7ca7e595ab162b39ac4d0f360523b2ec1575"
         }
       ],
       "researchObservations": [
@@ -18302,9 +18647,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "e74a0503f5ce6dcee4b1810780112deb2b845503685946e7eac71464e084fd89"
       },
       "lastPageFetched": "2026-11-28",
@@ -18448,6 +18793,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 10953 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "e74a0503f5ce6dcee4b1810780112deb2b845503685946e7eac71464e084fd89"
         }
       ],
       "researchObservations": [
@@ -18509,9 +18860,9 @@
       "applicationMethod": "Employer-published route; manual review required",
       "automationNotes": "Read-only public research; no application, form, interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "963c546c23f3c3c6ce1b2eb3cb7be152eda7983b0027855dadbdea89830ef595"
       },
       "lastPageFetched": "2026-11-28",
@@ -18655,6 +19006,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4268 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "963c546c23f3c3c6ce1b2eb3cb7be152eda7983b0027855dadbdea89830ef595"
         }
       ],
       "researchObservations": [
@@ -18954,7 +19311,7 @@
       "applicationMethod": "Employer-published route;manual review required",
       "automationNotes": "Read-only public research;no application,form,AI interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -18979,6 +19336,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://www.ytt.global/careers/ux-designer-intern",
           "note": "Normal exact original remainsHTTP 404;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://www.ytt.global/careers/ux-designer-intern",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ],
       "sourceCheckHistory": [
@@ -19110,6 +19472,11 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 404. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -19165,9 +19532,9 @@
       "applicationMethod": "Employer-published route;manual review required",
       "automationNotes": "Read-only public research;no application,form,AI interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "2b9f9872b718bf3a8a35719b68229fd67e62a47f9a3dfd8e0b096dae820b5c27"
       },
       "lastPageFetched": "2026-11-28",
@@ -19312,6 +19679,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 716 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "2b9f9872b718bf3a8a35719b68229fd67e62a47f9a3dfd8e0b096dae820b5c27"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -19366,9 +19739,9 @@
       "applicationMethod": "Employer-published route;manual review required",
       "automationNotes": "Read-only public research;no application,form,AI interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "246e2a41456ab4cd915ea8a408d14593de2a337a764fd914f57d08a6a85717c4"
       },
       "lastPageFetched": "2026-11-28",
@@ -19508,6 +19881,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 6273 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "246e2a41456ab4cd915ea8a408d14593de2a337a764fd914f57d08a6a85717c4"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -19562,9 +19941,9 @@
       "applicationMethod": "Published employer form;manual review and submission",
       "automationNotes": "Research only;no form,exercise,application or message sent.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "7dbd785ce5f05b34924685f5ef9edd2451791ff143ca22f5a8db0bcb19b8b761"
       },
       "lastPageFetched": "2026-11-28",
@@ -19699,6 +20078,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3315 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "7dbd785ce5f05b34924685f5ef9edd2451791ff143ca22f5a8db0bcb19b8b761"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -20058,9 +20443,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "7187a61e6d41eef42b50b6008783e8f4ff97c01c25c10f35411d2ab6cde9226d"
       },
       "lastPageFetched": "2026-11-28",
@@ -20190,6 +20575,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5527 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "7187a61e6d41eef42b50b6008783e8f4ff97c01c25c10f35411d2ab6cde9226d"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -20246,9 +20637,9 @@
       "automationNotes": "No application or employer message sent. A readable public page does not mean authenticated account access.",
       "applicationDeadline": "2026-12-05",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "1a57a0f5c08f7442329369ef450201621066dcaf452898a9fe5189701382c53f"
       },
       "lastPageFetched": "2026-11-28",
@@ -20428,6 +20819,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 12924 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "1a57a0f5c08f7442329369ef450201621066dcaf452898a9fe5189701382c53f"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -20497,9 +20894,9 @@
         "verifiedMonthlyAmount": false
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "50190160902d432c3d05881bc2e3f7d7115583d1b86daf1064cb8607956a0ce6"
       },
       "lastPageFetched": "2026-11-28",
@@ -20649,6 +21046,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 6202 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "50190160902d432c3d05881bc2e3f7d7115583d1b86daf1064cb8607956a0ce6"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -20716,7 +21119,7 @@
         "resolution": "Monthly listing amount established from explicit description; confirm written terms"
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -20756,6 +21159,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://wellfound.com/jobs/4691346-ui-ux-design-intern",
           "note": "Normal exact original remainsHTTP 410;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://wellfound.com/jobs/4691346-ui-ux-design-intern",
+          "note": "Exact normal URL returned HTTP 410. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ],
       "sourceCheckHistory": [
@@ -20872,6 +21280,11 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 410. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 410"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -21129,10 +21542,10 @@
       "automationNotes": "No application, form submission or employer message sent. Public evidence does not establish authenticated browser access.",
       "applicationEmail": "hr.fute3@gmail.com",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "4faf545991935d63b4a129ab0235ffe08607fa15e950225197706f35d52edf7c"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "73d2738664b2c280c9c26397a2a247ef26bbe40a62db7f15676c3ddb108dc3c2"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -21271,6 +21684,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5177 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4faf545991935d63b4a129ab0235ffe08607fa15e950225197706f35d52edf7c"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -21342,9 +21761,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "0dbe6b470966b6a023f39f10205946167dfb1b1df32b6da177635411b5e5ecad"
       },
       "lastPageFetched": "2026-11-28",
@@ -21462,6 +21881,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 58 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "0dbe6b470966b6a023f39f10205946167dfb1b1df32b6da177635411b5e5ecad"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -21520,10 +21945,10 @@
       "platformPostedAt": "2026-07-02",
       "applicationDeadline": "2026-12-29",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "ab0656d1059096b7fc8d94689f652675ea48fb51498fa56db85b0fa8457d7887"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "70f3bd0ef5c8cac4c5a4aa0e4d783b546361d597cbaaf7321753decbee6e8b59"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -21657,6 +22082,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8586 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "ab0656d1059096b7fc8d94689f652675ea48fb51498fa56db85b0fa8457d7887"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -21727,9 +22158,9 @@
       "automationNotes": "No application, form submission or employer message sent. Public evidence does not establish authenticated browser access.",
       "applicationEmail": "mayur.lunawat@99px.in",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "6f96584d2c3cca8a47ea19dfe57f6ae3cd4a9d15f33ce0a76c07563667210896"
       },
       "lastPageFetched": "2026-11-28",
@@ -21859,6 +22290,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1654 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "6f96584d2c3cca8a47ea19dfe57f6ae3cd4a9d15f33ce0a76c07563667210896"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -21928,7 +22365,7 @@
         "note": "Older advert now redirects to category. Not pay for current4476413333, not a received offer."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -22044,6 +22481,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -22125,7 +22567,7 @@
         "note": "Historical/indexed advertised stipend, not a verified current offer or salary survey. Mirror updated13October2026; original date unknown."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -22241,6 +22683,11 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -22478,10 +22925,10 @@
         "note": "Platform/mirror date, not employer-original posting. Amount not independently corroborated; not a received offer."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "44e4c1afa37cf1635a7fb7a9389d9964acec3d5a4a559d44f8d4fad9a01341a0"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "13471b24bb2dbf3db795a1af5a826719cab486af5e82f9285521808c40f4d2ac"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -22600,6 +23047,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5535 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "44e4c1afa37cf1635a7fb7a9389d9964acec3d5a4a559d44f8d4fad9a01341a0"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -22658,10 +23111,10 @@
       "platformPostedAt": "2026-11-05",
       "applicationDeadline": "2026-12-14",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "6c7d36fe6fc0337723370be1b3aef4e54e98aba0ebb47fb9fa5a4ab6b36b2e4d"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "7c50b9ab81222c05f8009a3a20debeb0491145c540b1075e24fe118ea0507ea0"
       },
       "lastPageFetchedAt": "2026-11-10",
       "researchObservations": [
@@ -22800,6 +23253,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8142 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "6c7d36fe6fc0337723370be1b3aef4e54e98aba0ebb47fb9fa5a4ab6b36b2e4d"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -22859,10 +23318,10 @@
       "platformPostedAt": "2026-11-05",
       "applicationDeadline": "2027-01-06",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "b650c0a40049297ac4f7bed18cbcdc91bd0baf1185860f5c426d01ed8c98ec81"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "fa9038847e5729df233e3c26ea43afd13a4b4dd23afb84273b5e21f7b532c513"
       },
       "lastPageFetchedAt": "2026-11-10",
       "researchObservations": [
@@ -23001,6 +23460,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8204 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "b650c0a40049297ac4f7bed18cbcdc91bd0baf1185860f5c426d01ed8c98ec81"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -23059,10 +23524,10 @@
       "platformPostedAt": "2026-11-05",
       "applicationDeadline": "2026-12-07",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "1c9d3e19a438db06c1680766dddd014a3bf16299926944a6cc6c04994a563253"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "c9f8e8e50db3c0f180fdcfea628c707cdf802e48527cafda21ca02f2815e78d6"
       },
       "lastPageFetchedAt": "2026-11-10",
       "researchObservations": [
@@ -23176,6 +23641,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8297 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "1c9d3e19a438db06c1680766dddd014a3bf16299926944a6cc6c04994a563253"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -23230,9 +23701,9 @@
       "applicationMethod": "Careers page links to general website contact section for portfolio/CV with role title;internship-enquiry purpose,not a guessed HR email",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "a083c27dbec29a54ab004e17fef4db685664352e11cf2db458888cfb5b71d947"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -23347,6 +23818,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1432 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "a083c27dbec29a54ab004e17fef4db685664352e11cf2db458888cfb5b71d947"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -23750,9 +24227,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "7f5b2ea4ead59bd1de65b8c2264c4f445157e860b70a8614c95567bd11493488"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -23858,6 +24335,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2560 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "7f5b2ea4ead59bd1de65b8c2264c4f445157e860b70a8614c95567bd11493488"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -23917,9 +24400,9 @@
       "applicationMethod": "Published public application route; manual user submission only",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "450bedf3492541c0a1e68277b57cc2369dc9e34da5dd9858d3c4c73d2ae684e4"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -24035,6 +24518,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 18421 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "450bedf3492541c0a1e68277b57cc2369dc9e34da5dd9858d3c4c73d2ae684e4"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -24089,9 +24578,9 @@
       "applicationMethod": "Published public application route; manual user submission only",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "52f389ebfb645d84a4a129022cdbd42607ad34ab17ce62f4fc118d1dc1332c21"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -24202,6 +24691,12 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3638 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "52f389ebfb645d84a4a129022cdbd42607ad34ab17ce62f4fc118d1dc1332c21"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -24252,7 +24747,7 @@
       "applicationMethod": "Published public application route; manual user submission only",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -24292,6 +24787,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://pixelarc.co.in/syndicates/join/",
           "note": "Normal exact original remainsHTTP 404;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://pixelarc.co.in/syndicates/join/",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ],
       "sourceCheckHistory": [
@@ -24389,6 +24889,11 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 404. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "lastPageFetched": "2026-11-22"
@@ -24547,13 +25052,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8245 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "70a7bc85547a3fda76f5288011fae12c78482473c49d3e8bf3de27c307d3987d"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "70a7bc85547a3fda76f5288011fae12c78482473c49d3e8bf3de27c307d3987d"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "5b40193b25f809b8a4ebb39ac86095b349fba18803d58334e010cecec8a52fda"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -24758,10 +25269,15 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 410. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 410"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -24786,6 +25302,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://wellfound.com/jobs/4985537-design-intern",
           "note": "Normal exact original remainsHTTP 410;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://wellfound.com/jobs/4985537-design-intern",
+          "note": "Exact normal URL returned HTTP 410. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ]
     },
@@ -25125,13 +25646,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3426 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "1e46c77251cc2e967b95a31c3c58a7aa6c1214c7914f442ae19079c980056f2d"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "1e46c77251cc2e967b95a31c3c58a7aa6c1214c7914f442ae19079c980056f2d"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "df7a61a0c88f0ecee3c885e2fc461d3cf30cda98818e2786b99c935239792dac"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -25301,10 +25828,15 @@
           "checkedAt": "2026-11-28",
           "status": "missing",
           "note": "HTTP 410. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "missing",
+          "note": "HTTP 410"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -25325,6 +25857,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://wellfound.com/jobs/4261038-ui-ux-design-intern-cop-drop",
           "note": "Normal exact original remainsHTTP 410;current eligible intake unresolved,not an employer-closure claim. Retain priorpay/requirements andseek current published application route."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://wellfound.com/jobs/4261038-ui-ux-design-intern-cop-drop",
+          "note": "Exact normal URL returned HTTP 410. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
         }
       ]
     },
@@ -25887,13 +26424,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 7026 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "378aab294df6702c8946221f684637516642261d2ffb37c4c9884d672ad299ed"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "378aab294df6702c8946221f684637516642261d2ffb37c4c9884d672ad299ed"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "85821a7ef7841a8c22c0541b8fe326802bc8d69e313be56a898f3844b511d7d9"
       },
       "lastPageFetched": "2026-11-28",
       "listingHistory": [
@@ -26056,12 +26599,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2056 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "e2eea269345dd142bb4683fdfcaaa3b593fce0c80db9f046c3941391538f3870"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "e2eea269345dd142bb4683fdfcaaa3b593fce0c80db9f046c3941391538f3870"
       },
       "lastPageFetched": "2026-11-28",
@@ -26240,12 +26789,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2769 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "be66e7b9319b2b1de2e4d0b64fa20ebefcfad1258bf3595a6a68b195b095b6de"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "be66e7b9319b2b1de2e4d0b64fa20ebefcfad1258bf3595a6a68b195b095b6de"
       },
       "lastPageFetched": "2026-11-28",
@@ -26433,12 +26988,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 10056 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "49744a12cf45dcd01f854aa307aaaad4fa47f0f3d9d648c24a5895c233a4019c"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "49744a12cf45dcd01f854aa307aaaad4fa47f0f3d9d648c24a5895c233a4019c"
       },
       "lastPageFetched": "2026-11-28",
@@ -26611,13 +27172,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4721 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4071bb1cb618a81cd8a6b45ee26fcbaaa28acaa973fb1ae493aa10752037f09f"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "4071bb1cb618a81cd8a6b45ee26fcbaaa28acaa973fb1ae493aa10752037f09f"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "531554fe8c113ad48b7e6a6b2a80b199d8db4f806a3a6467b1273f3ea04a620b"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -26886,13 +27453,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3603 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "388b919ef0de19f6fcfc97e25d0f575c621129d7ffb9d3648042c0d571851499"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "388b919ef0de19f6fcfc97e25d0f575c621129d7ffb9d3648042c0d571851499"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "e824caf0ec49a667f4470238c9ce4bc2ed2b6745bb8af1631e457bf6992993f1"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -27316,10 +27889,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -27471,12 +28049,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4006 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "27538d906f4d7090fe6d2f2711e8be4d48f7bec03ea618d8fca19dcdc5de48e1"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "27538d906f4d7090fe6d2f2711e8be4d48f7bec03ea618d8fca19dcdc5de48e1"
       },
       "lastPageFetched": "2026-11-28",
@@ -27841,12 +28425,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2911 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "ad70d3a5d7f9e5c7b1594f7745a9f684044f87128f0e0b92455ab708344887c6"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "ad70d3a5d7f9e5c7b1594f7745a9f684044f87128f0e0b92455ab708344887c6"
       },
       "lastPageFetched": "2026-11-28"
@@ -27971,12 +28561,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 10439 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "a4d6d58758907c651554011b4aa0637e6d55ac0b26bf43efebda9a131b803124"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "a4d6d58758907c651554011b4aa0637e6d55ac0b26bf43efebda9a131b803124"
       },
       "lastPageFetched": "2026-11-28"
@@ -28247,12 +28843,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4152 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "e7722043d818cd9d1dd2f861793c040234800af781aa2b768c9553bcbffbf24b"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "e7722043d818cd9d1dd2f861793c040234800af781aa2b768c9553bcbffbf24b"
       },
       "lastPageFetched": "2026-11-28",
@@ -28423,12 +29025,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2876 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "28976bd7a0c043f3e7ac811b28492792819f7a0b74c70190cd1f42bf2d4b4287"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "28976bd7a0c043f3e7ac811b28492792819f7a0b74c70190cd1f42bf2d4b4287"
       },
       "lastPageFetched": "2026-11-28",
@@ -28565,12 +29173,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 34928 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4344a3caa9ae30a4d0d01b7b3e4236e16dcfaeff3611004f335062ac050f7022"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "4344a3caa9ae30a4d0d01b7b3e4236e16dcfaeff3611004f335062ac050f7022"
       },
       "lastPageFetched": "2026-11-28",
@@ -28715,12 +29329,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 10597 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "01c115eadbea9893cca339edc214415e23ec741fbcc122316763c44e8c00e37e"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "01c115eadbea9893cca339edc214415e23ec741fbcc122316763c44e8c00e37e"
       },
       "lastPageFetched": "2026-11-28",
@@ -28838,12 +29458,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3783 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "55ab334151d2e364524bb49e9ccdd782eb4f1d369e8f1f246a2e3b8190713737"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "55ab334151d2e364524bb49e9ccdd782eb4f1d369e8f1f246a2e3b8190713737"
       },
       "lastPageFetched": "2026-11-28"
@@ -28955,10 +29581,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -29074,12 +29705,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5317 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "3f2625e52adb9028c488c12638da148d7cab11ece9d68736f43a3d025314a7b7"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "3f2625e52adb9028c488c12638da148d7cab11ece9d68736f43a3d025314a7b7"
       },
       "lastPageFetched": "2026-11-28",
@@ -29201,12 +29838,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 13121 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "5402e5c8c4b2afe3e9e3b0854501d70303c04a0cd21dadaf7c483e6155778d24"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "5402e5c8c4b2afe3e9e3b0854501d70303c04a0cd21dadaf7c483e6155778d24"
       },
       "lastPageFetched": "2026-11-28",
@@ -29318,12 +29961,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8760 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "ccc15dbf6a03746cbbb5e256aaa75223e72f0542759708d9940199384edc93af"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "ccc15dbf6a03746cbbb5e256aaa75223e72f0542759708d9940199384edc93af"
       },
       "lastPageFetched": "2026-11-28",
@@ -29450,10 +30099,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -29805,13 +30459,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 11917 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "8cf052691ac1a8cb3c74de053e48fe58d97ae9866eb63bec8bc78de8fdc21a0f"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "8cf052691ac1a8cb3c74de053e48fe58d97ae9866eb63bec8bc78de8fdc21a0f"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "73fc5229e1abef978cd5ad5c66980708f2d5c356cf0d47e6bc9e4117b950d8bc"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -29916,12 +30576,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3296 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "558d5dba035bc46feccd9f0dbf780f8dc841ae347fe5c5fee504d18ba3d0f06a"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "558d5dba035bc46feccd9f0dbf780f8dc841ae347fe5c5fee504d18ba3d0f06a"
       },
       "lastPageFetched": "2026-11-28",
@@ -30033,12 +30699,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3859 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "2dd01b7382b1755e5a56c7eea692d41493f2fe548066c1c5372aa5e0edcb55c8"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "2dd01b7382b1755e5a56c7eea692d41493f2fe548066c1c5372aa5e0edcb55c8"
       },
       "lastPageFetched": "2026-11-28",
@@ -30144,12 +30816,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8864 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "0c42b2470d6b5d8850367913431a4ff9b1a955f193f8781acb3b6ec5cf58c066"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "0c42b2470d6b5d8850367913431a4ff9b1a955f193f8781acb3b6ec5cf58c066"
       },
       "lastPageFetched": "2026-11-28"
@@ -30248,12 +30926,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4008 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "9e365180b908fd3c3c147ac798b5c13bda24631bbd7e7076ec3462011eba47ae"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "9e365180b908fd3c3c147ac798b5c13bda24631bbd7e7076ec3462011eba47ae"
       },
       "lastPageFetched": "2026-11-28"
@@ -30435,12 +31119,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 1994 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "6ece256e311c6d9ead651c7163e1797a632d3951dee44da3164d5f67f8329227"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "6ece256e311c6d9ead651c7163e1797a632d3951dee44da3164d5f67f8329227"
       },
       "lastPageFetched": "2026-11-28"
@@ -30529,12 +31219,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 2573 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "fe4c4c993cc3877a7ef8f3e04b1eeea17a067af431fb276c6344cb6aee55578e"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "fe4c4c993cc3877a7ef8f3e04b1eeea17a067af431fb276c6344cb6aee55578e"
       },
       "lastPageFetched": "2026-11-28"
@@ -30649,12 +31345,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4775 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4d009e88f6da6126d0e2bb6601056b343b4c17b1ea04e4efd4bff7bd07c45883"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "4d009e88f6da6126d0e2bb6601056b343b4c17b1ea04e4efd4bff7bd07c45883"
       },
       "lastPageFetched": "2026-11-28"
@@ -30755,10 +31457,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -30876,10 +31583,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -30992,15 +31704,29 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3057 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4e5df72c3835776c0caac5c14805143d6514b91d787c5aa3d33fddffcafc2f98"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "4e5df72c3835776c0caac5c14805143d6514b91d787c5aa3d33fddffcafc2f98"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "b611b1b547a29f34cd28c9ca841c4af9ba5167cee742eddb834a5d19ccee5ad1"
       },
-      "lastPageFetched": "2026-11-28"
+      "lastPageFetched": "2026-11-28",
+      "additionalSources": [
+        {
+          "platform": "Indeed",
+          "url": "https://in.indeed.com/viewjob?jk=7aad1192a3a50838",
+          "sourceJobId": "7aad1192a3a50838",
+          "note": "Same employer/title, Ahmedabad WFO fresher 0–6 months; salary absent in this matching advert. No pay transferred or extra headcount inferred."
+        }
+      ]
     },
     {
       "id": "wellfound-credxhire-uiux-5130402",
@@ -31116,15 +31842,36 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 7132 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "ec2d243184a02e61221920bcb25554b254fb26d4b23ac6c2ef35d6a77c5257d1"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "ec2d243184a02e61221920bcb25554b254fb26d4b23ac6c2ef35d6a77c5257d1"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "c4dc9a72bc8a5e9f3094f0def7b6635ae7dad94c277778c8f70d02bf1a1694f3"
       },
-      "lastPageFetched": "2026-11-28"
+      "lastPageFetched": "2026-11-28",
+      "additionalSources": [
+        {
+          "platform": "Cutshort",
+          "url": "https://cutshort.io/job/Junior-UI-UX-designer-Hyderabad-CredX-axhpl3Lh",
+          "sourceJobId": "axhpl3Lh",
+          "note": "Header CredX, body explicitly CredXHire; related Hyderabad office junior 1–3 years advert. INR 3–4 lakh/year differs from retained Wellfound 3–5 lakh/year. Relationship retained; no extra headcount or pay overwrite. Cutshort 18 November is platform date, not independently verified original publication."
+        }
+      ],
+      "researchObservations": [
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://cutshort.io/job/Junior-UI-UX-designer-Hyderabad-CredX-axhpl3Lh",
+          "note": "Related Cutshort role range is INR 3–4 lakh/year, against retained 5130402 INR 3–5 lakh/year. Confirm exact requisition/contract; professional 1–3 years remains a stretch, not a fresher guarantee."
+        }
+      ]
     },
     {
       "id": "shine-webential-uiux-trainee-19864934",
@@ -31221,12 +31968,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4952 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "f444be64aef9e1297e8bb8ba035dd950b503da47348b3e0a028dd4a42888e910"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "f444be64aef9e1297e8bb8ba035dd950b503da47348b3e0a028dd4a42888e910"
       },
       "lastPageFetched": "2026-11-28"
@@ -31322,13 +32075,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 5297 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "a51306d70538740ba479e811074e76fba9ef46f220456894cd0a7496c2869ca7"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "a51306d70538740ba479e811074e76fba9ef46f220456894cd0a7496c2869ca7"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "b74ffed49194761d823874d73d1dac59e81afb34335c8ace8d501d5876fe9db3"
       },
       "lastPageFetched": "2026-11-28"
     },
@@ -31434,10 +32193,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -31525,13 +32289,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8053 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "51d9968c4570a52d4cb97998af7cf29628fd2a473a4a19c9136ce496b7d68ffd"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "51d9968c4570a52d4cb97998af7cf29628fd2a473a4a19c9136ce496b7d68ffd"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "020fc509708a6363967c054d3d20e4d695601066945b44be4018c78bcae80e0a"
       },
       "lastPageFetched": "2026-11-28"
     },
@@ -31614,13 +32384,19 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 21718 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "ee12d292010f4dc6cdaa896d07200157bc92dfa5c8d2af4e94e59743dbf64c56"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "ee12d292010f4dc6cdaa896d07200157bc92dfa5c8d2af4e94e59743dbf64c56"
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "7821eb486e52458800212c09431f54a0f1e47d22d4d487a31d7d03a43bc302a8"
       },
       "lastPageFetched": "2026-11-28"
     },
@@ -31704,15 +32480,27 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 3757 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "8bd2865bfcfcd4b122c8a356398a9037948de4d9028634bc58be391d752fed04"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
-        "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "8bd2865bfcfcd4b122c8a356398a9037948de4d9028634bc58be391d752fed04"
+        "checkedAt": "2026-11-30",
+        "status": "missing",
+        "note": "HTTP 404"
       },
-      "lastPageFetched": "2026-11-28"
+      "lastPageFetched": "2026-11-28",
+      "researchObservations": [
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://we3vision.com/careers/ui-ux-designer",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
+        }
+      ]
     },
     {
       "id": "careers-arm-infotech-uiux-trainee",
@@ -31795,12 +32583,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 7577 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "26ec83f53995fd25dfa822c1327a24a72f211ac5cd95a3d28a464739f730c0f7"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "26ec83f53995fd25dfa822c1327a24a72f211ac5cd95a3d28a464739f730c0f7"
       },
       "lastPageFetched": "2026-11-28"
@@ -31880,12 +32674,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 7362 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "8b82d5610a214c9556712e0ecd211b1ab1ab3829bff77f5c7f83ff07124ab589"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "8b82d5610a214c9556712e0ecd211b1ab1ab3829bff77f5c7f83ff07124ab589"
       },
       "lastPageFetched": "2026-11-28"
@@ -31980,10 +32780,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -32064,15 +32869,27 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 4815 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "7b31372a33ef308968a694426840ffbf1fac2d131313d192c2dd5513c3d6bd82"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
-        "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "7b31372a33ef308968a694426840ffbf1fac2d131313d192c2dd5513c3d6bd82"
+        "checkedAt": "2026-11-30",
+        "status": "missing",
+        "note": "HTTP 404"
       },
-      "lastPageFetched": "2026-11-28"
+      "lastPageFetched": "2026-11-28",
+      "researchObservations": [
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=bd9348158552cfce",
+          "note": "Exact normal URL returned HTTP 404. Availability unresolved; no employer closure inferred. Preserve prior evidence and seek a current exact employer route."
+        }
+      ]
     },
     {
       "id": "linkedin-post-comming-uiux-intern-7529988955732140032",
@@ -32180,10 +32997,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -32207,6 +33029,11 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://www.linkedin.com/posts/nishij0_hiring-uiux-productdesign-activity-7529988955732140032-jXIL",
           "note": "Exact research extract crawl-labelledyesterday shows6d;prior relativeage andderived21November activity date retained separately. Body remainsremote,sixmonths,paidwithoutamount,students/recentgraduates. No new originalpost or renewedcohort inferred."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://www.linkedin.com/posts/nishij0_hiring-uiux-productdesign-activity-7529988955732140032-jXIL",
+          "note": "Retained exact public extract checked; original derived 21 November activity date preserved. Crawl/relative labels do not establish a renewed cohort. Remote six-month paid amount unknown terms remain held."
         }
       ]
     },
@@ -32310,10 +33137,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -32387,12 +33219,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 7436 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "793e7dafcd2bb8e5eaf949f5335ed2605ec697e9150d3f932db3f8d1ecc9573f"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "793e7dafcd2bb8e5eaf949f5335ed2605ec697e9150d3f932db3f8d1ecc9573f"
       },
       "lastPageFetched": "2026-11-28"
@@ -32466,12 +33304,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 12 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "4b269f1839a3c56792bf0af5f55c804b5eaed4e8c8e393fb850b96304530faf5"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "4b269f1839a3c56792bf0af5f55c804b5eaed4e8c8e393fb850b96304530faf5"
       },
       "lastPageFetched": "2026-11-28"
@@ -32547,12 +33391,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8483 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "a8ae76c86347bf8ee44615f569c2387055cc83c8a02324e2e9512b2ef28d7c95"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "a8ae76c86347bf8ee44615f569c2387055cc83c8a02324e2e9512b2ef28d7c95"
       },
       "lastPageFetched": "2026-11-28"
@@ -32833,12 +33683,18 @@
           "checkedAt": "2026-11-28",
           "status": "fetched",
           "note": "Normal public response extracted 8704 characters. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "cbf7fbf1079b93ebec9118f21da8b738c2c648f2628126754c6222957f9b8a5d"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "cbf7fbf1079b93ebec9118f21da8b738c2c648f2628126754c6222957f9b8a5d"
       },
       "lastPageFetched": "2026-11-28"
@@ -32910,10 +33766,15 @@
           "checkedAt": "2026-11-28",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read. Access alone does not reconfirm role terms/current intake. Inaccessible alone is not closure."
+        },
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -32981,11 +33842,19 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
         "contentHash": "e86713883ef3031f7a2e80883f87a755a5eaa14d325570899fc4ea9f968bee25"
-      }
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "e86713883ef3031f7a2e80883f87a755a5eaa14d325570899fc4ea9f968bee25"
+        }
+      ]
     },
     {
       "id": "linkedin-spraynslay-product-design-intern-4495074856",
@@ -33051,10 +33920,17 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
-      }
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        }
+      ]
     },
     {
       "id": "indeed-qurious-click-junior-uiux-268740af5bf1296b",
@@ -33135,11 +34011,19 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "fetched",
-        "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
-        "contentHash": "cc1543ca6a80f5dfab519c1f553623417802b7f65968e1e6fe98d0f2497dd9a5"
-      }
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "0ca37b41de22fb53ab12516bbf53fb73a8f594d9a6abaf5174b0f62092159e11"
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-11-29",
+          "status": "fetched",
+          "note": "Normal exact public page response obtained;access alone isnot revalidation ofall terms/current intake. Inaccessibility alone isnot closure.",
+          "contentHash": "cc1543ca6a80f5dfab519c1f553623417802b7f65968e1e6fe98d0f2497dd9a5"
+        }
+      ]
     },
     {
       "id": "linkedin-post-boat-design-intern-7531279582461673472",
@@ -33221,7 +34105,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -33230,6 +34114,18 @@
           "checkedAt": "2026-11-29",
           "sourceUrl": "https://www.linkedin.com/posts/arpit-anand-33471b165_we-are-hiring-activity-7531279582461673472-pEyb",
           "note": "Exact research-tool original extract crawl-labelledtoday shows3dEdited;normal absolute25November2026 publication retained. Body stilladvertisesinternship/fulltime withoutlocation/pay/student terms. Exact publishedGoogleform again401;comments/edits/crawl do notrenewage/intake."
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "sourceUrl": "https://www.linkedin.com/posts/arpit-anand-33471b165_we-are-hiring-activity-7531279582461673472-pEyb",
+          "note": "Correct retained original public extract crawled yesterday still labels 3d Edited. Original 25 November publication preserved; no age reset. Published form unavailable in today’s research tool; prior normal401 remains historical; pay/location/student terms unknown."
+        }
+      ],
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -33308,10 +34204,17 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
-      }
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-11-29",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        }
+      ]
     },
     {
       "id": "careers-swaniki-uiux-design-intern",
@@ -33367,7 +34270,13 @@
       "listingVerification": "public-role-evidence-intake-eligibility-unconfirmed",
       "applicationMethod": "Published exact role/application route; manual submission only",
       "automationNotes": "No application, employer message, account access or form submission performed.",
-      "duration": "1-month probation + 6-month internship;probation pay unconfirmed"
+      "duration": "1-month probation + 6-month internship;probation pay unconfirmed",
+      "lastSourceCheck": {
+        "checkedAt": "2026-11-30",
+        "status": "fetched",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "ec00bad27b2949824f8fbb8e6cf3583d19206c8ed964ddaad8acb7962f85abc5"
+      }
     },
     {
       "id": "careers-arham-web-works-uiux-designer",
@@ -33434,7 +34343,13 @@
           "url": "https://arhamwebworks.com/career/",
           "note": "Normal current index listsoneUIUXDesigner,0–1year,Surat;deduplicated withdetail"
         }
-      ]
+      ],
+      "lastSourceCheck": {
+        "checkedAt": "2026-11-30",
+        "status": "fetched",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "5cb6184ce0fc3da01d370fe51794dd9c0f5746b139664196c3f1911e2d31c1a2"
+      }
     },
     {
       "id": "linkedin-saasta-uiux-designer-trainee-4495376188",
@@ -33512,7 +34427,12 @@
           "url": "https://au.linkedin.com/company/saasta-software-services",
           "note": "Public company Update linksUIUXDesignerTrainee title;relative1h fromindexedcopy,not verified absoluteoriginaldate"
         }
-      ]
+      ],
+      "lastSourceCheck": {
+        "checkedAt": "2026-11-30",
+        "status": "restricted",
+        "note": "Robots policy unavailable or disallows automated read"
+      }
     },
     {
       "id": "yc-cityfurnish-Lv5ZJGE",
@@ -33584,6 +34504,227 @@
           "platform": "YC / Work at a Startup",
           "url": "https://www.ycombinator.com/companies/cityfurnish/jobs",
           "note": "Current employer inventory stilllists exact role;headerINRmonthly conflicts withexactroleUSDannualschema;not newpost/intake"
+        }
+      ],
+      "lastSourceCheck": {
+        "checkedAt": "2026-11-30",
+        "status": "fetched",
+        "note": "Normal public response obtained; page access alone does not reconfirm all terms or current intake. Inaccessibility alone is not closure.",
+        "contentHash": "dd1cee7bebacef17daf53792503e6dff667c6e5f8fc1c812631c34a81a276457"
+      }
+    },
+    {
+      "id": "careers-nofeez-junior-uiux-hyderabad",
+      "companyId": "nofeez",
+      "company": "Nofeez",
+      "title": "Junior UI/UX Designer — 6 months to 2 years",
+      "roleType": "Junior / fresher",
+      "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/",
+      "applicationUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/",
+      "sourceType": "Company careers",
+      "location": "Hyderabad, Telangana; Jubilee Hills/Rai Durg office; full time",
+      "workMode": "On-site",
+      "region": "Hyderabad",
+      "payMin": null,
+      "payMax": null,
+      "payVerified": false,
+      "status": "on_hold",
+      "firstSeen": "2026-11-30",
+      "feedAddedAt": "2026-11-30",
+      "checkedAt": "2026-11-30",
+      "postedAt": null,
+      "postedLabel": "Original publication unverified; 30 November is the discovery/check date.",
+      "summary": "Official junior employment advert: INR 20,000–35,000/month salary; 6 months–2 years of relevant UX experience and office eligibility need checking.",
+      "evidence": "Normal exact employer role and current careers index advertise full-time Junior UI/UX Designer in Hyderabad, with 6 months–2 years of relevant UI/UX experience and a mandatory portfolio. Monthly employment salary is INR 20,000–35,000, depending on skills, experience and portfolio. This is salary, not an internship stipend or received offer. Scope covers mobile/web/dashboard design, Figma systems, research, branding and developer handoff. Generic careers flexibility does not override the exact on-site requirement. Current-student employment, whether internships count toward experience, joining and original publication are unverified. Employer product/culture statements are self-published, not independently audited.",
+      "nextAction": "Confirm whether internships qualify toward the 6-month minimum, current-student full-time employment, Hyderabad office schedule and joining. Verify salary components and contract in original monthly INR units. Review mobile, branding, design-system and handoff portfolio requirements; no application has been sent.",
+      "requirements": "6 months–2 years of relevant UI/UX experience; mandatory portfolio; Figma Auto Layout, components and design systems; Mobile, web and dashboard design; responsive/mobile-first patterns; Basic research/usability, branding and developer handoff; Full-time Hyderabad office; Photoshop/Illustrator preferred",
+      "requirementItems": [
+        {
+          "id": "93129a8ff2b3",
+          "text": "6 months–2 years of relevant UI/UX experience; mandatory portfolio",
+          "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+        },
+        {
+          "id": "d9cde9269987",
+          "text": "Figma Auto Layout, components and design systems",
+          "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+        },
+        {
+          "id": "5e5e55b5df8f",
+          "text": "Mobile, web and dashboard design; responsive/mobile-first patterns",
+          "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+        },
+        {
+          "id": "b8cbc9e70c16",
+          "text": "Basic research/usability, branding and developer handoff",
+          "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+        },
+        {
+          "id": "c3fa899a81ae",
+          "text": "Full-time Hyderabad office; Photoshop/Illustrator preferred",
+          "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/"
+        }
+      ],
+      "tags": [
+        "Current intake/student/joining terms to confirm",
+        "Employment salary; not a stipend"
+      ],
+      "listingVerification": "public-role-evidence-intake-eligibility-unconfirmed",
+      "applicationMethod": "Exact published employer role/application route; manual submission only",
+      "automationNotes": "No application, employer message, account access or form submission performed.",
+      "additionalSources": [
+        {
+          "platform": "Company careers",
+          "url": "https://www.nofeez.com/careers/",
+          "note": "Normal current employer careers inventory; same role, not additional headcount."
+        }
+      ],
+      "advertisedCompensation": {
+        "min": 20000,
+        "max": 35000,
+        "currency": "INR",
+        "period": "month",
+        "verified": true,
+        "sourceUrl": "https://www.nofeez.com/careers/junior-ui-ux-designer-hyderabad/",
+        "note": "Exact employer advert states monthly employment salary. Not an internship stipend, conversion, salary benchmark or received offer."
+      }
+    },
+    {
+      "id": "careers-appup-labs-junior-uiux",
+      "companyId": "appup-labs",
+      "company": "AppUp Labs",
+      "title": "Junior UI/UX Designer — mobile apps, remote India",
+      "roleType": "Junior / fresher",
+      "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer",
+      "applicationUrl": "https://www.appuplabs.com/careers/uiux-designer/apply",
+      "sourceType": "Company careers",
+      "location": "Remote India; full time; core collaboration hours not specified",
+      "workMode": "Remote",
+      "region": "Remote India",
+      "payMin": null,
+      "payMax": null,
+      "payVerified": false,
+      "status": "on_hold",
+      "firstSeen": "2026-11-30",
+      "feedAddedAt": "2026-11-30",
+      "checkedAt": "2026-11-30",
+      "postedAt": null,
+      "postedLabel": "Original publication unverified; 30 November is the discovery/check date.",
+      "summary": "Official remote India junior employment opening; salary undisclosed. Mobile design-system experience and independent delivery are expected.",
+      "evidence": "Normal exact AppUp Labs advert explicitly seeks a Junior UI/UX Designer for full-time remote India work, reporting to a lead designer/founder. Must-haves include a mobile portfolio, Figma, prior design-system work, iOS HIG/Material Design, communication and independent delivery. No numerical years requirement or salary is stated. Employer lists a one-time INR 15k workspace allowance and INR 20k/year learning budget: neither is salary or stipend. Exact published application route returns a Loading shell in normal/index extraction; the detail remains readable. Student employment, joining, core hours and application functionality need confirmation. Team size/culture/benefits are employer claims, not workplace verification.",
+      "nextAction": "Confirm employment salary in original units, current-student full-time eligibility, joining, core hours and expected experience. Verify the exact application route renders before sharing documents. Prepare evidence of mobile patterns, design systems and developer handoff. Do not treat the workspace allowance or learning budget as pay.",
+      "requirements": "Strong mobile Figma portfolio and experience building or maintaining design systems; iOS HIG and Material Design; mobile-first interface delivery; Explain decisions and collaborate with developers/clients independently; Full-time remote India; core hours need confirmation; Prototyping and handoff tools preferred; role may involve 2–3 concurrent projects",
+      "requirementItems": [
+        {
+          "id": "1d43be0df18e",
+          "text": "Strong mobile Figma portfolio and experience building or maintaining design systems",
+          "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+        },
+        {
+          "id": "a8e1999cfad4",
+          "text": "iOS HIG and Material Design; mobile-first interface delivery",
+          "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+        },
+        {
+          "id": "af09e22f34b9",
+          "text": "Explain decisions and collaborate with developers/clients independently",
+          "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+        },
+        {
+          "id": "0c66a0f62607",
+          "text": "Full-time remote India; core hours need confirmation",
+          "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+        },
+        {
+          "id": "1fb3bf3e125e",
+          "text": "Prototyping and handoff tools preferred; role may involve 2–3 concurrent projects",
+          "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer"
+        }
+      ],
+      "tags": [
+        "Current intake/student/joining terms to confirm",
+        "Pay unconfirmed"
+      ],
+      "listingVerification": "public-role-evidence-intake-eligibility-unconfirmed",
+      "applicationMethod": "Exact published employer role/application route; manual submission only",
+      "automationNotes": "No application, employer message, account access or form submission performed.",
+      "additionalSources": [
+        {
+          "platform": "Company careers",
+          "url": "https://www.appuplabs.com/careers",
+          "note": "Normal current employer careers inventory; same role, not additional headcount."
+        }
+      ]
+    },
+    {
+      "id": "careers-rentit-uiux-design-intern",
+      "companyId": "rentit-technologies",
+      "company": "Rentit Technologies",
+      "title": "UI/UX Design Intern — Chennai, immediate joining to confirm",
+      "roleType": "Internship",
+      "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern",
+      "applicationUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern",
+      "sourceType": "Company careers",
+      "location": "Chennai, Tamil Nadu; exact internship work arrangement unconfirmed",
+      "workMode": "Unconfirmed",
+      "region": "Tamil Nadu",
+      "payMin": null,
+      "payMax": null,
+      "payVerified": false,
+      "status": "on_hold",
+      "firstSeen": "2026-11-30",
+      "feedAddedAt": "2026-11-30",
+      "checkedAt": "2026-11-30",
+      "postedAt": null,
+      "postedLabel": "Original publication unverified; 30 November is the discovery/check date.",
+      "summary": "Official student/fresher internship; stipend unconfirmed (remuneration only if applicable). Immediate joining, duration and work mode need confirmation.",
+      "evidence": "Normal official careers index advertises UI/UX Design Intern #06 in Chennai. Reading the public role card opened the exact employer detail route, also fetched normally. It accepts college students/freshers, with a Design/CS/HCI-related degree pursued, and covers research, flows, wireframes, prototypes, usability, consistent components and developer specifications. Original publication and duration are absent. Start is Immediate without an absolute deadline; flexibility must be confirmed. Remuneration is communicated during selection only if applicable, so paid status and amount are not established. Generic remote-first/perks statements on the company page are not confirmed terms of this specific Chennai internship. Public role was read without login or submission; no personal data or application was sent.",
+      "nextAction": "Confirm guaranteed paid/no-fee terms and at least INR 15,000/month if Chennai-based; do not assume remuneration exists. Confirm whether immediate joining permits a later start, current-student cohort, duration, hours and exact work mode. Verify the published role application process before sharing any documents.",
+      "requirements": "Pursuing Design, Computer Science, HCI or related studies; college students/freshers listed; Layout, typography, colour and visual hierarchy fundamentals; Wireframing, prototyping, user-centred design and feedback iteration; Collaboration, attention to detail and design specification communication; Figma/FigJam/XD, academic prototypes and responsive design preferred; Chennai internship with Immediate joining; actual date, duration and paid terms unconfirmed",
+      "requirementItems": [
+        {
+          "id": "b006de5df870",
+          "text": "Pursuing Design, Computer Science, HCI or related studies; college students/freshers listed",
+          "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+        },
+        {
+          "id": "ecd2329f299c",
+          "text": "Layout, typography, colour and visual hierarchy fundamentals",
+          "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+        },
+        {
+          "id": "13e4eb86a4f6",
+          "text": "Wireframing, prototyping, user-centred design and feedback iteration",
+          "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+        },
+        {
+          "id": "6dd84b624915",
+          "text": "Collaboration, attention to detail and design specification communication",
+          "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+        },
+        {
+          "id": "020fea85939d",
+          "text": "Figma/FigJam/XD, academic prototypes and responsive design preferred",
+          "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+        },
+        {
+          "id": "7a264e8f53df",
+          "text": "Chennai internship with Immediate joining; actual date, duration and paid terms unconfirmed",
+          "sourceUrl": "https://www.myrentitapp.com/careers/ui-ux-design-intern"
+        }
+      ],
+      "tags": [
+        "Current intake/student/joining terms to confirm",
+        "Pay unconfirmed"
+      ],
+      "listingVerification": "public-role-evidence-intake-eligibility-unconfirmed",
+      "applicationMethod": "Exact published employer role/application route; manual submission only",
+      "automationNotes": "No application, employer message, account access or form submission performed.",
+      "additionalSources": [
+        {
+          "platform": "Company careers",
+          "url": "https://www.myrentitapp.com/careers",
+          "note": "Normal current employer careers inventory; same role, not additional headcount."
         }
       ]
     }
