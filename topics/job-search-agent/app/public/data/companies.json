@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-11-30",
+  "researchedAt": "2026-12-01",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -4294,7 +4294,7 @@
       "category": "Workable",
       "companyType": "Product company",
       "sector": "AI agent software",
-      "careersUrl": "https://careers.gravity.fast",
+      "careersUrl": "https://gravity.fast/careers",
       "locations": "India remote or Bengaluru",
       "locationNote": "Check the individual listed role.",
       "likelyRoles": [
@@ -4302,11 +4302,11 @@
         "UX Designer"
       ],
       "likelyRolesEvidence": "Role family; current role evidence appears separately below.",
-      "openingStatus": "Retained internship archived; renewed intake not verified. Exact employer detail,application route and matching Growhire requisition404. Fresh careers indexes on both domains show only three AI/engineering roles,not Product Design Intern. Original role removed; renewal unverified,not claimed filled.",
+      "openingStatus": "Current employer inventory and exact new role advertise Bengaluru/remote India internship again. Pay/duration/student cohort remain unknown; stable prior record restored.",
       "roles": [
         {
           "title": "Product Design Intern",
-          "url": "https://careers.gravity.fast/jobs/cmqdlet8309n1b5p6q8lbi6im",
+          "url": "https://gravity.fast/careers/product-design-intern",
           "requirements": [
             {
               "id": "0a77a2882a",
@@ -4331,13 +4331,20 @@
           ],
           "seniority": "Internship",
           "location": "Bengaluru or remote India",
-          "evidenceStatus": "Official role detail accessible Exact employer detail,application route and matching Growhire requisition404. Fresh careers indexes on both domains show only three AI/engineering roles,not Product Design Intern. Original role removed; renewal unverified,not claimed filled.",
+          "evidenceStatus": "Official role detail accessible. Official JD and application form accessible. Remote-first company. Application requires resume, portfolio, start availability, expected monthly stipend and an everyday-app improvement answer. Current stipend not disclosed. Suggested category only, not a hiring probability. Pay and personal fit unassessed. Pay undisclosed; confirm compensation before proceeding. Exact employer detail,application route and matching Growhire requisition404. Fresh careers indexes on both domains show only three AI/engineering roles,not Product Design Intern. Original role removed; renewal unverified,not claimed filled. On1December2026 current employer primary-domain careers inventory and exact new role independently advertise Product Design Intern again. The exact page includes current role-specific application configuration: CV, portfolio, joining options, expected monthly stipend and app-improvement prompt. Form action is employer careers/api/apply and includes Turnstile; no POST or challenge attempted. Old ATS inventory still lacks this design role, so migration/current cohort must be confirmed. Employer footer/About identify Gravity as consumer brand of XAI Technologies Pvt Ltd; self-published context, not independent legal ownership proof. Original publication remains unknown; no renewal date or salary inferred from crawl. Uncorroborated HireDoor25–40k/company identity claims are not this offer.",
           "notes": "Official JD and application form accessible. Remote-first company. Application requires resume, portfolio, start availability, expected monthly stipend and an everyday-app improvement answer. Current stipend not disclosed.",
-          "checkedAt": "2026-10-24",
+          "checkedAt": "2026-12-01",
           "pay": null,
           "payVerified": false,
           "id": "gravity-450206428f",
-          "jobId": "careers-gravity-450206428f"
+          "jobId": "careers-gravity-450206428f",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-10-24",
+              "url": "https://careers.gravity.fast/jobs/cmqdlet8309n1b5p6q8lbi6im",
+              "evidenceStatus": "Official role detail accessible Exact employer detail,application route and matching Growhire requisition404. Fresh careers indexes on both domains show only three AI/engineering roles,not Product Design Intern. Original role removed; renewal unverified,not claimed filled."
+            }
+          ]
         }
       ],
       "contact": {
@@ -4371,6 +4378,12 @@
           "label": "Public evidence observation",
           "checkedAt": "2026-11-01",
           "evidenceStatus": "Exact employer detail,application route and matching Growhire requisition404. Fresh careers indexes on both domains show only three AI/engineering roles,not Product Design Intern. Original role removed; renewal unverified,not claimed filled."
+        },
+        {
+          "url": "https://gravity.fast/careers/product-design-intern",
+          "label": "1December exact research recheck",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Official role detail accessible. Official JD and application form accessible. Remote-first company. Application requires resume, portfolio, start availability, expected monthly stipend and an everyday-app improvement answer. Current stipend not disclosed. Suggested category only, not a hiring probability. Pay and personal fit unassessed. Pay undisclosed; confirm compensation before proceeding. Exact employer detail,application route and matching Growhire requisition404. Fresh careers indexes on both domains show only three AI/engineering roles,not Product Design Intern. Original role removed; renewal unverified,not claimed filled. On1December2026 current employer primary-domain careers inventory and exact new role independently advertise Product Design Intern again. The exact page includes current role-specific application configuration: CV, portfolio, joining options, expected monthly stipend and app-improvement prompt. Form action is employer careers/api/apply and includes Turnstile; no POST or challenge attempted. Old ATS inventory still lacks this design role, so migration/current cohort must be confirmed. Employer footer/About identify Gravity as consumer brand of XAI Technologies Pvt Ltd; self-published context, not independent legal ownership proof. Original publication remains unknown; no renewal date or salary inferred from crawl. Uncorroborated HireDoor25–40k/company identity claims are not this offer."
         }
       ],
       "checkedAt": "2026-10-24",
@@ -4378,8 +4391,18 @@
       "tier": "Workable",
       "focus": "AI agent software",
       "rationale": "Product team working in ai agent software. Watch published internship and early-career roles; current evidence is recorded below.",
-      "researchedAt": "2026-11-01",
-      "personalFitStatus": "Unassessed; no resume or portfolio reviewed."
+      "researchedAt": "2026-12-01",
+      "personalFitStatus": "Unassessed; no resume or portfolio reviewed.",
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-01",
+          "openingStatus": "Retained internship archived; renewed intake not verified. Exact employer detail,application route and matching Growhire requisition404. Fresh careers indexes on both domains show only three AI/engineering roles,not Product Design Intern. Original role removed; renewal unverified,not claimed filled.",
+          "currentOpeningVerified": null
+        }
+      ],
+      "currentOpeningVerified": false,
+      "aliases": [],
+      "brandContext": "Official About/footer calls Gravity the consumer-facing brand of XAI Technologies Pvt Ltd; not independent legal ownership verification."
     },
     {
       "id": "lokal",
@@ -12327,11 +12350,11 @@
       "rationale": "Editable Possible preference/fit suggestion for games and interactive applications. Not a hiring probability, confirmed vacancy or offer.",
       "careersUrl": "https://www.nngtw.com/careers",
       "locationNote": "India remote for advertised internship",
-      "openingStatus": "Advertised India-remote UI/UX internship conflicts with its linked Google form, which redirects to closedform and explicitly no longer accepts responses. Keep company-only pending a working renewed intake; no pay or duration verified.",
+      "openingStatus": "Normal exact India-remote internship still advertised; published Google form again redirects to closedform and explicitly no longer accepts responses. Full-time UI/UX Designer is marked Future Opportunity, not open. No current accepting internship or pay verified.",
       "payNote": "No stipend stated. Certificate/mentorship are not evidence of pay.",
       "payConfidence": "Unconfirmed",
       "currentOpeningVerified": false,
-      "researchedAt": "2026-11-23",
+      "researchedAt": "2026-12-01",
       "likelyRoles": [
         "UX Designer",
         "Product Designer"
@@ -12379,6 +12402,12 @@
           "label": "23 November public research",
           "checkedAt": "2026-11-23",
           "evidenceStatus": "23November exact employer-linked form remains no longer accepting responses while generic careers advert says open. Pending company-only status retained; no current paid student cohort inferred."
+        },
+        {
+          "url": "https://www.nngtw.com/careers/ui-ux-design-intern",
+          "label": "1December exact research recheck",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact India-remote internship still advertised; published Google form again redirects to closedform and explicitly no longer accepts responses. Full-time UI/UX Designer is marked Future Opportunity, not open. No current accepting internship or pay verified."
         }
       ],
       "roles": [
@@ -12405,7 +12434,22 @@
               "sourceUrl": "https://www.nngtw.com/careers/ui-ux-design-intern"
             }
           ],
-          "evidenceStatus": "Advertised India-remote UI/UX internship conflicts with its linked Google form, which redirects to closedform and explicitly no longer accepts responses. Keep company-only pending a working renewed intake; no pay or duration verified."
+          "evidenceStatus": "Normal exact India-remote internship still advertised; published Google form again redirects to closedform and explicitly no longer accepts responses. Full-time UI/UX Designer is marked Future Opportunity, not open. No current accepting internship or pay verified.",
+          "evidenceHistory": [
+            {
+              "checkedAt": null,
+              "url": "https://www.nngtw.com/careers/ui-ux-design-intern",
+              "evidenceStatus": "Advertised India-remote UI/UX internship conflicts with its linked Google form, which redirects to closedform and explicitly no longer accepts responses. Keep company-only pending a working renewed intake; no pay or duration verified."
+            }
+          ],
+          "checkedAt": "2026-12-01"
+        }
+      ],
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-01",
+          "openingStatus": "Advertised India-remote UI/UX internship conflicts with its linked Google form, which redirects to closedform and explicitly no longer accepts responses. Keep company-only pending a working renewed intake; no pay or duration verified.",
+          "currentOpeningVerified": false
         }
       ]
     },
@@ -16050,20 +16094,26 @@
       "careersUrl": "https://trizen-ai.com/careers/",
       "locationNote": "Chennai in-office;three months full-time",
       "payNote": "No numerical stipend stated.",
-      "openingStatus": "Exact original requires graduation in2025or2026 and explicitly excludes current students. Graduate-only role retained in directory,excluded from current-student recommendations.",
+      "openingStatus": "Normal exact employer and application page checked; Chennai three-month full-time office internship explicitly requires2025/2026 graduation and excludes current students. Pay unknown. Retain graduate-only awareness, not active recommendation.",
       "evidenceConfidence": "Original/public employer evidence for stated terms;unresolved intake,location and pay limits remain explicit.",
       "likelyRoles": [
         "Product Designer",
         "UX Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-11-04",
+      "researchedAt": "2026-12-01",
       "sources": [
         {
           "url": "https://www.trizen-ai.com/careers/join-the-team/intern-ux-ui/",
           "label": "4November public role evidence",
           "checkedAt": "2026-11-04",
           "evidenceStatus": "Exact original requires graduation in2025or2026 and explicitly excludes current students. Graduate-only role retained in directory,excluded from current-student recommendations."
+        },
+        {
+          "url": "https://www.trizen-ai.com/careers/join-the-team/intern-ux-ui/",
+          "label": "1December exact research recheck",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact employer and application page checked; Chennai three-month full-time office internship explicitly requires2025/2026 graduation and excludes current students. Pay unknown. Retain graduate-only awareness, not active recommendation."
         }
       ],
       "roles": [
@@ -16090,15 +16140,29 @@
               "sourceUrl": "https://www.trizen-ai.com/careers/join-the-team/intern-ux-ui/"
             }
           ],
-          "evidenceStatus": "Exact original requires graduation in2025or2026 and explicitly excludes current students. Graduate-only role retained in directory,excluded from current-student recommendations.",
-          "checkedAt": "2026-11-04"
+          "evidenceStatus": "Normal exact employer and application page checked; Chennai three-month full-time office internship explicitly requires2025/2026 graduation and excludes current students. Pay unknown. Retain graduate-only awareness, not active recommendation.",
+          "checkedAt": "2026-12-01",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-04",
+              "url": "https://www.trizen-ai.com/careers/join-the-team/intern-ux-ui/",
+              "evidenceStatus": "Exact original requires graduation in2025or2026 and explicitly excludes current students. Graduate-only role retained in directory,excluded from current-student recommendations."
+            }
+          ]
         }
       ],
       "contact": {
         "url": "https://trizen-ai.com/careers/",
         "kind": "Published careers route;no guessed recruitment email",
         "sourceUrl": "https://trizen-ai.com/careers/"
-      }
+      },
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-01",
+          "openingStatus": "Exact original requires graduation in2025or2026 and explicitly excludes current students. Graduate-only role retained in directory,excluded from current-student recommendations.",
+          "currentOpeningVerified": null
+        }
+      ]
     },
     {
       "id": "cehpoint",
@@ -23000,7 +23064,7 @@
       "rationale": "Workable editable services-team preference based on explicit UI/UX learning work and sourced monthly stipend. Current intake,mentorship and workplace quality are not guaranteed.",
       "careersUrl": "https://www.wibits.com/careers",
       "locationNote": "Nagercoil,Tamil Nadu;office location published,no remote policy established",
-      "openingStatus": "Explicit older UI/UX internship with current displayed30November2026 closing date;cohort/duration/student terms unconfirmed",
+      "openingStatus": "Research archive: employer-listed closing date30November2026 has passed. Normal exact role still displays that date; no renewed eligible application window verified. No employer-wide closure or filled-role claim.",
       "currentOpeningVerified": false,
       "payNote": "Exact employer UI/UX role microdata and matching Indeed891600c7c645fe46 state INR15,000/month. Not a personal offer;confirm current written fixed terms. No salary transferred from neighboring internships.",
       "payConfidence": "Limited; inspect exact role evidence",
@@ -23009,7 +23073,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-17",
+      "researchedAt": "2026-12-01",
       "sources": [
         {
           "url": "https://www.wibits.com/careers#desc-modal4180",
@@ -23022,6 +23086,12 @@
           "label": "17 November public research",
           "checkedAt": "2026-11-17",
           "evidenceStatus": "Normal matching exact internship visibly states15,000INR/month. Different expired PHPdeveloper e155 is not same role. No review score or employer reputation inferred from platform stars."
+        },
+        {
+          "url": "https://www.wibits.com/careers#desc-modal4180",
+          "label": "1December exact research recheck",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Research archive: employer-listed closing date30November2026 has passed. Normal exact role still displays that date; no renewed eligible application window verified. No employer-wide closure or filled-role claim."
         }
       ],
       "roles": [
@@ -23054,8 +23124,15 @@
               "sourceUrl": "https://www.wibits.com/careers#desc-modal4180"
             }
           ],
-          "checkedAt": "2026-11-17",
-          "evidenceStatus": "Normal employer careers page explicitly advertises UI/UX Designer Intern,15 advertised places and displayed closing date30November2026. Exact role is modal4180,distinct from UI Developer,Graphic Designer and Flutter internships. Role-specific employer HTML microdata states INR15,000 per MONTH,dated20April2026;matching exact Indeed891600c7c645fe46 visibly repeats15,000/month and is not marked expired. This is an older advertised role with a current displayed deadline,not a new posting or individually confirmed renewed intake. Employer microdata saysFull_Time;Indeed saysInternship/Fresher. Duties include web/mobile UI,research,flows,wireframes/prototypes,feedback and design consistency. Duration,student/degree eligibility,joining,no-fee terms and supervision need confirmation;do not transfer six-month duration or graduate criteria from neighboring software/BA internship adverts. No individual offer inferred. Shared careers CV form and generic internship HR route are published;not submitted/contacted. PHP Indeed e155d9c671d4fa63 is a different expired2–4year developer role and is not a crosspost of this internship."
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Research archive: employer-listed closing date30November2026 has passed. Normal exact role still displays that date; no renewed eligible application window verified. No employer-wide closure or filled-role claim.",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-17",
+              "url": "https://www.wibits.com/careers#desc-modal4180",
+              "evidenceStatus": "Normal employer careers page explicitly advertises UI/UX Designer Intern,15 advertised places and displayed closing date30November2026. Exact role is modal4180,distinct from UI Developer,Graphic Designer and Flutter internships. Role-specific employer HTML microdata states INR15,000 per MONTH,dated20April2026;matching exact Indeed891600c7c645fe46 visibly repeats15,000/month and is not marked expired. This is an older advertised role with a current displayed deadline,not a new posting or individually confirmed renewed intake. Employer microdata saysFull_Time;Indeed saysInternship/Fresher. Duties include web/mobile UI,research,flows,wireframes/prototypes,feedback and design consistency. Duration,student/degree eligibility,joining,no-fee terms and supervision need confirmation;do not transfer six-month duration or graduate criteria from neighboring software/BA internship adverts. No individual offer inferred. Shared careers CV form and generic internship HR route are published;not submitted/contacted. PHP Indeed e155d9c671d4fa63 is a different expired2–4year developer role and is not a crosspost of this internship."
+            }
+          ]
         }
       ],
       "contact": {
@@ -23064,7 +23141,14 @@
         "kind": "Official shared internship CV/application route;not contacted",
         "sourceUrl": "https://www.wibits.com/careers"
       },
-      "website": "https://www.wibits.com/"
+      "website": "https://www.wibits.com/",
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-01",
+          "openingStatus": "Explicit older UI/UX internship with current displayed30November2026 closing date;cohort/duration/student terms unconfirmed",
+          "currentOpeningVerified": false
+        }
+      ]
     },
     {
       "id": "electrifex-technologies",
@@ -27623,7 +27707,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
-      "researchedAt": "2026-11-27",
+      "researchedAt": "2026-12-01",
       "sources": [
         {
           "url": "https://jobs.thyssenkrupp.com/en/job/id/973124",
@@ -27636,6 +27720,12 @@
           "label": "27 November public research",
           "checkedAt": "2026-11-27",
           "evidenceStatus": "Normal exact Indeed advert matches employer requisition JPT_ALL00261 and explicitly states3–5years experience and 2+years Figma. The Junior title is not fresher eligibility. Salary undisclosed; no employer-wide closure inferred from exact employer404."
+        },
+        {
+          "url": "https://jobs.thyssenkrupp.com/en/job/id/973124",
+          "label": "1December exact research recheck",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal canonical and named-path exact employer routes again404. Prior3–5year requirement and original6October preserved despite Junior title; indexed/mirror crawl not renewed eligible intake or closure proof."
         }
       ],
       "roles": [
@@ -27645,8 +27735,8 @@
           "seniority": "Experienced 3–5years despite Junior title; not a fresher/intern recommendation",
           "url": "https://jobs.thyssenkrupp.com/en/job/id/973124",
           "location": "Thane West, Maharashtra; office2–3days weekly",
-          "checkedAt": "2026-11-27",
-          "evidenceStatus": "Indexed exact employer Junior UX Designer973124/JPT_ALL00261 lists full-time permanent, Professionals, 6 October2026 posting, flexible entry and Thane office2–3days weekly. Focused exact-requisition search confirms3–5years experience and 2+years Figma despite Junior title. Normal exact canonical and named-path employer URLs return404; research-tool open also404. Indexed ongoing-recruitment wording is not verified current intake, and404 alone is not employer closure. Salary unstated. Employer contact Vinit Poojary/tkMits-IN-Recruitment@thyssenkrupp-materials.com is published recruitment-purpose; no contact sent. No active early-career card.",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal canonical and named-path exact employer routes again404. Prior3–5year requirement and original6October preserved despite Junior title; indexed/mirror crawl not renewed eligible intake or closure proof.",
           "requirements": [
             {
               "id": "ed59478910dc",
@@ -27668,6 +27758,13 @@
               "text": "Bachelor degree, preferably UI/Interaction/HCI or related field; Thane office attendance",
               "sourceUrl": "https://jobs.thyssenkrupp.com/en/job/id/973124"
             }
+          ],
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-27",
+              "url": "https://jobs.thyssenkrupp.com/en/job/id/973124",
+              "evidenceStatus": "Indexed exact employer Junior UX Designer973124/JPT_ALL00261 lists full-time permanent, Professionals, 6 October2026 posting, flexible entry and Thane office2–3days weekly. Focused exact-requisition search confirms3–5years experience and 2+years Figma despite Junior title. Normal exact canonical and named-path employer URLs return404; research-tool open also404. Indexed ongoing-recruitment wording is not verified current intake, and404 alone is not employer closure. Salary unstated. Employer contact Vinit Poojary/tkMits-IN-Recruitment@thyssenkrupp-materials.com is published recruitment-purpose; no contact sent. No active early-career card."
+            }
           ]
         }
       ],
@@ -27676,7 +27773,14 @@
         "url": "https://jobs.thyssenkrupp.com/en/job/id/973124",
         "sourceUrl": "https://jobs.thyssenkrupp.com/en/job/id/973124",
         "kind": "Published exact-role recruitment contact; role3–5years and current access unresolved; no message sent"
-      }
+      },
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-01",
+          "openingStatus": "Experienced-role awareness only:3–5years despite Junior title; current exact employer404 unresolved.",
+          "currentOpeningVerified": false
+        }
+      ]
     },
     {
       "id": "vytron-dynamics",
@@ -28076,8 +28180,8 @@
       "rationale": "Editable preference based on documented design work;eligibility/intake limits remain explicit. Not a hiring probability or workplace endorsement.",
       "careersUrl": "https://www.boat-lifestyle.com/pages/boat-careers",
       "locationNote": "Current25November post location unstated;older Gurugram adverts outside usual geography;no new NCR exception",
-      "openingStatus": "Verified fresh author post advertises internships and full-time design;pay,location,student eligibility and full-time seniority unconfirmed.",
-      "currentOpeningVerified": true,
+      "openingStatus": "Exact application form published in the retained boAt post now redirects to closedform and explicitly says Design Maverick Come Make Waves! is no longer accepting responses; form says created inside Imaginemarketingindia. Original25November post remains readable, but no alternative current intake verified. Archive this application route, not a claim the employer filled all roles.",
+      "currentOpeningVerified": false,
       "payNote": "No current employer-confirmed numerical pay or reliable role-specific benchmark established;third-party ranges are unverified discovery only.",
       "payConfidence": "Unknown",
       "likelyRoles": [
@@ -28085,7 +28189,7 @@
         "Visual Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies",
-      "researchedAt": "2026-11-28",
+      "researchedAt": "2026-12-01",
       "sources": [
         {
           "url": "https://www.linkedin.com/posts/arpit-anand-33471b165_we-are-hiring-activity-7531279582461673472-pEyb",
@@ -28104,6 +28208,12 @@
           "label": "Historical internship post",
           "checkedAt": "2026-11-28",
           "evidenceStatus": "Original25September2026 metadata from public profile;old VisualDesignIntern post retained separately,not renewed by new post or crawl"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdncizp_YQrsd6XN165F2GaBhPCpBGE53k6TrR2Rfs18WfPPA/viewform?usp=header",
+          "label": "1December exact research recheck",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Exact application form published in the retained boAt post now redirects to closedform and explicitly says Design Maverick Come Make Waves! is no longer accepting responses; form says created inside Imaginemarketingindia. Original25November post remains readable, but no alternative current intake verified. Archive this application route, not a claim the employer filled all roles."
         }
       ],
       "roles": [
@@ -28113,8 +28223,8 @@
           "seniority": "Advertised internship;terms unresolved",
           "url": "https://www.linkedin.com/posts/arpit-anand-33471b165_we-are-hiring-activity-7531279582461673472-pEyb",
           "location": "Location and India remote eligibility unstated in current post; confirm before treating as geographically eligible",
-          "checkedAt": "2026-11-28",
-          "evidenceStatus": "Normal exact public author post advertises boAt Lifestyle full-time and internship positions covering visual and UI/UX design. Original SocialMediaPosting datePublished is 2026-11-25T08:56:16.866Z; normal visible3d Edited versus cached research1d Edited retained as distinct observations. Original date is within14days; edits/crawls/comments do not renew it. Portfolio mandatory; Figma,Photoshop,Illustrator,typography,visual principles and UI/UX fundamentals. Pay,location,remote eligibility,duration,student cohort and full-time experience requirements are unstated. Published lnkd.in/gyuBBZmF resolves to exact Googleform,which returns401; no account access or submission. Author public profile lists boAt affiliation; not independent legal employment verification. Official boAt careers landing links company LinkedIn Jobs but does not independently establish this exact intake. Older VisualDesignIntern7509288565596385280 originated25September2026 and is historical,not the new post. Gurugram in other boAt adverts does not verify this post location or authorize a wider NCR exception.",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Exact application form published in the retained boAt post now redirects to closedform and explicitly says Design Maverick Come Make Waves! is no longer accepting responses; form says created inside Imaginemarketingindia. Original25November post remains readable, but no alternative current intake verified. Archive this application route, not a claim the employer filled all roles.",
           "requirements": [
             {
               "id": "2d9f13b2f676",
@@ -28136,6 +28246,12 @@
               "text": "Collaborate across teams and maintain consistent brand/digital touchpoints",
               "sourceUrl": "https://www.linkedin.com/posts/arpit-anand-33471b165_we-are-hiring-activity-7531279582461673472-pEyb"
             }
+          ],
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-28",
+              "evidenceStatus": "Normal exact public author post advertises boAt Lifestyle full-time and internship positions covering visual and UI/UX design. Original SocialMediaPosting datePublished is 2026-11-25T08:56:16.866Z; normal visible3d Edited versus cached research1d Edited retained as distinct observations. Original date is within14days; edits/crawls/comments do not renew it. Portfolio mandatory; Figma,Photoshop,Illustrator,typography,visual principles and UI/UX fundamentals. Pay,location,remote eligibility,duration,student cohort and full-time experience requirements are unstated. Published lnkd.in/gyuBBZmF resolves to exact Googleform,which returns401; no account access or submission. Author public profile lists boAt affiliation; not independent legal employment verification. Official boAt careers landing links company LinkedIn Jobs but does not independently establish this exact intake. Older VisualDesignIntern7509288565596385280 originated25September2026 and is historical,not the new post. Gurugram in other boAt adverts does not verify this post location or authorize a wider NCR exception."
+            }
           ]
         },
         {
@@ -28144,8 +28260,8 @@
           "seniority": "Full-time stated;experience/seniority unconfirmed;not a verified junior vacancy",
           "url": "https://www.linkedin.com/posts/arpit-anand-33471b165_we-are-hiring-activity-7531279582461673472-pEyb",
           "location": "Location unstated",
-          "checkedAt": "2026-11-28",
-          "evidenceStatus": "Normal exact public author post advertises boAt Lifestyle full-time and internship positions covering visual and UI/UX design. Original SocialMediaPosting datePublished is 2026-11-25T08:56:16.866Z; normal visible3d Edited versus cached research1d Edited retained as distinct observations. Original date is within14days; edits/crawls/comments do not renew it. Portfolio mandatory; Figma,Photoshop,Illustrator,typography,visual principles and UI/UX fundamentals. Pay,location,remote eligibility,duration,student cohort and full-time experience requirements are unstated. Published lnkd.in/gyuBBZmF resolves to exact Googleform,which returns401; no account access or submission. Author public profile lists boAt affiliation; not independent legal employment verification. Official boAt careers landing links company LinkedIn Jobs but does not independently establish this exact intake. Older VisualDesignIntern7509288565596385280 originated25September2026 and is historical,not the new post. Gurugram in other boAt adverts does not verify this post location or authorize a wider NCR exception.",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Exact application form published in the retained boAt post now redirects to closedform and explicitly says Design Maverick Come Make Waves! is no longer accepting responses; form says created inside Imaginemarketingindia. Original25November post remains readable, but no alternative current intake verified. Archive this application route, not a claim the employer filled all roles.",
           "requirements": [
             {
               "id": "f24a559ecd15",
@@ -28157,6 +28273,12 @@
               "text": "Full-time experience,location and compensation must be confirmed",
               "sourceUrl": "https://www.linkedin.com/posts/arpit-anand-33471b165_we-are-hiring-activity-7531279582461673472-pEyb"
             }
+          ],
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-28",
+              "evidenceStatus": "Normal exact public author post advertises boAt Lifestyle full-time and internship positions covering visual and UI/UX design. Original SocialMediaPosting datePublished is 2026-11-25T08:56:16.866Z; normal visible3d Edited versus cached research1d Edited retained as distinct observations. Original date is within14days; edits/crawls/comments do not renew it. Portfolio mandatory; Figma,Photoshop,Illustrator,typography,visual principles and UI/UX fundamentals. Pay,location,remote eligibility,duration,student cohort and full-time experience requirements are unstated. Published lnkd.in/gyuBBZmF resolves to exact Googleform,which returns401; no account access or submission. Author public profile lists boAt affiliation; not independent legal employment verification. Official boAt careers landing links company LinkedIn Jobs but does not independently establish this exact intake. Older VisualDesignIntern7509288565596385280 originated25September2026 and is historical,not the new post. Gurugram in other boAt adverts does not verify this post location or authorize a wider NCR exception."
+            }
           ]
         }
       ],
@@ -28165,7 +28287,14 @@
         "kind": "Published careers route;no application or contact sent",
         "sourceUrl": "https://www.boat-lifestyle.com/pages/boat-careers"
       },
-      "notes": "Public research only;private application stages,preferences and assessments remain browser-local."
+      "notes": "Public research only;private application stages,preferences and assessments remain browser-local.",
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-01",
+          "openingStatus": "Verified fresh author post advertises internships and full-time design;pay,location,student eligibility and full-time seniority unconfirmed.",
+          "currentOpeningVerified": true
+        }
+      ]
     },
     {
       "id": "tech-mahindra",
@@ -28667,13 +28796,19 @@
         "Product Design Intern"
       ],
       "likelyRolesEvidence": "Inferred future industrialrole families,not additional currentvacancies.",
-      "researchedAt": "2026-11-29",
+      "researchedAt": "2026-12-01",
       "sources": [
         {
           "url": "https://www.humanisingdesign.com/careers/product-design-intern",
           "label": "Official exactrole",
           "checkedAt": "2026-11-29",
           "evidenceStatus": "Explicit industrial/physical role,notUIUX;no active UXcard inferred."
+        },
+        {
+          "url": "https://www.humanisingdesign.com/careers/product-design-intern",
+          "label": "1December exact research recheck",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact employer advert explicitly notUI/UX-focused; industrial/physical products,3Dmechanisms/manufacturing. Pay unknown; directory awareness only."
         }
       ],
       "roles": [
@@ -28683,8 +28818,8 @@
           "seniority": "Internship;not digitalUIUX",
           "url": "https://www.humanisingdesign.com/careers/product-design-intern",
           "location": "Hyderabad,on-site",
-          "checkedAt": "2026-11-29",
-          "evidenceStatus": "Official exact roleexplicitly saysnotUI/UX-focused;pay unknown;company-only awareness.",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact employer advert explicitly notUI/UX-focused; industrial/physical products,3Dmechanisms/manufacturing. Pay unknown; directory awareness only.",
           "requirements": [
             {
               "id": "0f698eb9d7cf",
@@ -28701,6 +28836,13 @@
               "text": "Research,conceptdevelopment andcollaboration withdesign/engineering teams",
               "sourceUrl": "https://www.humanisingdesign.com/careers/product-design-intern"
             }
+          ],
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-29",
+              "url": "https://www.humanisingdesign.com/careers/product-design-intern",
+              "evidenceStatus": "Official exact roleexplicitly saysnotUI/UX-focused;pay unknown;company-only awareness."
+            }
           ]
         }
       ],
@@ -28708,7 +28850,14 @@
         "url": "https://www.humanisingdesign.com/careers/product-design-intern",
         "kind": "Published role/form route;no application",
         "sourceUrl": "https://www.humanisingdesign.com/careers/product-design-intern"
-      }
+      },
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-01",
+          "openingStatus": "Official currentindustrial ProductDesignIntern isexplicitly notUI/UX;company awareness only.",
+          "currentOpeningVerified": false
+        }
+      ]
     },
     {
       "id": "nofeez",
@@ -29264,17 +29413,179 @@
         "kind": "Published careers/application routes;no messages or submissions",
         "sourceUrl": "https://careers.valura.ai/"
       }
+    },
+    {
+      "id": "learning-panda",
+      "name": "Learning Panda",
+      "company": "Learning Panda",
+      "companyType": "Product company",
+      "sector": "Education technology: AI tutoring interfaces for students, parents and schools",
+      "focus": "Education technology: AI tutoring interfaces for students, parents and schools",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable product/design and geography preference; not hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://wellfound.com/company/learning-panda",
+      "locationNote": "Bengaluru, Karnataka; full-time, on-site",
+      "openingStatus": "Listing states INR15,000–20,000/month for six months; no experience required. Student eligibility, joining and application accessibility remain held.",
+      "currentOpeningVerified": false,
+      "payNote": "Listing states INR15,000–20,000/month stipend.",
+      "payConfidence": "Exact public listing; contract/cohort not confirmed; not a salary sample or received offer.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://wellfound.com/jobs/5147862-ui-ux-design-intern",
+          "label": "Exact public role",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact Wellfound advert5147862 states Bengaluru full-time on-site, six months, no experience required and INR15,000–20,000 per month in the employer-written body. College/personal projects and self-taught portfolios count. Structured platform posting29November2026 is preserved separately from1December discovery. Header1.8–2.4lakh annual metadata is not converted to establish stipend; the body independently states the monthly range. Public company profile links learningpanda.ai and identifies Allenki Akshay as employee hiring contact; this is platform evidence, not independent relationship verification. Official product site was normally read. Published Google Form short link is robots-restricted and research-tool inaccessible; linked Drive JD yields a68-character shell. No current form acceptance or complete original JD/student cohort verified. Product usage/culture claims are employer statements, not audited outcomes. No application submitted."
+        },
+        {
+          "url": "https://learningpanda.ai/",
+          "label": "Official product/careers context",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normally read; context only, not full exact-intake verification."
+        }
+      ],
+      "roles": [
+        {
+          "id": "wellfound-learning-panda-uiux-intern-5147862-requirements",
+          "title": "UI/UX Design Intern — six months, Bengaluru",
+          "seniority": "Internship; student/experience constraints apply",
+          "url": "https://wellfound.com/jobs/5147862-ui-ux-design-intern",
+          "location": "Bengaluru, Karnataka; full-time, on-site",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact Wellfound advert5147862 states Bengaluru full-time on-site, six months, no experience required and INR15,000–20,000 per month in the employer-written body. College/personal projects and self-taught portfolios count. Structured platform posting29November2026 is preserved separately from1December discovery. Header1.8–2.4lakh annual metadata is not converted to establish stipend; the body independently states the monthly range. Public company profile links learningpanda.ai and identifies Allenki Akshay as employee hiring contact; this is platform evidence, not independent relationship verification. Official product site was normally read. Published Google Form short link is robots-restricted and research-tool inaccessible; linked Drive JD yields a68-character shell. No current form acceptance or complete original JD/student cohort verified. Product usage/culture claims are employer statements, not audited outcomes. No application submitted.",
+          "requirements": [
+            {
+              "id": "92b9cfbf8cf5",
+              "text": "No experience required; college/personal projects and self-taught portfolios accepted",
+              "sourceUrl": "https://wellfound.com/jobs/5147862-ui-ux-design-intern"
+            },
+            {
+              "id": "ad61673cf35c",
+              "text": "Working Figma skills and care for typography, spacing and colour",
+              "sourceUrl": "https://wellfound.com/jobs/5147862-ui-ux-design-intern"
+            },
+            {
+              "id": "15e331adb0c0",
+              "text": "Portfolio showing design thinking; CV PDF and public portfolio link requested",
+              "sourceUrl": "https://wellfound.com/jobs/5147862-ui-ux-design-intern"
+            },
+            {
+              "id": "2277d23edcf9",
+              "text": "Six-month full-time Bengaluru on-site internship; student cohort and joining to confirm",
+              "sourceUrl": "https://wellfound.com/jobs/5147862-ui-ux-design-intern"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://wellfound.com/company/learning-panda",
+        "kind": "Published careers/role route; general business contact is not recruitment",
+        "sourceUrl": "https://wellfound.com/company/learning-panda"
+      }
+    },
+    {
+      "id": "evolutionco",
+      "name": "EvolutionCo Digital & Interactive Consultancy Pvt. Ltd",
+      "company": "EvolutionCo Digital & Interactive Consultancy Pvt. Ltd",
+      "companyType": "UX / product studio",
+      "sector": "Digital customer-experience consultancy: research, UX strategy and client product interfaces",
+      "focus": "Digital customer-experience consultancy: research, UX strategy and client product interfaces",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable product/design and geography preference; not hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://evolutionco.design/career.php",
+      "locationNote": "Marol, Andheri East, Mumbai; full-time, on-site",
+      "openingStatus": "Junior stretch role requiring1+ professional UX year; advertised employment salary up to INR5lakh/year. Current student/full-time eligibility unconfirmed.",
+      "currentOpeningVerified": false,
+      "payNote": "Indeed lists employment salary up toINR500,000/year; no lower bound or exact employer corroboration.",
+      "payConfidence": "Exact public listing; contract/cohort not confirmed; not a salary sample or received offer.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://in.indeed.com/viewjob?jk=04139a287a9fd750",
+          "label": "Exact public role",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact Indeed advert04139a287a9fd750 remains readable with Apply with Indeed. It explicitly requires1+ year of professional UX/Product/UIUX experience, Bachelor degree, strong research-to-high-fidelity portfolio, Figma and AI-assisted design with human validation; on-site Marol, Mumbai. Current annual salary is up to INR500,000/year, no established lower bound. Structured minValue0 is not a promised salary minimum. Platform original24August2026 is retained, not freshness inferred from crawl. Official EvolutionCo Design careers page normally advertises a generic UX Designer pathway at the matching Marol address; it does not independently verify this exact junior requisition, salary or renewed cohort. General hello address/contact form is business contact, not recruitment email. This is a conditional junior alternative, not a fresher guarantee; internships are not assumed to satisfy professional experience. No applications/messages sent."
+        },
+        {
+          "url": "https://evolutionco.design/career.php",
+          "label": "Official product/careers context",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normally read; context only, not full exact-intake verification."
+        }
+      ],
+      "roles": [
+        {
+          "id": "indeed-evolutionco-junior-ux-04139a287a9fd750-requirements",
+          "title": "AI-First Junior UX Designer — 1+ professional year required",
+          "seniority": "Junior / fresher; student/experience constraints apply",
+          "url": "https://in.indeed.com/viewjob?jk=04139a287a9fd750",
+          "location": "Marol, Andheri East, Mumbai; full-time, on-site",
+          "checkedAt": "2026-12-01",
+          "evidenceStatus": "Normal exact Indeed advert04139a287a9fd750 remains readable with Apply with Indeed. It explicitly requires1+ year of professional UX/Product/UIUX experience, Bachelor degree, strong research-to-high-fidelity portfolio, Figma and AI-assisted design with human validation; on-site Marol, Mumbai. Current annual salary is up to INR500,000/year, no established lower bound. Structured minValue0 is not a promised salary minimum. Platform original24August2026 is retained, not freshness inferred from crawl. Official EvolutionCo Design careers page normally advertises a generic UX Designer pathway at the matching Marol address; it does not independently verify this exact junior requisition, salary or renewed cohort. General hello address/contact form is business contact, not recruitment email. This is a conditional junior alternative, not a fresher guarantee; internships are not assumed to satisfy professional experience. No applications/messages sent.",
+          "requirements": [
+            {
+              "id": "e16680e78b34",
+              "text": "At least1year of professional UX/Product/UIUX design experience; Bachelor degree required",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=04139a287a9fd750"
+            },
+            {
+              "id": "13607e763481",
+              "text": "Figma and research, personas, journeys, IA, flows, wireframes and interactive prototypes",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=04139a287a9fd750"
+            },
+            {
+              "id": "de96a59651a4",
+              "text": "AI-assisted research/synthesis/prototyping with human validation",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=04139a287a9fd750"
+            },
+            {
+              "id": "fa09f0e39fef",
+              "text": "Explain design decisions in client meetings and collaborate with BAs/designers/developers",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=04139a287a9fd750"
+            },
+            {
+              "id": "898f69e863de",
+              "text": "Portfolio ideally2–3projects demonstrating process, alternatives and iteration",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=04139a287a9fd750"
+            },
+            {
+              "id": "e0579544814b",
+              "text": "Full-time on-site Marol Mumbai; current-student employment and joining unconfirmed",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=04139a287a9fd750"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://evolutionco.design/career.php",
+        "kind": "Published careers/role route; general business contact is not recruitment",
+        "sourceUrl": "https://evolutionco.design/career.php"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-11-30",
+    "researchedAt": "2026-12-01",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 365,
+    "directoryCount": 367,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-11-30"
+    "lastResearchRefresh": "2026-12-01"
   }
 }

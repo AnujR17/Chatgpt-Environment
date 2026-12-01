@@ -2,11 +2,21 @@
 
 Live board: https://chatgpt-environment.vercel.app
 
-Production is READY from `topic/job-search-agent` cleanup/import commit `181e9154e9812d2f33363a3bf85f25757096975d`. Verified30November2026:186 retained/145 active-held/41 archived roles,115 internships/30 junior-fresher,365 companies. Three passed-deadline archives;one older Valura employer-inventory lead held. Ten live files byte-identical;live category and synthetic private-import checks pass. Protection unchanged;assistant remains removed.
+Latest research prepared 1 December 2026; exact production publication is pending. Last verified production remains 30 November commit `181e9154e9812d2f33363a3bf85f25757096975d` until the new deployment/live checks complete.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
+
+## 1 December independent research — verification pending
+
+Two new held cards: Learning Panda UI/UX internship (Bengaluru office, six months, INR 15–20k/month; student/joining/form acceptance unconfirmed) and EvolutionCo junior UX (Mumbai office, up to INR 5 lakh/year, 1+ professional UX year; original Indeed 24 August, student/experience terms conditional). Gravity stable internship restored on current employer primary-domain role/inventory and application configuration; pay/duration/cohort unknown, old ATS inconsistency/history retained. Wibits archived after listed 30 November deadline; boAt exact published form explicitly no longer accepts responses, advert archived without a filled-role claim. Moon matching Indeed 29168595803b161c deduplicated; monthly employment salary stays separate from stipend.
+
+188 retained / 146 active-held / 42 archived; 115 internships / 31 junior, 367 companies, 6527 sources, 1054 requirements. Two new editable Workable company profiles; sourced updates to Gravity, Wibits, boAt, Nngtw, Trizen, thyssenkrupp and Humanising awareness. No hiring probabilities or inferred new vacancies.
+
+139 actual queries (111 planned + 28 adaptive), independent tracks, discovery first, social originals 17 November–1 December. All 202 due exact URLs retried before fixed-target rechecks; 144 retained active primary attempts (110 responses/shells, 23 restricted, 11 missing). Accounting PASS 630 supplied matches / 378 unresolved including noise; public ledger 486 / 222 unresolved, next 2 December. 36 of 54 coverage rows updated. Naukri empty/restricted and X restricted remain gaps; early December HN search surfaced November thread only, three keyword comments sampled. Query/audit counts are not vacancy verification or completeness. Actual receipts/HTML/audit/QA outside Git: /workspace/job-refresh-dec1/.
+
+Data-only pass; no UI/code, task, schedule, application, employer message or private-state changes. Stable records/source history/pay units/original dates and browser-state compatibility retained. Supported exports regenerated. Preservation audit, structured deadline preflight (zero past/zero today), six JavaScript test files, 17 Python tests and Vite build PASS. Exact publication pending; last production remains the verified 30 November commit until deployment and live-byte proof complete. [Report](public/data/collection-report.md).
 
 ## 30 November deadline cleanup and supplemental discovery — published
 
