@@ -1,6 +1,6 @@
 # Job search agent handoff
 
-## 2 December independent research — verification pending
+## 2 December independent research — published
 
 One new held junior employment card: NRG Phoenix exact role16, Chennai, full-time day shift,0–1year,PayTBD; accepting intake/current-student employment/joining unconfirmed. Separate internship19 explicitlyNoPay remains excluded. AI Certs retained internship15–18k/month,Gandhinagar,apply5December/joinby8December rechecked; genuine Shine20026518 crosspost added with distinct duration/header/mirror-date caveats. No newly verified eligible internship,closure or reopening. Qurious annual salary and EvolutionCo annual ceiling preserved.
 
@@ -8,7 +8,7 @@ One new held junior employment card: NRG Phoenix exact role16, Chennai, full-tim
 
 157 actual queries(111planned+46adaptive),independent tracks,discovery first,social originals18November–2December. All222due URLs retried beforefixed-target checks;145active primary attempts(109responses/shells,24restricted,11missing,one503). Gnixar normal retry503,not closure. AccountingPASS723 supplied matches/429 unresolved including noise;publicledger517/243 unresolved,next3December. One rewritten-summary annotation keptoutsidepublicdata,canonicalsourceaccounted.36of55coverage updated;currentDecemberHN50716606 added,three keywordcomments sampled. Naukri empty/restricted,Xrestricted remain gaps;counts are not completeness or vacancy verification. Receipts/HTML/audit/QA outsideGit:/workspace/job-refresh-dec2/.
 
-StableIDs/sourcehistory/payunits/dates/requirements,policies,reviewqueue andwatchlist preserved. No UI/code,task,schedule,private-state,application ormessage changes. Exports regenerated;preservation audit, deadline check (zero past/zero today), six JavaScript test files, 17 Python tests and build PASS. Exact publication pending. Last verified production remains1December add69a6811494221807b332544e53f437ea8add3 until READY/live checks complete. [Report](app/public/data/collection-report.md).
+StableIDs/sourcehistory/payunits/dates/requirements,policies,reviewqueue andwatchlist preserved. No UI/code,task,schedule,private-state,application ormessage changes. Exports regenerated;preservation audit, deadline check (zero past/zero today), six JavaScript test files, 17 Python tests and build PASS. Production READY on exact data commit `d7ea37688e23c2d414b2fb0f4cd985e951568bbb`, deployment `dpl_8954s5AJTQ6TTA7ZbtujLxPNrt98`, verified 2 December on the existing project/account/topic branch and live alias. All ten feed/export/watchlist/plan/ledger files HTTP200 and byte-identical. Live320/390/1440 role sections,keyboard selection,filters,original annual salary units,archives and synthetic saved-stage/blacklist/notes compatibility PASS;no runtime errors or submissions. Discover fits;existing Sources narrow overflow654px at320/390,1440fits. No UI changes. Protection,framework,Node24 anddefault authenticated scope preserved;no teamId. One explicit production deployment for changed feed data. This publication-proof documentation commit changes no feeds and needs no redeploy;publicreport remains the pre-deployment research snapshot. [Report](app/public/data/collection-report.md).
 
 
 ## 1 December independent research — published
