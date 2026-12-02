@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-01",
+  "researchedAt": "2026-12-02",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -13808,17 +13808,17 @@
       "categorySuggested": "Possible",
       "categorySuggestedOnly": true,
       "rationale": "Suggested preference/fit tier based on evidenced product/UX work and eligible geography; not hiring probability or an offer.",
-      "careersUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-intern?id=19",
+      "careersUrl": "https://careers.nrg-phoenix.com/openings",
       "locationNote": "Chennai, Tamil Nadu; day shift",
       "payNote": "Exact employer header No Pay Monthly.",
-      "openingStatus": "Unpaid UI/UX internship excluded from recommendations",
+      "openingStatus": "Exact full-time UI-UX Designer16 advertises0–1year and salaryTBD; held pending accepting intake/student/employment terms. Separate UI-UX Intern19 explicitly No Pay Monthly remains excluded.",
       "evidenceConfidence": "High for original no-pay header; no paid design intake established.",
       "likelyRoles": [
         "UX Designer",
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families; only the named sourced role is evidenced.",
-      "researchedAt": "2026-11-21",
+      "researchedAt": "2026-12-02",
       "sources": [
         {
           "url": "https://careers.nrg-phoenix.com/apply/ui-ux-intern?id=19",
@@ -13831,6 +13831,18 @@
           "label": "21 November public research",
           "checkedAt": "2026-11-21",
           "evidenceStatus": "Normal original ID19 still explicitly No Pay Monthly, Chennai0years, despite open-role index. Excluded unpaid; do not relabel undisclosed or infer paid cohort."
+        },
+        {
+          "url": "https://careers.nrg-phoenix.com/apply/ui-ux-designer?id=16",
+          "label": "Distinct full-time early-career role",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Normal exact employer role16 and current openings inventory explicitly advertise UI-UX Designer, Chennai, full-time day shift, 0–1 year, Masters/Bachelors in computers and Pay TBD. The public detail contains an application form; no submission or account created. Original publication is not stated; hidden relative/template text is not converted to a date. Salary, current-student full-time employment, joining and accepting intake remain unverified. Separate exact internship19 explicitly says No Pay Monthly and remains excluded; its unpaid terms are not transferred to this employment role, nor is salary invented for either role."
+        },
+        {
+          "url": "https://careers.nrg-phoenix.com/apply/ui-ux-intern?id=19",
+          "label": "Separate unpaid internship recheck",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Normal exact internship explicitly No Pay Monthly; not recommended. No salary transfer to full-time role16."
         }
       ],
       "roles": [
@@ -13858,13 +13870,58 @@
             }
           ],
           "evidenceStatus": "Original employer detail ID19 lists No Pay Monthly. Chennai,day shift,0years. Not an undisclosed-pay lead or qualifying stipend match."
+        },
+        {
+          "id": "careers-nrg-phoenix-uiux-designer-16-requirements",
+          "title": "UI-UX Designer — 0–1 year, Chennai",
+          "seniority": "Junior / fresher;0–1year,student terms unconfirmed",
+          "url": "https://careers.nrg-phoenix.com/apply/ui-ux-designer?id=16",
+          "location": "Chennai, Tamil Nadu; full-time day shift; exact work arrangement to confirm",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Normal exact employer role16 and current openings inventory explicitly advertise UI-UX Designer, Chennai, full-time day shift, 0–1 year, Masters/Bachelors in computers and Pay TBD. The public detail contains an application form; no submission or account created. Original publication is not stated; hidden relative/template text is not converted to a date. Salary, current-student full-time employment, joining and accepting intake remain unverified. Separate exact internship19 explicitly says No Pay Monthly and remains excluded; its unpaid terms are not transferred to this employment role, nor is salary invented for either role.",
+          "requirements": [
+            {
+              "id": "a78f3506eaa5",
+              "text": "0–1 year of experience; Masters or Bachelors in computers listed",
+              "sourceUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-designer?id=16"
+            },
+            {
+              "id": "4fb337be1c05",
+              "text": "Figma, Adobe XD or Sketch; wireframes, user flows and interactive prototypes",
+              "sourceUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-designer?id=16"
+            },
+            {
+              "id": "1bf9ec7f7af1",
+              "text": "Web/mobile responsive interfaces; HTML/CSS a plus",
+              "sourceUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-designer?id=16"
+            },
+            {
+              "id": "b266ada3fa95",
+              "text": "User research, usability testing and collaboration with product/development teams",
+              "sourceUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-designer?id=16"
+            },
+            {
+              "id": "5ed7cdc362c0",
+              "text": "Full-time Chennai day shift; current-student employment and joining unconfirmed",
+              "sourceUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-designer?id=16"
+            }
+          ]
         }
       ],
       "contact": {
         "url": "https://careers.nrg-phoenix.com/apply/ui-ux-intern?id=19",
         "kind": "Published employer role page; no application sent",
         "sourceUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-intern?id=19"
-      }
+      },
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-02",
+          "openingStatus": "Unpaid UI/UX internship excluded from recommendations",
+          "currentOpeningVerified": null,
+          "careersUrl": "https://careers.nrg-phoenix.com/apply/ui-ux-intern?id=19"
+        }
+      ],
+      "currentOpeningVerified": false
     },
     {
       "id": "alphaorigin",
@@ -29575,17 +29632,303 @@
         "kind": "Published careers/role route; general business contact is not recruitment",
         "sourceUrl": "https://evolutionco.design/career.php"
       }
+    },
+    {
+      "id": "antropi-robotics",
+      "name": "Antropi Robotics",
+      "company": "Antropi Robotics",
+      "companyType": "Product company",
+      "sector": "Robotics and manufacturing software: autonomous factories, factory-floor interfaces and B2B dashboards",
+      "focus": "Robotics and manufacturing software: autonomous factories, factory-floor interfaces and B2B dashboards",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable scope/location preference with stated evidence limits; not hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://www.antropi.world/",
+      "locationNote": "Bengaluru HSR office; full-time in person; old September–December2026 window",
+      "openingStatus": "Product Design Intern (UI/UX) — September–December cohort awareness. Internship; renewed eligible duration/intake unverified",
+      "currentOpeningVerified": false,
+      "payNote": "UX internship pay undisclosed. No pay or January–June dates transferred from separate software/electronics internships.",
+      "payConfidence": "Public role/context evidence only; no verified eligible current offer or salary sample.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/product-design-intern-ui-ux-at-antropi-robotics-yc-f26-4457938059",
+          "label": "Exact public evidence with limits",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Indexed exact LinkedIn Jobs4457938059 names a full-time in-person September–December2026 UX internship, flexible based on availability; current accepting intake or extension to an eligible3–6month term is not verified. Normal exact LinkedIn access restricted. Official site and YC profile corroborate company/product/founders Naman Gupta and Shubh Agarwal, not the exact current UX intake. Public Rishi Shrivastava post7498712275915288576 derives to27August2026 and UX Jobs reshare7499156356462043136 to28August using activityID shifted22bits as Unix milliseconds; derived dates, not employer-confirmed publication. Old relative17h/3w and crawls do not renew them. Rishi hiring-author relationship not independently verified. Published short application link restricted. Separate January–June2027 software/electronics roles are not renewed UX intake."
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/antropi-robotics",
+          "label": "YC company/founder context",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Company/founder/product corroboration; not exact eligible UX intake."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/rishi-shrivastava-tech_antropi-robotics-activity-7498712275915288576-5sO2",
+          "label": "Historical public hiring-author post",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Activity-derived27August2026; outside14day social window; author/employer relationship unverified."
+        }
+      ],
+      "roles": [
+        {
+          "id": "antropi-robotics-design-awareness",
+          "title": "Product Design Intern (UI/UX) — September–December cohort awareness",
+          "seniority": "Internship; renewed eligible duration/intake unverified",
+          "url": "https://in.linkedin.com/jobs/view/product-design-intern-ui-ux-at-antropi-robotics-yc-f26-4457938059",
+          "location": "Bengaluru HSR office; full-time in person; old September–December2026 window",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Indexed exact LinkedIn Jobs4457938059 names a full-time in-person September–December2026 UX internship, flexible based on availability; current accepting intake or extension to an eligible3–6month term is not verified. Normal exact LinkedIn access restricted. Official site and YC profile corroborate company/product/founders Naman Gupta and Shubh Agarwal, not the exact current UX intake. Public Rishi Shrivastava post7498712275915288576 derives to27August2026 and UX Jobs reshare7499156356462043136 to28August using activityID shifted22bits as Unix milliseconds; derived dates, not employer-confirmed publication. Old relative17h/3w and crawls do not renew them. Rishi hiring-author relationship not independently verified. Published short application link restricted. Separate January–June2027 software/electronics roles are not renewed UX intake.",
+          "requirements": [
+            {
+              "id": "6100e557a662",
+              "text": "Pursuing/recent Product,Interaction,Visual Communication,Engineering or related studies listed",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-ui-ux-at-antropi-robotics-yc-f26-4457938059"
+            },
+            {
+              "id": "e71089255060",
+              "text": "Portfolio of end-to-end SaaS/dashboard/web or enterprise product design",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-ui-ux-at-antropi-robotics-yc-f26-4457938059"
+            },
+            {
+              "id": "4744bf5a2cf8",
+              "text": "Figma components, auto layout and prototypes; design systems and information architecture",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-ui-ux-at-antropi-robotics-yc-f26-4457938059"
+            },
+            {
+              "id": "2094de6e019f",
+              "text": "Simplify manufacturing workflows and collaborate with founders/engineers",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-ui-ux-at-antropi-robotics-yc-f26-4457938059"
+            },
+            {
+              "id": "8e9f0332e9bd",
+              "text": "Full-time Bengaluru HSR office; September–December2026 cohort extension/current intake unverified",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-ui-ux-at-antropi-robotics-yc-f26-4457938059"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://www.antropi.world/",
+        "kind": "Published company/careers route; no recruitment email guessed or message sent",
+        "sourceUrl": "https://www.antropi.world/"
+      },
+      "nextAction": "Verify a renewed accepting UX cohort with eligible3–6month duration,paid/no-fee terms,student eligibility and joining. Do not transfer January–June software internship dates."
+    },
+    {
+      "id": "arrow-electronics",
+      "name": "Arrow Electronics",
+      "company": "Arrow Electronics",
+      "companyType": "Technology distributor / engineering services",
+      "sector": "Electronic components, enterprise computing and digital engineering services",
+      "focus": "Electronic components, enterprise computing and digital engineering services",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable scope/location preference with stated evidence limits; not hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://careers.arrow.com/us/en/home",
+      "locationNote": "Mirror: Ahmedabad/Indore remote; other mirrors say Ahmedabad hybrid/in office; exact employer arrangement unverified",
+      "openingStatus": "Junior UX Designer — experienced-role mirror awareness. 3–5professional years despite Junior/Entry label; excluded from active early-career recommendations",
+      "currentOpeningVerified": false,
+      "payNote": "Salary unstated in inspected exact mirror; no employer offer or stipend inferred.",
+      "payConfidence": "Public role/context evidence only; no verified eligible current offer or salary sample.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://echojobs.io/job/arrow-electronics-junior-ux-designer-jrvxn",
+          "label": "Exact public evidence with limits",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Normal exact EchoJobs mirror explicitly requires3–5years despite Junior/Entry labels and says salary not listed. Mirror claims verified28November and relative1d; these are publisher claims, not original publication or verified renewed employer intake. Its application destination is sign-in gated; no login or bypass attempted. Other mirrors conflict on Ahmedabad/Indore remote versus office. Official careers URL discovered independently; no exact original requisition traced. Keep experienced-role awareness, not a junior recommendation."
+        }
+      ],
+      "roles": [
+        {
+          "id": "arrow-electronics-design-awareness",
+          "title": "Junior UX Designer — experienced-role mirror awareness",
+          "seniority": "3–5professional years despite Junior/Entry label; excluded from active early-career recommendations",
+          "url": "https://echojobs.io/job/arrow-electronics-junior-ux-designer-jrvxn",
+          "location": "Mirror: Ahmedabad/Indore remote; other mirrors say Ahmedabad hybrid/in office; exact employer arrangement unverified",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Normal exact EchoJobs mirror explicitly requires3–5years despite Junior/Entry labels and says salary not listed. Mirror claims verified28November and relative1d; these are publisher claims, not original publication or verified renewed employer intake. Its application destination is sign-in gated; no login or bypass attempted. Other mirrors conflict on Ahmedabad/Indore remote versus office. Official careers URL discovered independently; no exact original requisition traced. Keep experienced-role awareness, not a junior recommendation.",
+          "requirements": [
+            {
+              "id": "19d90f108cab",
+              "text": "3–5years of UX/UI design experience despite Junior title",
+              "sourceUrl": "https://echojobs.io/job/arrow-electronics-junior-ux-designer-jrvxn"
+            },
+            {
+              "id": "ba716d3eb015",
+              "text": "Figma expertise, interaction design,IA,wireframes,prototypes and visual hierarchy",
+              "sourceUrl": "https://echojobs.io/job/arrow-electronics-junior-ux-designer-jrvxn"
+            },
+            {
+              "id": "566d77df9b97",
+              "text": "Simplify enterprise workflows and create customer presentations",
+              "sourceUrl": "https://echojobs.io/job/arrow-electronics-junior-ux-designer-jrvxn"
+            },
+            {
+              "id": "75cfebaf080b",
+              "text": "Bachelor/graduate Design,HCI,FineArts,CS,Engineering or related study listed; exact employer requirements unverified",
+              "sourceUrl": "https://echojobs.io/job/arrow-electronics-junior-ux-designer-jrvxn"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://careers.arrow.com/us/en/home",
+        "kind": "Published company/careers route; no recruitment email guessed or message sent",
+        "sourceUrl": "https://careers.arrow.com/us/en/home"
+      },
+      "nextAction": "Trace the exact official requisition and country terms. Require a distinct early-career opening; current mirror requires3–5years despiteJunior title."
+    },
+    {
+      "id": "konji",
+      "name": "Konji",
+      "company": "Konji",
+      "companyType": "Product company",
+      "sector": "Consumer commerce app: shopping,checkout,storefronts and brand interfaces",
+      "focus": "Consumer commerce app: shopping,checkout,storefronts and brand interfaces",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable scope/location preference with stated evidence limits; not hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://kongi.co/careers",
+      "locationNote": "Remote US only; not India eligible",
+      "openingStatus": "Product Designer — US-only employment awareness. Full-time designer;1+year shipped consumer product work; outside geography",
+      "currentOpeningVerified": false,
+      "payNote": "Visible employer compensation USD120,000–160,000; period not established in inspected body. Not an internship stipend or received offer.",
+      "payConfidence": "Public role/context evidence only; no verified eligible current offer or salary sample.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://kongi.co/careers/product-designer",
+          "label": "Exact public evidence with limits",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Search discovered an internship title at kongi.co/careers/product-designer, but normal exact current employer page is now Product Designer, full-time, RemoteUS,1+year designing shipped consumer products. No current India internship inferred. Site identifies itself as Konji on kongi.co; published brand/domain context, not independent legal-name/ownership verification. Original posting and salary period unknown; no conversion or annual period invented."
+        }
+      ],
+      "roles": [
+        {
+          "id": "konji-design-awareness",
+          "title": "Product Designer — US-only employment awareness",
+          "seniority": "Full-time designer;1+year shipped consumer product work; outside geography",
+          "url": "https://kongi.co/careers/product-designer",
+          "location": "Remote US only; not India eligible",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Search discovered an internship title at kongi.co/careers/product-designer, but normal exact current employer page is now Product Designer, full-time, RemoteUS,1+year designing shipped consumer products. No current India internship inferred. Site identifies itself as Konji on kongi.co; published brand/domain context, not independent legal-name/ownership verification. Original posting and salary period unknown; no conversion or annual period invented.",
+          "requirements": [
+            {
+              "id": "652f7da5407f",
+              "text": "1+year designing shipped consumer iOS,Android orweb products",
+              "sourceUrl": "https://kongi.co/careers/product-designer"
+            },
+            {
+              "id": "4afe7ddf735d",
+              "text": "Figma,prototyping,AppleHIG/MaterialDesign and design systems",
+              "sourceUrl": "https://kongi.co/careers/product-designer"
+            },
+            {
+              "id": "f6d70eb8deec",
+              "text": "Portfolio demonstrating UX,visual design and process",
+              "sourceUrl": "https://kongi.co/careers/product-designer"
+            },
+            {
+              "id": "d18331df84ea",
+              "text": "RemoteUS only; full-time employment,not an India internship",
+              "sourceUrl": "https://kongi.co/careers/product-designer"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://kongi.co/careers",
+        "kind": "Published company/careers route; no recruitment email guessed or message sent",
+        "sourceUrl": "https://kongi.co/careers"
+      },
+      "nextAction": "Only a separately advertised India-eligible role can enter active recommendations. Confirm salary period from original evidence before using compensation."
+    },
+    {
+      "id": "submittech-solutions",
+      "name": "SUBMITTECH Solutions",
+      "company": "SUBMITTECH Solutions",
+      "companyType": "Services team",
+      "sector": "IT consulting, software engineering and digital interface design",
+      "focus": "IT consulting, software engineering and digital interface design",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable scope/location preference with stated evidence limits; not hiring probability, workplace endorsement or received offer.",
+      "careersUrl": "https://submittech.com/careers",
+      "locationNote": "Hyderabad company/careers context; exact role location/workmode unverified",
+      "openingStatus": "UI / UX Intern — indexed employer-careers awareness. Indexed internship title only; current role detail,intake and student eligibility unverified",
+      "currentOpeningVerified": false,
+      "payNote": "Pay and paid/no-fee terms unknown; no stipend inferred from other company roles.",
+      "payConfidence": "Public role/context evidence only; no verified eligible current offer or salary sample.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://submittech.com/careers",
+          "label": "Exact public evidence with limits",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Public search snippet of official careers page names UI/UX Intern Developer and collaboration with design/development teams. Normal exact careers page is a minimal shell; research-tool open has no readable lines. No exact standalone requisition,application destination,current intake,original date,pay,student or duration terms verified. Keep indexed employer awareness with a next action,not an active vacancy or an inference from a generic careers page."
+        }
+      ],
+      "roles": [
+        {
+          "id": "submittech-solutions-design-awareness",
+          "title": "UI / UX Intern — indexed employer-careers awareness",
+          "seniority": "Indexed internship title only; current role detail,intake and student eligibility unverified",
+          "url": "https://submittech.com/careers",
+          "location": "Hyderabad company/careers context; exact role location/workmode unverified",
+          "checkedAt": "2026-12-02",
+          "evidenceStatus": "Public search snippet of official careers page names UI/UX Intern Developer and collaboration with design/development teams. Normal exact careers page is a minimal shell; research-tool open has no readable lines. No exact standalone requisition,application destination,current intake,original date,pay,student or duration terms verified. Keep indexed employer awareness with a next action,not an active vacancy or an inference from a generic careers page.",
+          "requirements": [
+            {
+              "id": "58175b048d42",
+              "text": "Indexed employer snippet: collaborate with design/development teams on intuitive user interfaces; full requirements not verified",
+              "sourceUrl": "https://submittech.com/careers"
+            }
+          ]
+        }
+      ],
+      "contact": {
+        "url": "https://submittech.com/careers",
+        "kind": "Published company/careers route; no recruitment email guessed or message sent",
+        "sourceUrl": "https://submittech.com/careers"
+      },
+      "nextAction": "Follow exact current employer role/application destination; verify paid/no-fee terms,amount,Hyderabad/remote eligibility,student cohort,duration and joining."
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-01",
+    "researchedAt": "2026-12-02",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 367,
+    "directoryCount": 371,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-01"
+    "lastResearchRefresh": "2026-12-02"
   }
 }

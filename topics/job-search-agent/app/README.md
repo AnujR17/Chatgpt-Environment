@@ -2,11 +2,21 @@
 
 Live board: https://chatgpt-environment.vercel.app
 
-Production is READY from `topic/job-search-agent` data commit `add69a6811494221807b332544e53f437ea8add3`. Verified 1 December 2026: 188 retained / 146 active-held / 42 archived roles, 115 internships / 31 junior alternatives, 367 companies. Two additions, one restored advert and two sourced archives. Ten live files match; browser checks pass. Protection unchanged; assistant remains removed.
+Latest research prepared 2 December 2026; exact production publication pending. Last verified production remains `add69a6811494221807b332544e53f437ea8add3` until the new READY/live checks complete.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
+
+## 2 December independent research — verification pending
+
+One new held junior employment card: NRG Phoenix exact role16, Chennai, full-time day shift,0–1year,PayTBD; accepting intake/current-student employment/joining unconfirmed. Separate internship19 explicitlyNoPay remains excluded. AI Certs retained internship15–18k/month,Gandhinagar,apply5December/joinby8December rechecked; genuine Shine20026518 crosspost added with distinct duration/header/mirror-date caveats. No newly verified eligible internship,closure or reopening. Qurious annual salary and EvolutionCo annual ceiling preserved.
+
+189 retained /147 active-held /42 archived;115 internships /32 junior,371 companies,6922 sources,55 coverage rows,1073 requirements. Four Possible company-awareness profiles:Antropi(oldSep–DecUXcohort/renewal/payunknown),Arrow(3–5years despiteJunior),Konji(RemoteUS,fulltime notinternship),SUBMITTECH(indexedrole/shell,termsunverified). NRG existing directory distinguishes full-time salaryTBD from unpaid internship. No tier changes or hiring probabilities.
+
+157 actual queries(111planned+46adaptive),independent tracks,discovery first,social originals18November–2December. All222due URLs retried beforefixed-target checks;145active primary attempts(109responses/shells,24restricted,11missing,one503). Gnixar normal retry503,not closure. AccountingPASS723 supplied matches/429 unresolved including noise;publicledger517/243 unresolved,next3December. One rewritten-summary annotation keptoutsidepublicdata,canonicalsourceaccounted.36of55coverage updated;currentDecemberHN50716606 added,three keywordcomments sampled. Naukri empty/restricted,Xrestricted remain gaps;counts are not completeness or vacancy verification. Receipts/HTML/audit/QA outsideGit:/workspace/job-refresh-dec2/.
+
+StableIDs/sourcehistory/payunits/dates/requirements,policies,reviewqueue andwatchlist preserved. No UI/code,task,schedule,private-state,application ormessage changes. Exports regenerated;preservation audit, deadline check (zero past/zero today), six JavaScript test files, 17 Python tests and build PASS. Exact publication pending. Last verified production remains1December add69a6811494221807b332544e53f437ea8add3 until READY/live checks complete. [Report](public/data/collection-report.md).
 
 ## 1 December independent research — published
 

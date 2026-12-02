@@ -1,5 +1,16 @@
 # Job search agent handoff
 
+## 2 December independent research — verification pending
+
+One new held junior employment card: NRG Phoenix exact role16, Chennai, full-time day shift,0–1year,PayTBD; accepting intake/current-student employment/joining unconfirmed. Separate internship19 explicitlyNoPay remains excluded. AI Certs retained internship15–18k/month,Gandhinagar,apply5December/joinby8December rechecked; genuine Shine20026518 crosspost added with distinct duration/header/mirror-date caveats. No newly verified eligible internship,closure or reopening. Qurious annual salary and EvolutionCo annual ceiling preserved.
+
+189 retained /147 active-held /42 archived;115 internships /32 junior,371 companies,6922 sources,55 coverage rows,1073 requirements. Four Possible company-awareness profiles:Antropi(oldSep–DecUXcohort/renewal/payunknown),Arrow(3–5years despiteJunior),Konji(RemoteUS,fulltime notinternship),SUBMITTECH(indexedrole/shell,termsunverified). NRG existing directory distinguishes full-time salaryTBD from unpaid internship. No tier changes or hiring probabilities.
+
+157 actual queries(111planned+46adaptive),independent tracks,discovery first,social originals18November–2December. All222due URLs retried beforefixed-target checks;145active primary attempts(109responses/shells,24restricted,11missing,one503). Gnixar normal retry503,not closure. AccountingPASS723 supplied matches/429 unresolved including noise;publicledger517/243 unresolved,next3December. One rewritten-summary annotation keptoutsidepublicdata,canonicalsourceaccounted.36of55coverage updated;currentDecemberHN50716606 added,three keywordcomments sampled. Naukri empty/restricted,Xrestricted remain gaps;counts are not completeness or vacancy verification. Receipts/HTML/audit/QA outsideGit:/workspace/job-refresh-dec2/.
+
+StableIDs/sourcehistory/payunits/dates/requirements,policies,reviewqueue andwatchlist preserved. No UI/code,task,schedule,private-state,application ormessage changes. Exports regenerated;preservation audit, deadline check (zero past/zero today), six JavaScript test files, 17 Python tests and build PASS. Exact publication pending. Last verified production remains1December add69a6811494221807b332544e53f437ea8add3 until READY/live checks complete. [Report](app/public/data/collection-report.md).
+
+
 ## 1 December independent research — published
 
 Two new held cards: Learning Panda UI/UX internship (Bengaluru office, six months, INR 15–20k/month; student/joining/form acceptance unconfirmed) and EvolutionCo junior UX (Mumbai office, up to INR 5 lakh/year, 1+ professional UX year; original Indeed 24 August, student/experience terms conditional). Gravity stable internship restored on current employer primary-domain role/inventory and application configuration; pay/duration/cohort unknown, old ATS inconsistency/history retained. Wibits archived after listed 30 November deadline; boAt exact published form explicitly no longer accepts responses, advert archived without a filled-role claim. Moon matching Indeed 29168595803b161c deduplicated; monthly employment salary stays separate from stipend.
