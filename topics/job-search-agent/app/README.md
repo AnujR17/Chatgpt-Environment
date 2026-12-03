@@ -2,13 +2,13 @@
 
 Live board: https://chatgpt-environment.vercel.app
 
-Latest research prepared 3 December 2026; exact publication pending. Last verified production remains `d7ea37688e23c2d414b2fb0f4cd985e951568bbb` until READY/live verification completes.
+Production is READY from `topic/job-search-agent` data commit `baa449edbc836cd850047ed6fd6469dea002124e`. Verified 3 December 2026:193 retained /151 active-held /42 archived roles,119 internships /32 junior alternatives,378 companies. Four held internship additions with pay/schedule/conflict caveats;no new junior,closure orreopening. Ten live files match;browser/new-card checks pass. Protection unchanged;assistant remains removed.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
 
-## 3 December independent research — verification pending
+## 3 December independent research — published
 
 Four new held internships:ALLEN ProductDesign4495167260 andVisualDesign4496924142,sixmonths full-time Bengaluru,payunknown;Honeywell Oracle162363,Bengaluru,employer30Novemberoriginal,explicitParttime,pay/duration/cohort/workmodeunknown;SoRAIUnstop1840464,remote12weeks,currentstudents,paidbody versus structuredUnpaid/YEAR conflict,mirror20–30kunverified. SoRAI registration closes00:00IST16December,not end-of-day16December. No new verifiednumericalstipend match,juniorcard,closure orreopening. AI Certs5December/ScoutSubs19December retained. Webito/Rasta explicitlyunpaid excluded.
 
@@ -16,7 +16,7 @@ Four new held internships:ALLEN ProductDesign4495167260 andVisualDesign449692414
 
 167actualqueries(111planned+56adaptive),independenttracks,discoveryfirst,socialoriginals19November–3December. All243dueURLs retried beforefixedtargets;146activeprimaryattempts(111responses/shells,23restricted,11missing,one503). Gnixar retry503 notclosure. Vcheck exactmirror explicitlyremoved1April2026,not revived bycrawl. AccountingPASS726 suppliedmatches/419unresolved includingnoise;publicledger545/258unresolved,next4December.36of55coverageupdated;HNDecember capturedpage has no selecteddesign-titlekeywordmatches,not wholethreadaudit. Naukri empty/restricted,Xrestricted remain gaps. Receipts/HTML/audit/QA outsideGit:/workspace/job-refresh-dec3/.
 
-PriorIDs,payunits,dates,requirements,sourcehistory,policies,reviewqueue andwatchlist preserved. No UI/code,task,schedule,private-state,application ormessage changes. Exports regenerated;preservation audit,deadline check(zero past/zero today),all sixJavaScript testfiles,17Python tests andbuild PASS. Exactpublication pending. Last verifiedproduction remains2December d7ea37688e23c2d414b2fb0f4cd985e951568bbb untilREADY/liveproof complete. [Report](public/data/collection-report.md).
+PriorIDs,payunits,dates,requirements,sourcehistory,policies,reviewqueue andwatchlist preserved. No UI/code,task,schedule,private-state,application ormessage changes. Exports regenerated;preservation audit,deadline check(zero past/zero today),all sixJavaScript testfiles,17Python tests andbuild PASS. Production READY on exact data commit `baa449edbc836cd850047ed6fd6469dea002124e`, deployment `dpl_BS95fLF9uxe5uRWY8tvvaitTL7ci`, verified 3 December on the existing project/account/topic branch and live alias. All ten feed/export/watchlist/plan/ledger files HTTP200 and byte-identical. Live320/390/1440 role sections,keyboard/filters,original annual units,archives and synthetic saved-stage/blacklist/notes compatibility PASS;no runtime errors or submissions. Targeted final live checks confirm four held cards,two distinctALLEN roles,Honeywellparttime,SoRAIpaidstatusconflict,unknown numerical stipend fields andmidnightdeadline data. Discover fits;existing Sources narrow overflow765px at320/390,1440fits;no UI changes. Protection,framework,Node24 anddefault authenticated scope unchanged;no teamId. One explicit production deployment for changed feed data. This publication-proof documentation commit changes no feeds andneeds no redeploy;publicreport remains the pre-deployment snapshot. [Report](public/data/collection-report.md).
 
 ## 2 December independent research — published
 
