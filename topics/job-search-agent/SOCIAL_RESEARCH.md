@@ -203,3 +203,34 @@ unknown-date hiring snippets in the ledger for follow-through;only date-verified
 social originals within14days qualify as active recommendations. boAt andTech
 Mahindra/BORN XDS/public authors are watchlist discovery targets,not substitutes
 for new-employer discovery or guarantees of complete internet coverage.
+# Regional research page —4 December supplemental request
+
+The user separately requested a wider regional sweep and a new dated page after
+the daily data refresh. `/#regional` (live link `https://chatgpt-environment.vercel.app/#regional`)
+separates Gandhinagar/Ahmedabad checks from other locations. Its public data is
+`app/public/data/regional-research.json`;company and role IDs refer to the existing
+feeds. Check dates and original publication dates remain separate. Browser-local
+company blacklists hide these checks while saved applications remain preserved.
+
+For this wider regional sweep,the user waived the14day social-age cutoff on
+4December. Older/undated evidence may remain visible with honest dates and
+verification limits. This scoped waiver does not reopen closed application
+routes,passed selection dates or already-started cohorts,and does not verify pay,
+geography or student eligibility. Do not reset original dates. The earlier daily
+shortlist rule remains separate;do not silently change the task schedule or claim
+authenticated LinkedIn/X access from this request.
+
+Maintain dated public check history with reviewed source evidence. Append a
+researched batch using `python app/scripts/regional_research.py --input /path/outside-git/batch.json`;
+validate without writing with `--validate-only`. Changed evidence needs a distinct
+dated check ID;the importer refuses silent overwrites and private application
+fields. Do not populate checks from company names or generic job counts alone.
+
+Tcules is now in the company directory and regional research. Its exact current
+FIL join page explicitly opens the next cohort and states fixed monthly financial
+support;amount,duration andjoining remain unknown. FIL is a fellowship separate
+from employment. The older three-month Design Residency has19September selection
+and1October–31December cohort wording;do not borrow these dates or the older
+six-month FIL duration into the current programme. Company careers lists full-time
+roles separately;senior annual salary is not internship pay. The historical
+residency short link was inaccessible,not proven closed by that access failure.

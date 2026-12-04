@@ -1,3 +1,29 @@
+# Wider regional sweep —4 December2026
+
+New page: [Regional sweeps](https://chatgpt-environment.vercel.app/#regional).25 dated checks:18 Gandhinagar/Ahmedabad,seven other locations. Filters separate region,check date,evidence status,internships,junior employment and other early-career programmes. Check dates do not become publication dates. The14day social-age cutoff is waived for this wider regional sweep;older/undated evidence is retained with limits. Closed routes,passed selection/cohort dates,pay and geography are still checked. No authenticated LinkedIn/X access was available;no credentials,session sharing,applications or messages used.
+
+Tcules is added with its official careers and current FIL application page. The original explicitly opens the next cohort and states fixed monthly financial support,in person Ahmedabad,for independent builders including product experience designers. Amount,duration,joining and paid/no-fee contract remain unknown. FIL is a fellowship separate from employment and carries no job promise. The older three-month Design Residency has19September selection and1October–31December cohort wording without a year in the excerpt;it is separate,not automatically renewed by the age waiver. Full-time/senior roles and annual salaries do not establish internship eligibility or pay.
+
+Three additional held internships,all unknown numerical stipend:
+
+- Town Plan Map4493891653:Ahmedabad mostly office/hybrid,final-year only,minimum six months,December2026/January2027 start. Monthly stipend amount unknown. Only published Google Form applications accepted;normal form/original access restricted. Matching4494822268/FirstHire/Jobaaj deduplicated;no extra headcount or mirror deadline transferred.
+- BDA Technologies2160766c:normal employer-hosted remote0–1year internship,degree in progress accepted. Pay,duration,India terms and joining unknown. Published application renders with email OTP;none requested or submitted. Full-time shell label versus internship detail remains explicit.
+- GameGenesis4495973604:distinct advertised web/mobile UI scope from retained Game UI/HUD role;whether separate cohort or replacement unconfirmed. Three-month remote body conflicts with on-site mirror labels. Student/personal projects accepted,pay unknown. Explicit independent/no-AI work,assignment and portfolio-submission condition retained.
+
+No new junior card verified. Pixlogix0–1year,Octet1–2/1+year,Qurious and Moon employment evidence rechecked or reused with original units and student/experience limits. Devoq's original explicit intern route rechecked. AI Certs same-day15–18k/month Gandhinagar evidence reused with5December deadline/duration caveat. Four morning additions remain separate from these three additional records.
+
+Five company profiles:Tcules Workable;Town Plan Map,BDA,4ARKS,Studio Huncho Possible. These are editable preferences,not probabilities.4ARKS has performance-based two-month training compensation,not a guaranteed fixed stipend. Studio Huncho's role-specific2–4years conflicts with repeated0–1metadata;not a new fresher recommendation. Regional unresolved awareness also retains InteractiveWarriors,STEMbotix andPRAXINFO for exact-original/scope/pay checks.
+
+Below-floor Travel On Tips5–10k/month andKaynexfrom5k excluded. QuickOps annual2.16–3.12lakh header conflicts with5–10k/month stipend body;no conversion or SandCup attribution. SandCup official roles are2+/5+years;exact internship claim remains unresolved. Maven original explicitly closed26November2025;VexaSoft indexed original closed20September2026,Dhaka. Older Qurious company hiring context is retained under the waiver without inferring renewed intake or transferring pay.
+
+48 actual supplemental queries,discovery before fixed targets,independent internship/junior tracks. Morning daily source checks reused explicitly;no second whole-board recheck claimed. Three internal409 research-tool errors retried normally;raw errors retained. Normal site/form restrictions remain access gaps. Accounting PASS280 supplied matches,150 unresolved including noise;public ledger630 entries/302 unresolved. Audit is accounting,not vacancy verification or exhaustive recall. Two coverage rows added,total57. Receipts,normal HTML,audits andQA outsideGit:/workspace/regional-sweep-dec4/.
+
+200 retained /157active-held /43archived;125internships /32junior alternatives;388companies;7815sources;1158requirement rows. Prior197role records retain status,pay,original dates,requirements and stable IDs. Prior383company records preserved except source-backed GameGenesis role/source append. Exports regenerated. Browser-local blacklist hides every matching regional check,including older rows and pre-existing name-based exclusions;saved applications/history remain preserved. No private state read or published.
+
+Six JavaScript test files,22Python tests,build,preservation/schema/accounting/deadline checks pass. RegionalUI passes1440/1024/850/390/320,deep link,filters,role drawer,original check dates across timezones and synthetic ID/name blacklist/saved-history preservation. Existing role-track checks pass;Discover fits,existing Sources narrow overflow545px remains. Supported `scripts/regional_research.py` validates and appends reviewed dated public checks without silent history overwrite or private application fields. Production proof follows in README/HANDOFF after publication.
+
+---
+
 # Design role research — 4 December 2026
 
 Four new held internships; one direct-intake advert archived; one existing junior card gets a current matching application link. Research remains conditional on the stated intake, pay and student requirements. This is a public research snapshot, not applicant history or received offers.

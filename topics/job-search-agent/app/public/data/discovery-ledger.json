@@ -4933,6 +4933,17 @@
           "reason": "Exact employer-role evidence retained as company awareness; country, unpaid, seniority or current-intake limits prevent an active recommendation.",
           "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
           "companyId": "webearl-technologies"
+        },
+        {
+          "id": "discovery-489489384fe1c2",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=0bd3b6429ce89f4a",
+          "title": "UI/UX and Graphics Designer Intern - Ahmedabad, Gujarat - Indeed.com",
+          "checkedAt": "2026-12-04",
+          "nextAction": "Advertised internship below stipend floor;not active recommendation",
+          "disposition": "watchlist",
+          "reason": "Exact employer-role evidence retained as company awareness; country, unpaid, seniority or current-intake limits prevent an active recommendation.",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+          "companyId": "webearl-technologies"
         }
       ],
       "companyId": "webearl-technologies"
@@ -5409,7 +5420,7 @@
       "checkedAt": "2026-12-04",
       "nextAction": "Trace the exact employer role, country, level, current intake, compensation and eligibility before recommending.",
       "disposition": "unresolved",
-      "reason": "Prior sourced disposition retained. Plausible keyword match in a bounded public discovery corpus. Exact current intake, country, role level and pay were not fully verified in this pass; not an active recommendation. 28 November normal retry: fetched. A shell/restriction alone is not vacancy closure.",
+      "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Plausible keyword match in a bounded public discovery corpus. Exact current intake, country, role level and pay were not fully verified in this pass; not an active recommendation. 28 November normal retry: fetched. A shell/restriction alone is not vacancy closure.",
       "recheckAfter": "2026-12-05",
       "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
       "history": [
@@ -5512,6 +5523,49 @@
             },
             {
               "checkedAt": "2026-12-03",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            }
+          ]
+        },
+        {
+          "id": "discovery-3b76ccacf68aa7",
+          "sourceUrl": "https://esparkinfo.zohorecruit.in/jobs/Careers/10040000015572001/",
+          "title": "eSparkBiz Technologies Pvt Ltd - UI/UX Designer(Q3 - 2026) Fresher in Ahmedabad",
+          "checkedAt": "2026-12-04",
+          "nextAction": "Trace the exact employer role, country, level, current intake, compensation and eligibility before recommending.",
+          "disposition": "unresolved",
+          "reason": "Prior sourced disposition retained. Plausible keyword match in a bounded public discovery corpus. Exact current intake, country, role level and pay were not fully verified in this pass; not an active recommendation. 28 November normal retry: fetched. A shell/restriction alone is not vacancy closure.",
+          "recheckAfter": "2026-12-05",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-11-29",
+              "status": "fetched",
+              "note": "Normalexactpubliccheck;accessaloneneitherconfirmscurrentintakenorclosure."
+            },
+            {
+              "checkedAt": "2026-11-30",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-01",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-02",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-03",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-04",
               "status": "fetched",
               "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
             }
@@ -5671,6 +5725,17 @@
           "sourceUrl": "https://wellfound.com/jobs/4829685-ui-ux-designer-intern",
           "title": "UI/UX Designer Intern at AVYAM LABS • Ahmedabad • Remote (Work from Home) | Wellfound",
           "checkedAt": "2026-12-03",
+          "nextAction": "Normal Wellfound employer-authored detail explicitly says six-month unpaid internship despite Actively Hiring and1-year header. No paid active-feed card. Official website only provides limited corporate corroboration;no employer quality audit.",
+          "disposition": "watchlist",
+          "reason": "Exact employer-role evidence retained as company awareness; country, unpaid, seniority or current-intake limits prevent an active recommendation.",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+          "companyId": "avyam-labs"
+        },
+        {
+          "id": "discovery-72880d6971ab21",
+          "sourceUrl": "https://wellfound.com/jobs/4829685-ui-ux-designer-intern",
+          "title": "UI/UX Designer Intern at AVYAM LABS • Ahmedabad • Remote (Work from Home) | Wellfound",
+          "checkedAt": "2026-12-04",
           "nextAction": "Normal Wellfound employer-authored detail explicitly says six-month unpaid internship despite Actively Hiring and1-year header. No paid active-feed card. Official website only provides limited corporate corroboration;no employer quality audit.",
           "disposition": "watchlist",
           "reason": "Exact employer-role evidence retained as company awareness; country, unpaid, seniority or current-intake limits prevent an active recommendation.",
@@ -5980,6 +6045,17 @@
           "disposition": "historical",
           "reason": "Normal exact role still states Deadline Closed / Applications Closed despite generic Ongoing label. Historical salary average is not a current offer.",
           "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-c245989504dcb4",
+          "sourceUrl": "https://corpswell.com/career/ui-ux-designer/",
+          "title": "UI/UX Designer - Careers at Corpswell | Corpswell",
+          "checkedAt": "2026-12-04",
+          "nextAction": "Retain prior company history; reopen only verified renewed eligible intake.",
+          "disposition": "historical",
+          "reason": "Normal exact role still states Deadline Closed / Applications Closed despite generic Ongoing label. Historical salary average is not a current offer.",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+          "companyId": "corpswell"
         }
       ],
       "companyId": "corpswell"
@@ -5988,12 +6064,26 @@
       "id": "discovery-289b341438b68d",
       "sourceUrl": "https://www.insiderone.in/jobs/ui-ux-design-intern-at-insiderone-ai-remote-ef26d395-21ef-4ecc-a18e-167935bae08e",
       "title": "UI/UX Design Intern (work from home) at insiderOne AI · insiderOne",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-12-04",
       "nextAction": "Confirm current six-month student cohort, joining, fixed stipend and actual employment terms. Clarify this design advert versus the separately retained research advert before applying; confirm which requisition is accepting. Application requires the platform account/manual review; no account or submission has been made.",
-      "disposition": "feed",
+      "disposition": "duplicate",
       "jobId": "insiderone-uiux-design-intern-ef26d395",
-      "reason": "Exact retained role/source matched by stable URL or established crosspost. One card only; listing/current eligibility caveats retained.",
-      "evidenceStatus": "Public research lead/disposition, not a received offer"
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+      "history": [
+        {
+          "id": "discovery-289b341438b68d",
+          "sourceUrl": "https://www.insiderone.in/jobs/ui-ux-design-intern-at-insiderone-ai-remote-ef26d395-21ef-4ecc-a18e-167935bae08e",
+          "title": "UI/UX Design Intern (work from home) at insiderOne AI · insiderOne",
+          "checkedAt": "2026-11-23",
+          "nextAction": "Confirm current six-month student cohort, joining, fixed stipend and actual employment terms. Clarify this design advert versus the separately retained research advert before applying; confirm which requisition is accepting. Application requires the platform account/manual review; no account or submission has been made.",
+          "disposition": "feed",
+          "jobId": "insiderone-uiux-design-intern-ef26d395",
+          "reason": "Exact retained role/source matched by stable URL or established crosspost. One card only; listing/current eligibility caveats retained.",
+          "evidenceStatus": "Public research lead/disposition, not a received offer"
+        }
+      ],
+      "companyId": "insiderone-ai"
     },
     {
       "id": "discovery-d89d6ef62bc5df",
@@ -7782,10 +7872,10 @@
       "id": "discovery-503ee8d5f4e83c",
       "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-mirmia%E2%84%A2-4488501433",
       "title": "Product Design Intern at MirMia™ — Ahmedabad, Gujarat, India | LinkedIn Jobs",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "nextAction": "Only reconsider a separately advertised UX/product-interface position.",
       "disposition": "excluded",
-      "reason": "Prior sourced disposition retained. Exact MirMia Product Design Intern body is handcrafted lifestyle products/packaging and digital/print brand assets,not a verified interaction/product-interface role. Figma/HCI wording alone doesnot change scope.",
+      "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Exact MirMia Product Design Intern body is handcrafted lifestyle products/packaging and digital/print brand assets,not a verified interaction/product-interface role. Figma/HCI wording alone doesnot change scope.",
       "recheckAfter": "2026-11-28",
       "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
       "history": [
@@ -7799,6 +7889,17 @@
           "reason": "Exact MirMia Product Design Intern body is handcrafted lifestyle products/packaging and digital/print brand assets,not a verified interaction/product-interface role. Figma/HCI wording alone doesnot change scope.",
           "recheckAfter": "2026-11-28",
           "evidenceStatus": "Public research lead/disposition, not a received offer"
+        },
+        {
+          "id": "discovery-503ee8d5f4e83c",
+          "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-mirmia%E2%84%A2-4488501433",
+          "title": "Product Design Intern at MirMia™ — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+          "checkedAt": "2026-12-01",
+          "nextAction": "Only reconsider a separately advertised UX/product-interface position.",
+          "disposition": "excluded",
+          "reason": "Prior sourced disposition retained. Exact MirMia Product Design Intern body is handcrafted lifestyle products/packaging and digital/print brand assets,not a verified interaction/product-interface role. Figma/HCI wording alone doesnot change scope.",
+          "recheckAfter": "2026-11-28",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
         }
       ]
     },
@@ -8287,6 +8388,18 @@
           "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
           "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
           "companyId": "qurious-click"
+        },
+        {
+          "id": "discovery-9bb351d2db6254",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=268740af5bf1296b",
+          "title": "Jr. UI/UX Designer - Vastrapur, Ahmedabad, Gujarat - Indeed.com",
+          "checkedAt": "2026-12-04",
+          "nextAction": "Confirm current-student permanent/full-time office eligibility and joining, annual INR1.20–2.76lakh salary structure/probation and whether any experience condition applies. Academic/personal portfolios are accepted; show role-specific Figma/system/handoff evidence. This is an annual employment salary, not an internship stipend.",
+          "disposition": "duplicate",
+          "jobId": "indeed-qurious-click-junior-uiux-268740af5bf1296b",
+          "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+          "companyId": "qurious-click"
         }
       ],
       "companyId": "qurious-click"
@@ -8295,21 +8408,35 @@
       "id": "discovery-8cc101e90172d2",
       "sourceUrl": "https://in.linkedin.com/company/qurious-click",
       "title": "Qurious Click | LinkedIn",
-      "checkedAt": "2026-11-28",
-      "nextAction": "Keep as historical additionalSource;no social-age reset ornew vacancy inferred.",
-      "disposition": "historical",
+      "checkedAt": "2026-12-04",
+      "nextAction": "Confirm current-student permanent/full-time office eligibility and joining, annual INR1.20–2.76lakh salary structure/probation and whether any experience condition applies. Academic/personal portfolios are accepted; show role-specific Figma/system/handoff evidence. This is an annual employment salary, not an internship stipend.",
+      "disposition": "duplicate",
       "jobId": "indeed-qurious-click-junior-uiux-268740af5bf1296b",
-      "reason": "Indexed company hiring Update is1mo/older repost,not a verified14–28November original. Recruitment email is historical contact evidence;active role rests on normal exact Indeed.",
-      "evidenceStatus": "Public research lead/disposition, not a received offer"
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+      "history": [
+        {
+          "id": "discovery-8cc101e90172d2",
+          "sourceUrl": "https://in.linkedin.com/company/qurious-click",
+          "title": "Qurious Click | LinkedIn",
+          "checkedAt": "2026-11-28",
+          "nextAction": "Keep as historical additionalSource;no social-age reset ornew vacancy inferred.",
+          "disposition": "historical",
+          "jobId": "indeed-qurious-click-junior-uiux-268740af5bf1296b",
+          "reason": "Indexed company hiring Update is1mo/older repost,not a verified14–28November original. Recruitment email is historical contact evidence;active role rests on normal exact Indeed.",
+          "evidenceStatus": "Public research lead/disposition, not a received offer"
+        }
+      ],
+      "companyId": "qurious-click"
     },
     {
       "id": "discovery-eaef6f238965ad",
       "sourceUrl": "https://in.indeed.com/cmp/Qurious-Click-1?campaignid=mobvjcmp&fromjk=268740af5bf1296b",
       "title": "Qurious Click Careers and Employment | Indeed.com",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-04",
       "nextAction": "Use the retained exact employment card;confirm annual salary/current student office/joining terms. No salary inferred from other roles.",
       "disposition": "watchlist",
-      "reason": "Prior sourced disposition retained. Known Qurious Click public company profile corroborates company/role discovery,not an additional vacancy. Generic software-developer salary reports are not design-intern pay evidence. Exact current role has one retained Indeed268740af5bf1296b card.",
+      "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Known Qurious Click public company profile corroborates company/role discovery,not an additional vacancy. Generic software-developer salary reports are not design-intern pay evidence. Exact current role has one retained Indeed268740af5bf1296b card.",
       "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
       "companyId": "qurious-click",
       "history": [
@@ -8323,6 +8450,17 @@
           "reason": "Known Qurious Click public company profile corroborates company/role discovery,not an additional vacancy. Generic software-developer salary reports are not design-intern pay evidence. Exact current role has one retained Indeed268740af5bf1296b card.",
           "evidenceStatus": "Public research lead/disposition, not a received offer",
           "companyId": "qurious-click"
+        },
+        {
+          "id": "discovery-eaef6f238965ad",
+          "sourceUrl": "https://in.indeed.com/cmp/Qurious-Click-1?campaignid=mobvjcmp&fromjk=268740af5bf1296b",
+          "title": "Qurious Click Careers and Employment | Indeed.com",
+          "checkedAt": "2026-12-02",
+          "nextAction": "Use the retained exact employment card;confirm annual salary/current student office/joining terms. No salary inferred from other roles.",
+          "disposition": "watchlist",
+          "reason": "Prior sourced disposition retained. Known Qurious Click public company profile corroborates company/role discovery,not an additional vacancy. Generic software-developer salary reports are not design-intern pay evidence. Exact current role has one retained Indeed268740af5bf1296b card.",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+          "companyId": "qurious-click"
         }
       ]
     },
@@ -8330,12 +8468,37 @@
       "id": "discovery-989351e3df1920",
       "sourceUrl": "https://pr.linkedin.com/company/qurious-click",
       "title": "Qurious Click | LinkedIn",
-      "checkedAt": "2026-11-28",
-      "nextAction": "Keep as historical additionalSource;no social-age reset ornew vacancy inferred.",
-      "disposition": "historical",
-      "reason": "Indexed company hiring Update is1mo/older repost,not a verified14–28November original. Recruitment email is historical contact evidence;active role rests on normal exact Indeed.",
+      "checkedAt": "2026-12-04",
+      "nextAction": "Confirm exact current role,student/full-time eligibility and original salary units with the employer;do not infer renewal or transfer pay from the older Update.",
+      "disposition": "watchlist",
+      "reason": "Regional14day cutoff waived. Older indexed company hiring Update retained as company context;exact matching requisition and renewed intake are not verified. Existing employment card rests on separate exactIndeed evidence,not an age-based social exclusion.",
       "recheckAfter": "2026-11-29",
-      "evidenceStatus": "Public research lead/disposition, not a received offer"
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+      "history": [
+        {
+          "id": "discovery-989351e3df1920",
+          "sourceUrl": "https://pr.linkedin.com/company/qurious-click",
+          "title": "Qurious Click | LinkedIn",
+          "checkedAt": "2026-11-28",
+          "nextAction": "Keep as historical additionalSource;no social-age reset ornew vacancy inferred.",
+          "disposition": "historical",
+          "reason": "Indexed company hiring Update is1mo/older repost,not a verified14–28November original. Recruitment email is historical contact evidence;active role rests on normal exact Indeed.",
+          "recheckAfter": "2026-11-29",
+          "evidenceStatus": "Public research lead/disposition, not a received offer"
+        },
+        {
+          "id": "discovery-989351e3df1920",
+          "sourceUrl": "https://pr.linkedin.com/company/qurious-click",
+          "title": "Qurious Click | LinkedIn",
+          "checkedAt": "2026-12-04",
+          "nextAction": "Keep as historical additionalSource;no social-age reset ornew vacancy inferred.",
+          "disposition": "historical",
+          "reason": "Prior sourced disposition retained. Indexed company hiring Update is1mo/older repost,not a verified14–28November original. Recruitment email is historical contact evidence;active role rests on normal exact Indeed.",
+          "recheckAfter": "2026-11-29",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        }
+      ],
+      "companyId": "qurious-click"
     },
     {
       "id": "discovery-e7ac1d2e221d0b",
@@ -9813,7 +9976,7 @@
       "title": "Stuti Christian - Moon Technolabs | LinkedIn",
       "checkedAt": "2026-12-04",
       "disposition": "duplicate",
-      "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Retained prior disposition: IndexedAhmedabad traineeUIUX hiring context overlaps retained MoonTechnolabs traineeemployment;exact post/date/current cohort notfollowed through duepublic429. No renewed intake ornew vacancy inferred. Today checked inpublic discovery;original-source limitations retained.",
+      "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Retained prior disposition: IndexedAhmedabad traineeUIUX hiring context overlaps retained MoonTechnolabs traineeemployment;exact post/date/current cohort notfollowed through duepublic429. No renewed intake ornew vacancy inferred. Today checked inpublic discovery;original-source limitations retained.",
       "nextAction": "Retry exact author permalink/originaldate andcompare cohort withretained Indeed;preserve oldexpiredinternship records.",
       "companyId": "moon-technolabs",
       "jobId": "indeed-moontechnolabs-trainee-uiux-dd5d86affe937da3",
@@ -9886,6 +10049,18 @@
           "checkedAt": "2026-12-03",
           "disposition": "duplicate",
           "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Retained prior disposition: IndexedAhmedabad traineeUIUX hiring context overlaps retained MoonTechnolabs traineeemployment;exact post/date/current cohort notfollowed through duepublic429. No renewed intake ornew vacancy inferred. Today checked inpublic discovery;original-source limitations retained.",
+          "nextAction": "Retry exact author permalink/originaldate andcompare cohort withretained Indeed;preserve oldexpiredinternship records.",
+          "companyId": "moon-technolabs",
+          "jobId": "indeed-moontechnolabs-trainee-uiux-dd5d86affe937da3",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-f9315faefad444",
+          "sourceUrl": "https://in.linkedin.com/in/stuti-christian-7b4060244",
+          "title": "Stuti Christian - Moon Technolabs | LinkedIn",
+          "checkedAt": "2026-12-04",
+          "disposition": "duplicate",
+          "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Prior sourced disposition retained. Retained prior disposition: IndexedAhmedabad traineeUIUX hiring context overlaps retained MoonTechnolabs traineeemployment;exact post/date/current cohort notfollowed through duepublic429. No renewed intake ornew vacancy inferred. Today checked inpublic discovery;original-source limitations retained.",
           "nextAction": "Retry exact author permalink/originaldate andcompare cohort withretained Indeed;preserve oldexpiredinternship records.",
           "companyId": "moon-technolabs",
           "jobId": "indeed-moontechnolabs-trainee-uiux-dd5d86affe937da3",
@@ -13688,7 +13863,7 @@
       "title": "Graphic Design Intern at Inventindia Innovations Pvt. Ltd. — Ahmedabad, Gujarat, India | LinkedIn Jobs",
       "checkedAt": "2026-12-04",
       "disposition": "unresolved",
-      "reason": "Prior sourced disposition retained. Plausible keyword match encountered inpublic search;exact employer role,original date,current intake,geography,experience andpay have notall beenverified inthis bounded sample. Unresolved isnot a verified vacancy orno-openings conclusion.",
+      "reason": "Prior sourced disposition retained. Prior sourced disposition retained. Plausible keyword match encountered inpublic search;exact employer role,original date,current intake,geography,experience andpay have notall beenverified inthis bounded sample. Unresolved isnot a verified vacancy orno-openings conclusion.",
       "nextAction": "Trace exact employer/post/application URL andconfirmcountry,experience,current intake,pay andstudent eligibility before recommendation.",
       "recheckAfter": "2026-12-05",
       "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
@@ -13703,6 +13878,44 @@
           "nextAction": "Trace exact employer/post/application URL andconfirmcountry,experience,current intake,pay andstudent eligibility before recommendation.",
           "recheckAfter": "2026-11-30",
           "evidenceStatus": "Public research disposition,not an applicant-received offer"
+        },
+        {
+          "id": "discovery-02b981653b8ce7",
+          "sourceUrl": "https://in.linkedin.com/jobs/view/graphic-design-intern-at-inventindia-innovations-pvt-ltd-4492399268",
+          "title": "Graphic Design Intern at Inventindia Innovations Pvt. Ltd. — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+          "checkedAt": "2026-12-04",
+          "disposition": "unresolved",
+          "reason": "Prior sourced disposition retained. Plausible keyword match encountered inpublic search;exact employer role,original date,current intake,geography,experience andpay have notall beenverified inthis bounded sample. Unresolved isnot a verified vacancy orno-openings conclusion.",
+          "nextAction": "Trace exact employer/post/application URL andconfirmcountry,experience,current intake,pay andstudent eligibility before recommendation.",
+          "recheckAfter": "2026-12-05",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-11-30",
+              "status": "restricted",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-01",
+              "status": "restricted",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-02",
+              "status": "restricted",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-03",
+              "status": "restricted",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-04",
+              "status": "restricted",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            }
+          ]
         }
       ],
       "researchChecks": [
@@ -15146,11 +15359,11 @@
       "sourceUrl": "https://unstop.com/internships/uiux-design-internship-maven-1594318/amp",
       "title": "UI/UX Design Intern - Maven - Ahmedabad",
       "checkedAt": "2026-12-04",
-      "disposition": "unresolved",
-      "reason": "Plausible keyword match encountered inpublic search;exact employer role,original date,current intake,geography,experience andpay have notall beenverified inthis bounded sample. Unresolved isnot a verified vacancy orno-openings conclusion.",
-      "nextAction": "Trace exact employer/post/application URL andconfirmcountry,experience,current intake,pay andstudent eligibility before recommendation.",
+      "disposition": "historical",
+      "reason": "Normal originalUnstop explicitlyRegistrationClosed,26November2025 at00:00IST.2025isnot2026;agewaiverdoesnotreopenit.",
+      "nextAction": "Onlyverifiedrenewedeligibleintakecanqualify.",
       "recheckAfter": "2026-12-05",
-      "evidenceStatus": "Public research disposition,not an applicant-received offer",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
       "researchChecks": [
         {
           "checkedAt": "2026-11-30",
@@ -15176,6 +15389,46 @@
           "checkedAt": "2026-12-04",
           "status": "fetched",
           "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+        }
+      ],
+      "history": [
+        {
+          "id": "discovery-1fe95d0c150bdd",
+          "sourceUrl": "https://unstop.com/internships/uiux-design-internship-maven-1594318/amp",
+          "title": "UI/UX Design Intern - Maven - Ahmedabad",
+          "checkedAt": "2026-12-04",
+          "disposition": "unresolved",
+          "reason": "Plausible keyword match encountered inpublic search;exact employer role,original date,current intake,geography,experience andpay have notall beenverified inthis bounded sample. Unresolved isnot a verified vacancy orno-openings conclusion.",
+          "nextAction": "Trace exact employer/post/application URL andconfirmcountry,experience,current intake,pay andstudent eligibility before recommendation.",
+          "recheckAfter": "2026-12-05",
+          "evidenceStatus": "Public research disposition,not an applicant-received offer",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-11-30",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-01",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-02",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-03",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-04",
+              "status": "fetched",
+              "note": "Normal exact URL retried. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            }
+          ]
         }
       ]
     },
@@ -17100,6 +17353,18 @@
           "sourceUrl": "https://wellfound.com/jobs/4878924-junior-ui-ux-designer",
           "title": "Junior UI UX Designer at Vested Finance • Ahmedabad | Wellfound",
           "checkedAt": "2026-12-03",
+          "disposition": "duplicate",
+          "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+          "nextAction": "Confirm current GIFT City requisition, salary, joining window and whether student/early-career applicants are eligible despite the 1–2 year product-design requirement. Wellfound says relocation not allowed; clarify its meaning before relying on the role.",
+          "companyId": "vested-finance",
+          "jobId": "wellfound-vested-finance-junior-uiux-4878924",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-0727073d184100",
+          "sourceUrl": "https://wellfound.com/jobs/4878924-junior-ui-ux-designer",
+          "title": "Junior UI UX Designer at Vested Finance • Ahmedabad | Wellfound",
+          "checkedAt": "2026-12-04",
           "disposition": "duplicate",
           "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
           "nextAction": "Confirm current GIFT City requisition, salary, joining window and whether student/early-career applicants are eligible despite the 1–2 year product-design requirement. Wellfound says relocation not allowed; clarify its meaning before relying on the role.",
@@ -21638,12 +21903,25 @@
       "id": "discovery-911cd6fd1fff8d",
       "sourceUrl": "https://hellozee.com/careers/intern-ui-ux-designer",
       "title": "Intern UI/UX Designer — Careers | HelloZEE",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "disposition": "watchlist",
       "reason": "Exact employer-role evidence retained as company awareness; country, unpaid, seniority or current-intake limits prevent an active recommendation.",
       "nextAction": "Official remote fresher Intern UI/UX Designer is advertised; India payroll/cohort eligibility unresolved.",
       "companyId": "hellozee",
-      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility",
+      "history": [
+        {
+          "id": "discovery-911cd6fd1fff8d",
+          "sourceUrl": "https://hellozee.com/careers/intern-ui-ux-designer",
+          "title": "Intern UI/UX Designer — Careers | HelloZEE",
+          "checkedAt": "2026-11-30",
+          "disposition": "watchlist",
+          "reason": "Exact employer-role evidence retained as company awareness; country, unpaid, seniority or current-intake limits prevent an active recommendation.",
+          "nextAction": "Official remote fresher Intern UI/UX Designer is advertised; India payroll/cohort eligibility unresolved.",
+          "companyId": "hellozee",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        }
+      ]
     },
     {
       "id": "discovery-d93c01de4a6acd",
@@ -21671,7 +21949,7 @@
       "id": "discovery-68e22a3bc6ce69",
       "sourceUrl": "https://tasklyanything.ai/careers/ui-ux-design-intern",
       "title": "UI/UX Design Intern, Remote Internship (India, US, Canada, UAE) | Taskly Careers",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "disposition": "duplicate",
       "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
       "nextAction": "Confirm a paid internship with no fees and fixed stipend of at least INR10,000/month, preferably INR15,000+, current student/final-year eligibility, joining and six-month schedule. Confirm weekday Eastern-time overlap and written legal-employer/payment terms. Review any paid selection exercise terms separately from internship pay.",
@@ -21684,6 +21962,18 @@
           "sourceUrl": "https://tasklyanything.ai/careers/ui-ux-design-intern",
           "title": "UI/UX Design Intern, Remote Internship (India, US, Canada, UAE) | Taskly Careers",
           "checkedAt": "2026-11-30",
+          "disposition": "duplicate",
+          "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+          "nextAction": "Confirm a paid internship with no fees and fixed stipend of at least INR10,000/month, preferably INR15,000+, current student/final-year eligibility, joining and six-month schedule. Confirm weekday Eastern-time overlap and written legal-employer/payment terms. Review any paid selection exercise terms separately from internship pay.",
+          "companyId": "taskly-anything",
+          "jobId": "careers-taskly-uiux-design-intern",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-68e22a3bc6ce69",
+          "sourceUrl": "https://tasklyanything.ai/careers/ui-ux-design-intern",
+          "title": "UI/UX Design Intern, Remote Internship (India, US, Canada, UAE) | Taskly Careers",
+          "checkedAt": "2026-12-01",
           "disposition": "duplicate",
           "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
           "nextAction": "Confirm a paid internship with no fees and fixed stipend of at least INR10,000/month, preferably INR15,000+, current student/final-year eligibility, joining and six-month schedule. Confirm weekday Eastern-time overlap and written legal-employer/payment terms. Review any paid selection exercise terms separately from internship pay.",
@@ -22417,6 +22707,18 @@
           "disposition": "duplicate",
           "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
           "nextAction": "Confirm this exact new advert still recruits, enrolled-student/full-time eligibility, joining and whether the preferred 2025/26 pass-out condition is flexible. Verify salary and probation terms; do not revive either archived Indeed advert.",
+          "companyId": "moon-technolabs",
+          "jobId": "indeed-moontechnolabs-trainee-uiux-dd5d86affe937da3",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-88dd0505002463",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=7aad1192a3a50838",
+          "title": "Trainee UI/UX Designer - Ahmedabad, Gujarat - Indeed.com",
+          "checkedAt": "2026-12-04",
+          "disposition": "duplicate",
+          "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+          "nextAction": "Use current matching29168595803b161c route;confirm actual intake,current-student/full-time eligibility and2025/26passout preference,joining andwritten salary15–18k/month. Olddd5primary explicitlyexpired;do not use it. No claim another job/headcount exists.",
           "companyId": "moon-technolabs",
           "jobId": "indeed-moontechnolabs-trainee-uiux-dd5d86affe937da3",
           "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
@@ -26185,6 +26487,18 @@
           "companyId": "moon-technolabs",
           "jobId": "indeed-moontechnolabs-trainee-uiux-dd5d86affe937da3",
           "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-b62f8f52de0c1d",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=29168595803b161c",
+          "title": "Trainee UI/UX Designer - Ahmedabad, Gujarat - Indeed.com",
+          "checkedAt": "2026-12-04",
+          "disposition": "duplicate",
+          "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+          "nextAction": "Use current matching29168595803b161c route;confirm actual intake,current-student/full-time eligibility and2025/26passout preference,joining andwritten salary15–18k/month. Olddd5primary explicitlyexpired;do not use it. No claim another job/headcount exists.",
+          "companyId": "moon-technolabs",
+          "jobId": "indeed-moontechnolabs-trainee-uiux-dd5d86affe937da3",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
         }
       ]
     },
@@ -26948,6 +27262,18 @@
           "sourceUrl": "https://www.shine.com/jobs/graphic-uiux-design-internship/ai-certs/20026518",
           "title": "Graphic/UIUX Design - Internship Job in AI Certs at Gandhinagar - Shine.com",
           "checkedAt": "2026-12-03",
+          "disposition": "duplicate",
+          "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+          "nextAction": "Confirm current paid intake, exact office, joining window and whether duration is3or3–6months. Ask how much work is product UX versus branding/marketing; review the written internship terms.",
+          "companyId": "ai-certs",
+          "jobId": "internshala-ai-certs-1793856702",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-221428315ad7ba",
+          "sourceUrl": "https://www.shine.com/jobs/graphic-uiux-design-internship/ai-certs/20026518",
+          "title": "Graphic/UIUX Design - Internship Job in AI Certs at Gandhinagar - Shine.com",
+          "checkedAt": "2026-12-04",
           "disposition": "duplicate",
           "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
           "nextAction": "Confirm current paid intake, exact office, joining window and whether duration is3or3–6months. Ask how much work is product UX versus branding/marketing; review the written internship terms.",
@@ -27991,6 +28317,17 @@
           "nextAction": "Require a distinct paid eligible current intake;do not infer a stipend from other company roles.",
           "companyId": "webito-infotech",
           "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-9721bb36fd352a",
+          "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-webito-4495149341",
+          "title": "Product Design Intern at Webito — Surat, Gujarat, India | LinkedIn Jobs",
+          "checkedAt": "2026-12-04",
+          "disposition": "excluded",
+          "reason": "Indexed exact employer advert explicitly6monthunpaid full-timeSurat;matchingKeka-sourced mirrors agree. Official3monthrecurring programme is separate,not paid corroboration.",
+          "nextAction": "Require a distinct paid eligible current intake;do not infer a stipend from other company roles.",
+          "companyId": "webito-infotech",
+          "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
         }
       ]
     },
@@ -28742,6 +29079,493 @@
       "nextAction": "Follow exact author post and original application destination; verify age, employer relationship and role terms.",
       "recheckAfter": "2026-12-05",
       "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-8ab8e1c3c65924",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-stembotix-4468506760",
+      "title": "STEMbotix hiring Product Design Intern in Gandhinagar, Gujarat, India | LinkedIn",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-f63c4eadf334f5",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/blender-3d-design-intern-at-stembotix-4473838676",
+      "title": "BLENDER / 3D DESIGN INTERN at STEMbotix — Gandhinagar, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-7c70e40bcc66e4",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-stembotix-4457237441",
+      "title": "Product Design Intern at STEMbotix — Gandhinagar, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-945d0c75ab3af8",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/fashion-desing-intern-at-mrugal-fashion-4468369887",
+      "title": "MRUGAL FASHION hiring FASHION DESING INTERN in Gandhinagar, Gujarat, India | LinkedIn",
+      "checkedAt": "2026-12-04",
+      "disposition": "excluded",
+      "reason": "Supplied exact title is a different discipline from UX/interaction/digital product design.",
+      "nextAction": "Do not add to UX recommendations;require a distinct relevant opening.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-04e9bf183054b7",
+      "sourceUrl": "https://career.bdatechnologies.com/bda-technologies/jobs/ui-and-ux-designer-intern-2160766c",
+      "title": "UI and UX Designer Intern at BDA Technologies Private Limited | Careers",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm paid-from-start,no-fee internship,India-based current-student eligibility,at least INR10,000/month remote stipend(prefer15,000+),3–6month duration,full-time hours and joining. Exact application has email OTP;only the user should submit it.",
+      "companyId": "bda-technologies",
+      "jobId": "careers-bda-uiux-intern-2160766c",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-64bf0669b01985",
+      "sourceUrl": "https://cutshort.io/job/UI-UX-Graphics-Designing-Intern-Ahmedabad-Ahmedabad-PRAXINFO-CnX5G6ub",
+      "title": "PRAXINFO is hiring UI/UX & Graphics Designing - Intern | Ahmedabad job in Ahmedabad | Cutshort",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-9bf92cfcd53ece",
+      "sourceUrl": "https://www.pixsterstudio.com/jobs-opening/jr-product-designer",
+      "title": "Product Designer Job Opening | Pixster Studio | Ahmedabad, Gujarat",
+      "checkedAt": "2026-12-04",
+      "disposition": "duplicate",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm the experience threshold, student/full-time eligibility, salary in its original units and joining date; demonstrate components and a design case study without assuming frontend work counts as product-design tenure.",
+      "companyId": "pixster-studio",
+      "jobId": "careers-pixster-junior-product-designer",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-f8f532370a6095",
+      "sourceUrl": "https://www.jobaaj.com/job/town-plan-map-ui-ux-design-intern-ahmedabad-gujarat-0-to-2-years-2214046",
+      "title": "Apply to UI UX Design Intern Job at Ahmedabad, Gujarat location in town plan map, required 0 to 2 years of experience",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm final-year status accepted by this cohort,full six-month availability,December/January joining,actual office pattern and fixed stipend at least INR10,000/month,prefer15,000+. Verify the exact published form accepts intake;do not email or DM instead. Review UI plus marketing portfolio evidence.",
+      "companyId": "town-plan-map",
+      "jobId": "linkedin-town-plan-map-uiux-intern-4493891653",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-6b5f39ae1f9060",
+      "sourceUrl": "https://www.collegesearch.in/internships/product-design-internship-in-ahmedabad-at-erp-design-studio-3307922",
+      "title": "Product Design Internship in Ahmedabad at ERP Design Studio",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-7a04bcb48b2ed8",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-creative-intern-at-talod-foods-4463021582",
+      "title": "Product Design & Creative Intern at Talod Foods — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-b5d3fec7b68166",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/junior-product-designer-visualiser-at-bhavani-motocraft-pvt-ltd-4421122022",
+      "title": "Junior Product Designer / Visualiser at Bhavani Motocraft Pvt. Ltd — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-dafb473e72c8a5",
+      "sourceUrl": "https://cadletedesigns.com/careers/industrial-design-intern/",
+      "title": "Industrial Design Internship in Ahmedabad | CADLETE",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-50fcb51baf1884",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/visual-design-intern-at-not-drones-innovations-pvt-ltd-4445869698",
+      "title": "Not Drones Innovations Pvt. Ltd. hiring Visual Design Intern in Ahmedabad, Gujarat, India | LinkedIn",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-a7d733fb767f60",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/jr-product-designer-at-integrix-engineering-4418347009",
+      "title": "Jr. Product Designer at Integrix Engineering — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-37d15ef7235915",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-town-plan-map-4493891653",
+      "title": "UI UX Design Intern at Town Plan Map — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm final-year status accepted by this cohort,full six-month availability,December/January joining,actual office pattern and fixed stipend at least INR10,000/month,prefer15,000+. Verify the exact published form accepts intake;do not email or DM instead. Review UI plus marketing portfolio evidence.",
+      "companyId": "town-plan-map",
+      "jobId": "linkedin-town-plan-map-uiux-intern-4493891653",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-3872971dcba02b",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=a3b527fe5c67f4de",
+      "title": "Frontend / Full Stack Developer & UI/UX Designer Intern – Fresher - Ahmedabad, Gujarat - Indeed.com",
+      "checkedAt": "2026-12-04",
+      "disposition": "excluded",
+      "reason": "Normal exactTravelOnTips3–6monthAhmedabadinternship advertises5–10k/month,minbelowGujarat10kfloor. Studenteligibility isnotpayverification.",
+      "nextAction": "Requireguaranteedfixed10k+monthlyterms beforeactive recommendation.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-0c9a8a80ba244c",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/web-ui-ux-designer-intern-at-gamegenesis-4495973604",
+      "title": "Web UI/UX Designer intern at GameGenesis — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm whether this is a distinct accepting web/UI cohort or a replacement for the existing Game UI advert,paid/no-fee terms,India/student eligibility,remote arrangement and current joining. Require at least INR10,000/month,prefer15,000+. Check portfolio compliance with explicit independent/no-AI work condition before any application.",
+      "companyId": "gamegenesis",
+      "jobId": "linkedin-gamegenesis-web-uiux-intern-4495973604",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-94120d77a9bcee",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/architectural-intern-at-studio-quad-space-4494532536",
+      "title": "Architectural Intern at Studio Quad Space — Gandhinagar, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "excluded",
+      "reason": "Supplied exact title is a different discipline from UX/interaction/digital product design.",
+      "nextAction": "Do not add to UX recommendations;require a distinct relevant opening.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-0639de642c8598",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=a527d4383c6ea6fd",
+      "title": "Creative Designer - Ahmedabad, Gujarat - Indeed.com",
+      "checkedAt": "2026-12-04",
+      "disposition": "excluded",
+      "reason": "Normal exactKaynexCreativeDesignerheader/UIUXinternbody advertisesfrom5k/month,Ahmedabadoffice;belowfloor.",
+      "nextAction": "Requirecorrectedcurrentfixed10k+monthlypaid/no-feeterms.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-51af9ba016ae4e",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/graphic-design-intern-at-satva-marketing-4472917507",
+      "title": "Graphic Design Intern at Satva Marketing — Gandhinagar, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-e8e64ebea883fd",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/junior-design-engineer-mechanical-at-tesk-training-consultancy-4495932167",
+      "title": "Junior design engineer- Mechanical at Tesk Training Consultancy — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "excluded",
+      "reason": "Supplied exact title is a different discipline from UX/interaction/digital product design.",
+      "nextAction": "Do not add to UX recommendations;require a distinct relevant opening.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-bf9c76d06dade7",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/graphic-design-and-ui-ux-design-intern-at-interactivewarriors-studio-pvt-ltd-4354406361",
+      "title": "Graphic Design And UI/UX Design Intern at InteractiveWarriors Studio Pvt. Ltd. — Gandhinagar, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-492527a6778adc",
+      "sourceUrl": "https://www.fourarks.live/careers/ui-ux-frontend-developer-intern",
+      "title": "UI/UX & Frontend Developer Intern (Remote) | 4ARKS",
+      "checkedAt": "2026-12-04",
+      "disposition": "watchlist",
+      "reason": "Exact employer-role evidence retained as company awareness; country, unpaid, seniority or current-intake limits prevent an active recommendation.",
+      "nextAction": "UI/UX & Frontend Developer Intern — performance-based training. Two-month training phase with performance-based stipend,then review;no guaranteed amount. Six-to-eight hours/day Monday–Saturday,no fees. Not confirmed paid-from-start10k/month or suitable3–6month term.",
+      "companyId": "fourarks",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-d88e103c3b7dfb",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-thinknovaa-4473862632",
+      "title": "UI/UX Design Intern at ThinkNovaa — India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-fda6fa0955274c",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-%E2%80%94-real-client-projects-paid-at-rhytmelo-4474604389",
+      "title": "UI/UX Design Intern — Real Client Projects (Paid) at Rhytmelo — India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-f5276d6e831ce6",
+      "sourceUrl": "https://www.cehpoint.co.in/careers/ui-ux-product-designer-intern",
+      "title": "UI/UX Product Designer Internship | Remote, India | Cehpoint",
+      "checkedAt": "2026-12-04",
+      "disposition": "duplicate",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Before any exercise,confirm evaluation payment,commercial use/ownership limits,no fees,written monthly stipend,duration,current student intake and joining. Five-day project precedes offer;do not treat internship pay or PPO wording as project payment or guaranteed conversion.",
+      "companyId": "cehpoint",
+      "jobId": "careers-cehpoint-ui-ux-product-designer-intern",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-fdbdd4893d60e7",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-thinknovaa-4486005523",
+      "title": "UI/UX Design Intern at ThinkNovaa — India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-e91c1df1f99db5",
+      "sourceUrl": "https://vexasoft.net/careers/junior-uiux-designer",
+      "title": "Junior UI/UX Designer | Careers | VexaSoft",
+      "checkedAt": "2026-12-04",
+      "disposition": "historical",
+      "reason": "Exact indexedoriginal saysApplicationClosed20September2026,DhakaBangladesh;normalpageonlyshell. Genericremote doesnotestablishIndiaeligibility.",
+      "nextAction": "Require independentlyrenewedIndia-eligiblejuniorintake;notactivehere.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-8a2751eca04617",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-internship-at-kinetic-age-4495493333",
+      "title": "UI/UX Design internship at Kinetic Age — Bengaluru, Karnataka, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-952663477bfc4e",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/graphic-designer-intern-at-d-square-consulting-services-pvt-ltd-4472548022",
+      "title": "Graphic Designer Intern at D Square Consulting Services Pvt Ltd — Bengaluru, Karnataka, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-24265b4471280a",
+      "sourceUrl": "https://getfirsthire.com/jobs/web-ui-ux-designer-intern-gamegenesis-ahmedabad-66aee069d2aeb80ed3dfafebf364bee537cfc59b5ab9d8420b1531d75a09d32f",
+      "title": "Web UI/UX Designer internship at GameGenesis, Ahmedabad | FirstHire",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm whether this is a distinct accepting web/UI cohort or a replacement for the existing Game UI advert,paid/no-fee terms,India/student eligibility,remote arrangement and current joining. Require at least INR10,000/month,prefer15,000+. Check portfolio compliance with explicit independent/no-AI work condition before any application.",
+      "companyId": "gamegenesis",
+      "jobId": "linkedin-gamegenesis-web-uiux-intern-4495973604",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-1581cbafa296d7",
+      "sourceUrl": "https://getfirsthire.com/jobs/ui-ux-design-intern-town-plan-map-ahmedabad-1c4d14319cd30952fba3dce205fa2b881ea21c4e085446cac488336e3c38555e",
+      "title": "UI UX Design Internship at Town Plan Map, Ahmedabad | FirstHire",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm final-year status accepted by this cohort,full six-month availability,December/January joining,actual office pattern and fixed stipend at least INR10,000/month,prefer15,000+. Verify the exact published form accepts intake;do not email or DM instead. Review UI plus marketing portfolio evidence.",
+      "companyId": "town-plan-map",
+      "jobId": "linkedin-town-plan-map-uiux-intern-4493891653",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-2ae70c2550f0d2",
+      "sourceUrl": "https://www.tcules.com/careers",
+      "title": "Tcules Careers: Product Design Jobs in Ahmedabad | Tcules",
+      "checkedAt": "2026-12-04",
+      "disposition": "watchlist",
+      "reason": "Normal exact employer inventory listsfulltimeUXUIgeneralist,Lead,VisualDesigner andAIArchitect. Internship/Residency/Lab opportunities areseparate. No fresherlevel orinternpay inferred fromseniorrole history.",
+      "nextAction": "Use exactcurrentFILapplication separately;confirm level/pay/cohort foranyemployment role.",
+      "companyId": "tcules",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-45486aa78d53f2",
+      "sourceUrl": "https://in.linkedin.com/company/tcules",
+      "title": "Tcules | LinkedIn",
+      "checkedAt": "2026-12-04",
+      "disposition": "historical",
+      "reason": "Indexed olderDesignResidency hasselection19September,residency1October–31December,yearabsent inexcerpt;no renewedacceptingresidency verified. Regional14daywaiver doesnotrenewcohortdates. CurrentFILoriginal isseparate.",
+      "nextAction": "Verify renewedresidency terms;do notborrowcurrentFIL orseniorannualsalary terms.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-b455e5686850d8",
+      "sourceUrl": "https://pa.linkedin.com/company/tcules",
+      "title": "Tcules | LinkedIn",
+      "checkedAt": "2026-12-04",
+      "disposition": "historical",
+      "reason": "Indexed olderDesignResidency hasselection19September,residency1October–31December,yearabsent inexcerpt;no renewedacceptingresidency verified. Regional14daywaiver doesnotrenewcohortdates. CurrentFILoriginal isseparate.",
+      "nextAction": "Verify renewedresidency terms;do notborrowcurrentFIL orseniorannualsalary terms.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-eb81d44e167ad0",
+      "sourceUrl": "https://id.linkedin.com/company/tcules",
+      "title": "Tcules | LinkedIn",
+      "checkedAt": "2026-12-04",
+      "disposition": "historical",
+      "reason": "Indexed olderDesignResidency hasselection19September,residency1October–31December,yearabsent inexcerpt;no renewedacceptingresidency verified. Regional14daywaiver doesnotrenewcohortdates. CurrentFILoriginal isseparate.",
+      "nextAction": "Verify renewedresidency terms;do notborrowcurrentFIL orseniorannualsalary terms.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-173efe24d05153",
+      "sourceUrl": "https://www.pixlogix.com/career/",
+      "title": "Career Opportunities at Pixlogix - Join Our Team",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-895b94dd591e03",
+      "sourceUrl": "https://www.pixlogix.com/careers/ui-ux-designer/",
+      "title": "UI/UX Designer - Pixlogix",
+      "checkedAt": "2026-12-04",
+      "disposition": "duplicate",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm current fresher intake, fixed employment salary, office/work arrangement, current-student/full-time eligibility andjoining. Prepare source-backed portfolio and Figma component/handoff evidence; clarify the real-time assignment terms before starting any assessment.",
+      "companyId": "pixlogix",
+      "jobId": "careers-pixlogix-uiux-designer",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-ce40817cd99705",
+      "sourceUrl": "https://www.pixlogix.com/careers/fresher-php-developer/",
+      "title": "Fresher Php Developer - Pixlogix",
+      "checkedAt": "2026-12-04",
+      "disposition": "excluded",
+      "reason": "Supplied exact title is a different discipline from UX/interaction/digital product design.",
+      "nextAction": "Do not add to UX recommendations;require a distinct relevant opening.",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-e4872202ea8251",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-intern-at-devoq-4476716067",
+      "title": "UI/UX Designer Intern at Devoq — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "duplicate",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm current intern intake, paid/no-fee status, fixed monthly stipend, duration, student eligibility and joining dates. Clarify Bopal versus Bodakdev office and intern-specific supervision, scope and Figma expectations before applying.",
+      "companyId": "devoq-design",
+      "jobId": "careers-devoq-uiux-designer-intern",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-bbae6f2b3f55a4",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-user-interface-designer-at-town-plan-map-4494822268",
+      "title": "UI/ User Interface Designer at Town Plan Map — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "unresolved",
+      "reason": "Plausible public keyword match, but no complete exact-original follow-through in this bounded sample. Current intake, original date, geography, level and pay are unverified; not an active recommendation.",
+      "nextAction": "Follow the exact employer/post/application destination and verify current intake, India/location eligibility, experience, pay, student/cohort and joining terms.",
+      "recheckAfter": "2026-12-05",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-14b40875b01a5b",
+      "sourceUrl": "https://career.bdatechnologies.com/bda-technologies/jobs/ui-and-ux-designer-intern-2160766c/apply",
+      "title": "Careers | BDA Technologies Private Limited",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm paid-from-start,no-fee internship,India-based current-student eligibility,at least INR10,000/month remote stipend(prefer15,000+),3–6month duration,full-time hours and joining. Exact application has email OTP;only the user should submit it.",
+      "companyId": "bda-technologies",
+      "jobId": "careers-bda-uiux-intern-2160766c",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-856996ee416959",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-town-plan-map-4494822268",
+      "title": "UI UX Design Intern at Town Plan Map — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+      "checkedAt": "2026-12-04",
+      "disposition": "feed",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm final-year status accepted by this cohort,full six-month availability,December/January joining,actual office pattern and fixed stipend at least INR10,000/month,prefer15,000+. Verify the exact published form accepts intake;do not email or DM instead. Review UI plus marketing portfolio evidence.",
+      "companyId": "town-plan-map",
+      "jobId": "linkedin-town-plan-map-uiux-intern-4493891653",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
+    },
+    {
+      "id": "discovery-1f3d9230deb135",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=70c42f8628e172c7",
+      "title": "UI/UX & Product Design Internship (Web, Mobile & AI Systems) - Ahmedabad, Gujarat - Indeed.com",
+      "checkedAt": "2026-12-04",
+      "disposition": "duplicate",
+      "reason": "Exact retained role or source-backed related advert accounted once. Stable pay/date/requirement history preserved; a source check does not establish a renewed cohort.",
+      "nextAction": "Confirm paid six-month terms at leastINR10,000/month,prefer15,000+,final-year eligibility and whether the immediate-joining intake permits a later cohort. Twelve-month option is separate; no remote arrangement advertised.",
+      "companyId": "arihant-ai",
+      "jobId": "careers-arihantai-uiux-product-intern-85",
+      "evidenceStatus": "Public research disposition; not a received offer or verified eligibility"
     }
   ],
   "history": [
@@ -28843,14 +29667,23 @@
       "accounted": 875,
       "unresolved": 523,
       "limits": "Only supplied receipt text and the declared sample are audited. A pass is accounting, not vacancy verification, full source coverage or a no-missed-jobs guarantee."
+    },
+    {
+      "checkedAt": "2026-12-04T18:23:04+05:30",
+      "scope": "Regional supplemental corpus",
+      "suppliedKeywordMatches": 280,
+      "accounted": 280,
+      "unresolved": 150,
+      "limits": "Only supplied receipt text and the declared sample are audited. A pass is accounting, not vacancy verification, full source coverage or a no-missed-jobs guarantee."
     }
   ],
   "latestAudit": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-04T18:23:04+05:30",
+    "scope": "Supplemental wider regional sweep",
     "passed": true,
-    "candidateCount": 875,
-    "accountedCount": 875,
-    "unresolvedCount": 523,
+    "candidateCount": 280,
+    "accountedCount": 280,
+    "unresolvedCount": 150,
     "missing": [],
     "invalid": [],
     "receiptErrors": [],
@@ -28886,6 +29719,21 @@
       "disposition": "excluded",
       "reason": "Exact HN employer destination limits remote timezones to America/Europe and expects substantial technical-product design/code work; no India-eligible junior intake established.",
       "nextAction": "Reconsider only a separately advertised India-eligible early-career role."
+    }
+  ],
+  "auditHistory": [
+    {
+      "checkedAt": "2026-12-04",
+      "passed": true,
+      "candidateCount": 875,
+      "accountedCount": 875,
+      "unresolvedCount": 523,
+      "missing": [],
+      "invalid": [],
+      "receiptErrors": [],
+      "omittedCandidates": 0,
+      "sampleOnly": false,
+      "limits": "Only supplied receipt text and the declared sample are audited. A pass is accounting, not vacancy verification, full source coverage or a no-missed-jobs guarantee."
     }
   ]
 }
