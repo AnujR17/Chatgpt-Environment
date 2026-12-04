@@ -2,13 +2,13 @@
 
 Live board: https://chatgpt-environment.vercel.app
 
-Production is READY from `topic/job-search-agent` data commit `5d36debca4d0df48fafc9d7540024ce29f509f4d`. Verified4December2026:197 retained /154 active-held /43 archived roles,122 internships /32 junior alternatives,383 companies. Four held internship additions,Vytron intake archived,Moon current matching link. Ten live files match;browser checks pass. Protection unchanged;assistant remains removed.
+Production is READY from `topic/job-search-agent` page/data commit `23b20941f22abcbfde9d2f2c95ce1537fbd9f682`. Verified4December2026:Regional sweeps page has25datedchecks,18Gandhinagar/Ahmedabad and7otherlocations,with scoped14dayagewaiver.200retained /157active-held /43archived roles,125internships /32junior,388companies. Elevenlivefiles match;browser checks pass. Protection unchanged;assistant remains removed.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
 
-## 4 December wider regional sweep — validated, publication pending
+## 4 December wider regional sweep — published
 
 A separately requested new Regional sweeps page at `/#regional` has25 dated public company checks:18 Gandhinagar/Ahmedabad,seven other locations. Independent internship/junior filters plus a separate programme filter;dates,source limits and next actions visible. User waived14day social age cutoff for this wider regional sweep. Older/undated evidence is visible without renewing publication,closed forms or cohorts. Daily schedule unchanged;no authenticated LinkedIn/X session or browser control available.
 
@@ -17,6 +17,8 @@ Tcules original FIL next-cohort application explicitly open,in-person Ahmedabad,
 200 retained /157active-held /43archived;125internships /32junior,388companies,7815sources,57coverage,1158requirements. Five new suggested profiles:Tcules Workable;TownPlanMap,BDA,4ARKS,StudioHuncho Possible. Scope/pay/training/experience limits explicit,not probabilities.48 actual supplemental queries;accountingPASS280matches/150unresolved including noise;public ledger630/302unresolved. Raw receipts and normal HTML:/workspace/regional-sweep-dec4/. Three internal409 tool errors retried;normal access restrictions not bypassed. Morning research reused,not a second full daily sweep.
 
 New page respects ID/name browser blacklists while preserving saved history. No private state read,published orchanged. Original197roles retained except appended research observations;prior383companies preserved except GameGenesis source/role append. Workbook/CSV regenerated. SixJS testfiles,22Python tests,build,preservation/schema/accounting/deadline audits pass. RegionalUI1440/1024/850/390/320,deep link,filters,drawers,timezone-safe check dates andsynthetic ID/name blacklist/history checks pass. Existing role tracks pass;Sources545px narrow overflow remains,Discover/regional fit. Supported public append/validation script:`app/scripts/regional_research.py`. [Report](public/data/collection-report.md).
+
+Production READY on exact page/data commit `23b20941f22abcbfde9d2f2c95ce1537fbd9f682`,deployment `dpl_3HyqncN6XvR2NTsLwEgkPkf2V5fG`,verified4December2026 on the existing project/account/topic branch andproduction alias. All11 public files,including regional-research.json,returnHTTP200 andmatch exactcommit bytes. Live regional deep link,25checks,region/track/programme/date/status filters,role drawer,timezone-safe dates,1440/1024/850/390/320 layouts,and synthetic ID/name blacklist/saved-stage/history preservation pass. Existing role-track checks pass;Discover/regional fit,existingSources545px narrow overflow remains. No runtime errors orsubmissions. Protection,framework,Node24 anddefault connection scope unchanged;no teamId. One explicit production deployment for this supplemental changed page/data. Localtestserver stopped. This documentation-only proof commit changes no feeds andneeds no redeploy;public report remains the pre-deployment snapshot.
 
 ## 4 December independent research — published
 
