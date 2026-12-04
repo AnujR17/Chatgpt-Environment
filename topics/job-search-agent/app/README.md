@@ -8,6 +8,16 @@ Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The p
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
 
+## 4 December independent research — validated, publication pending
+
+Four new held internships: Xpentra4493817614,15k/month,3months Mumbai office;FortuneIndeedc3fb3cfb19688575,Bengaluru,pay/duration/identity unknown;Millbrain4483240567,remote,pay/duration unknown;EventHorizon4433457571,remoteprojectpaid,no monthlyguarantee. Xpentramirror20–25k conflictswith original15k;separate2–3yearrole excluded. Vytrondirectintake archived after employer saysyearcandidatesfinalised;feeAcademy excluded. Moonstablejuniorcardoldprimaryexpired;currentalreadyretained29168595803b161c used,15–18k/month employment salary,student/actualintake conditional. No newjuniorcard/reopening.
+
+197retained /154active-held /43archived;122internships /32junior;383companies,7790sources,55coverage,1129requirements. Fiveprofiles:XpentraWorkable;Fortune/Millbrain/EventHorizon/LenkaPossible,explicitidentity/pay/country limits. Vytronopeningstatus updated;priorcompanysource/requirements preserved.
+
+179actualqueries(111planned+68adaptive),independenttracks,discoveryfirst,socialwindow20November–4December. All258dueURLs retriedbeforefixedtargets;150activepublic primaryattempts(111responses/shells,27restricted,11missing,one503). Gnixarretry503 notclosure. AccountingPASS875suppliedmatches/523unresolvedincludingnoise;publicledger586/284unresolved,next5December.36of55coverageupdated. HNDecemberTaskadecommentfollowedto4+yearemployerrole,notjunior. Naukriempty/robotslimitations,Xrestricted remain gaps. Receipts/HTML/audit/QA outsideGit:/workspace/job-refresh-dec4/. Query/auditcounts are notvacancy orcompleteness guarantees.
+
+PriberryReviewFlowsdeadline4December retaineduntilactualcutoffverified;AICerts5December/ScoutSubs19December retained. Comming21Novemberstillwithin14days;boAtpublishedformstillclosed. Unknownpay fieldsnull,projectpay notmonthlyconverted. PriorIDs/history/payunits/requirements/policies/reviewqueue/watchlist preserved. Exports,preservationaudit,deadlinecheck(zero past,one today),sixJavaScript testfiles,17Python tests andbuild PASS. No UI/code,task,schedule,private-state,applications ormessages changed. [Report](public/data/collection-report.md).
+
 ## 3 December independent research — published
 
 Four new held internships:ALLEN ProductDesign4495167260 andVisualDesign4496924142,sixmonths full-time Bengaluru,payunknown;Honeywell Oracle162363,Bengaluru,employer30Novemberoriginal,explicitParttime,pay/duration/cohort/workmodeunknown;SoRAIUnstop1840464,remote12weeks,currentstudents,paidbody versus structuredUnpaid/YEAR conflict,mirror20–30kunverified. SoRAI registration closes00:00IST16December,not end-of-day16December. No new verifiednumericalstipend match,juniorcard,closure orreopening. AI Certs5December/ScoutSubs19December retained. Webito/Rasta explicitlyunpaid excluded.

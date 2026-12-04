@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-03",
+  "researchedAt": "2026-12-04",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -27852,7 +27852,7 @@
       "rationale": "Editable Possible preference based on sourced design scope and location; not a hiring probability or workplace-quality endorsement.",
       "careersUrl": "https://vytronsol.com/careers/",
       "locationNote": "Colombo, Sri Lanka; exact internship advert remote worldwide/any country; India contract/payment eligibility to confirm",
-      "openingStatus": "Role advertised; current eligible intake, pay and joining unconfirmed.",
+      "openingStatus": "Direct annual internship intake explicitly finalised;fee-based Academy alternative excluded from paid recommendations.",
       "currentOpeningVerified": false,
       "payNote": "Direct internship pay/paid status unstated. Optional Academy explicitly charges for three training months; its subsequent free internship does not mean paid work. No current stipend or benchmark inferred.",
       "payConfidence": "Unknown current compensation; source limits retained",
@@ -27861,7 +27861,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
-      "researchedAt": "2026-11-28",
+      "researchedAt": "2026-12-04",
       "sources": [
         {
           "url": "https://vytronsol.com/careers/job.php?id=uiux",
@@ -27880,6 +27880,12 @@
           "label": "28 November public research",
           "checkedAt": "2026-11-28",
           "evidenceStatus": "Normal official homepage identifies Colombo, Sri Lanka web/software, automation, integration and client services. Worldwide client delivery is not proof of a paid internship or India contracting permission."
+        },
+        {
+          "url": "https://vytronsol.com/careers/job.php?id=uiux",
+          "checkedAt": "2026-12-04",
+          "label": "Employer direct-intake closure wording",
+          "evidenceStatus": "normal exact role now explicitly says all internship candidates for this year have been finalised and offers VytronAcademy instead. Direct intake no longer accepting on this evidence. Academy training cost is not a paid/no-fee internship;no company-wide filled-role claim."
         }
       ],
       "roles": [
@@ -27913,14 +27919,28 @@
             }
           ],
           "checkedAt": "2026-11-28",
-          "evidenceStatus": "Normal exact employer UI/UX Designer internship detail readable:remote worldwide, six months, Figma wireframes/mockups/prototypes, usability checks, developer files, portfolio with at least two design projects. Official careers FAQ welcomes students/recent graduates/career changers from any country; hours agreed individually. No pay amount or paid status is stated. Careers separately offers an optional invitation-only Vytron Academy:three months fee-based training plus three-month free internship. That alternative is not a qualifying paid/no-fee opportunity and is not the same advertised six-month direct internship. Do not interpret free internship as stipend. Exact direct application selector/form visible, not submitted. Official homepage identifies Colombo, Sri Lanka software/client services. Student India agreement, payment, currency, full-time hours and joining remain to confirm. General info@ inbox is not a verified recruiting contact."
+          "evidenceStatus": "Normal exact employer UI/UX Designer internship detail readable:remote worldwide, six months, Figma wireframes/mockups/prototypes, usability checks, developer files, portfolio with at least two design projects. Official careers FAQ welcomes students/recent graduates/career changers from any country; hours agreed individually. No pay amount or paid status is stated. Careers separately offers an optional invitation-only Vytron Academy:three months fee-based training plus three-month free internship. That alternative is not a qualifying paid/no-fee opportunity and is not the same advertised six-month direct internship. Do not interpret free internship as stipend. Exact direct application selector/form visible, not submitted. Official homepage identifies Colombo, Sri Lanka software/client services. Student India agreement, payment, currency, full-time hours and joining remain to confirm. General info@ inbox is not a verified recruiting contact.",
+          "researchObservations": [
+            {
+              "checkedAt": "2026-12-04",
+              "note": "Employer says this year candidatesfinalised;Academytraining alternative not paid/no-fee internship."
+            }
+          ]
         }
       ],
       "contact": {
         "url": "https://vytronsol.com/careers/#apply-uiux",
         "kind": "Published direct internship form; general info inbox separately serves questions/business,not a verified recruiter",
         "sourceUrl": "https://vytronsol.com/careers/"
-      }
+      },
+      "sourceHistory": [
+        {
+          "checkedAt": "2026-12-04",
+          "openingStatus": "Role advertised; current eligible intake, pay and joining unconfirmed.",
+          "payNote": "Direct internship pay/paid status unstated. Optional Academy explicitly charges for three training months; its subsequent free internship does not mean paid work. No current stipend or benchmark inferred."
+        }
+      ],
+      "nextAction": "Retain history;reopen only for independently verified renewed direct paid,no-fee eligible internship intake. Do not apply to paid Academy as a stipend opportunity."
     },
     {
       "id": "spraynslay",
@@ -30462,17 +30482,413 @@
         "kind": "Published careers/role/application route;no recruitment email guessed andno message sent",
         "sourceUrl": "https://vcheckglobal.com/careers/"
       }
+    },
+    {
+      "id": "xpentra-q2pay",
+      "name": "Xpentra / Q2Pay",
+      "company": "Xpentra / Q2Pay",
+      "companyType": "Product company",
+      "sector": "B2B fintech collections,payouts and AP/AR interfaces",
+      "focus": "B2B fintech collections,payouts and AP/AR interfaces",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on relevant design scope;current intake,pay,identity and location limits explicit. Not a hiring probability,workplace endorsement or received offer.",
+      "careersUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614",
+      "locationNote": "Bandra West, Mumbai, Maharashtra; Q2Pay Technologies office; Monday–Friday on-site",
+      "openingStatus": "Advertised INR15,000/month for three months in Mumbai. Student/graduate design applicants welcome; joining and accepting intake need confirmation.",
+      "currentOpeningVerified": false,
+      "payNote": "Advertised INR15,000/month for three months in Mumbai. Student/graduate design applicants welcome; joining and accepting intake need confirmation.",
+      "payConfidence": "Role-specific public evidence only;no historical salary sample or inferred benchmark.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614",
+          "label": "Exact public role research",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Exact public indexed employer LinkedIn4493817614 and research-tool detail explicitly state INR15,000/month,three months,Monday–Friday on-site at Q2Pay Technologies,Bandra West,Mumbai. Undergraduate students or graduates in a UI/UX-related field are invited; portfolio mandatory,Figma/AdobeXD,flows,prototypes,research and communication requested. Normal LinkedIn read is robots-restricted. Published application routes are this LinkedIn advert plus recruitment email akshaypereira@q2pay.in; no message sent or accepting submission independently tested. Named job poster Akshay Pereira profile destination was followed but inaccessible; no separately verified dated author hiring post. Company LinkedIn says Xpentra is a Q2Pay platform;this is employer-published brand context,not independent legal ownership proof. Q2Pay normal homepage is a shell. Carrerlift matching internship mirror reports20–25k/month,conflicting with original15k;retain original15k and require written terms. Separate4495157010 is full-time2–3years despite Internship metadata,not this internship or a fresher opening. Original publication unknown;relative4days/crawl do not establish it."
+        },
+        {
+          "url": "https://www.q2pay.in/",
+          "checkedAt": "2026-12-04",
+          "label": "Official linked product homepage",
+          "evidenceStatus": "Normal page is a shell;not independent exact vacancy verification."
+        }
+      ],
+      "roles": [
+        {
+          "id": "linkedin-xpentra-uiux-design-intern-4493817614",
+          "jobId": "linkedin-xpentra-uiux-design-intern-4493817614",
+          "title": "UI/UX Design Intern — three months, Mumbai office",
+          "seniority": "Internship;terms and access limits explicit",
+          "url": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Exact public indexed employer LinkedIn4493817614 and research-tool detail explicitly state INR15,000/month,three months,Monday–Friday on-site at Q2Pay Technologies,Bandra West,Mumbai. Undergraduate students or graduates in a UI/UX-related field are invited; portfolio mandatory,Figma/AdobeXD,flows,prototypes,research and communication requested. Normal LinkedIn read is robots-restricted. Published application routes are this LinkedIn advert plus recruitment email akshaypereira@q2pay.in; no message sent or accepting submission independently tested. Named job poster Akshay Pereira profile destination was followed but inaccessible; no separately verified dated author hiring post. Company LinkedIn says Xpentra is a Q2Pay platform;this is employer-published brand context,not independent legal ownership proof. Q2Pay normal homepage is a shell. Carrerlift matching internship mirror reports20–25k/month,conflicting with original15k;retain original15k and require written terms. Separate4495157010 is full-time2–3years despite Internship metadata,not this internship or a fresher opening. Original publication unknown;relative4days/crawl do not establish it.",
+          "requirements": [
+            {
+              "id": "94b0629f78a4",
+              "text": "Undergraduate student or graduate in a UI/UX-related field",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614"
+            },
+            {
+              "id": "391b86fa8322",
+              "text": "Portfolio mandatory,including wireframes,prototypes and user flows",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614"
+            },
+            {
+              "id": "a0b39cba8d7a",
+              "text": "Figma/AdobeXD,user-centred and responsive design fundamentals",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614"
+            },
+            {
+              "id": "b10ca5c86147",
+              "text": "Assist user research,web/mobile UI,prototypes and design iteration",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614"
+            },
+            {
+              "id": "66beccb43f82",
+              "text": "Three months;Monday–Friday Mumbai office;INR15,000/month advertised",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614"
+            }
+          ]
+        }
+      ],
+      "nextAction": "Confirm current accepting three-month intake,joining,current-student eligibility and written paid/no-fee INR15,000/month. Resolve mirror20–25k conflict against original15k. Review portfolio/Figma/research evidence and Mumbai office availability; use only published routes manually.",
+      "contact": {
+        "url": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614",
+        "kind": "LinkedIn role plus explicitly published recruitment email in advert;no message sent",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-xpentra-4493817614"
+      },
+      "aliases": [
+        "Q2Pay"
+      ],
+      "aliasEvidence": "Employer LinkedIn identifiesXpentra asQ2Payplatform;published hiringcontext,not independently verifiedownership."
+    },
+    {
+      "id": "fortune-group-indeed",
+      "name": "The Fortune group",
+      "company": "The Fortune group",
+      "companyType": "Employer identity to confirm",
+      "sector": "Listed digital-product UI/UX;business/legal identity unverified",
+      "focus": "Listed digital-product UI/UX;business/legal identity unverified",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on relevant design scope;current intake,pay,identity and location limits explicit. Not a hiring probability,workplace endorsement or received offer.",
+      "careersUrl": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575",
+      "locationNote": "Shivajinagar, Bengaluru, Karnataka; full-time in person",
+      "openingStatus": "Indeed internship advert,full-time Bengaluru office. Pay,paid status,duration,student cohort and exact legal employer remain unverified.",
+      "currentOpeningVerified": false,
+      "payNote": "Indeed internship advert,full-time Bengaluru office. Pay,paid status,duration,student cohort and exact legal employer remain unverified.",
+      "payConfidence": "Role-specific public evidence only;no historical salary sample or inferred benchmark.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575",
+          "label": "Exact public role research",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Normal exact Indeedc3fb3cfb19688575 and research-tool detail read with visible Apply route. Title UI/UX Designer Intern,full-time,in-person Shivajinagar,Bengaluru;pay information not provided,food benefit only. Body explicitly describes a typical industry-standard role outline;its generic wording is a limitation,not independent confirmation of an actual current project or team. Described duties include research,flows,sitemaps,wireframes,prototypes,web/mobile UI,design reviews and systems. No numerical stipend,paid/no-fee terms,duration,cohort or qualification minimum stated. Linked Indeed company profile is The-Fortune-Group-7;no independent official careers/legal identity verified and no association with similarly named companies assumed. Salary page has no role-specific current amount/sample;other marketing/QA salaries are not an intern benchmark. Original posting date unknown;crawl is not original publication."
+        }
+      ],
+      "roles": [
+        {
+          "id": "indeed-fortune-uiux-intern-c3fb3cfb19688575",
+          "jobId": "indeed-fortune-uiux-intern-c3fb3cfb19688575",
+          "title": "UI/UX Designer Intern — Bengaluru office; pay undisclosed",
+          "seniority": "Internship;terms and access limits explicit",
+          "url": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Normal exact Indeedc3fb3cfb19688575 and research-tool detail read with visible Apply route. Title UI/UX Designer Intern,full-time,in-person Shivajinagar,Bengaluru;pay information not provided,food benefit only. Body explicitly describes a typical industry-standard role outline;its generic wording is a limitation,not independent confirmation of an actual current project or team. Described duties include research,flows,sitemaps,wireframes,prototypes,web/mobile UI,design reviews and systems. No numerical stipend,paid/no-fee terms,duration,cohort or qualification minimum stated. Linked Indeed company profile is The-Fortune-Group-7;no independent official careers/legal identity verified and no association with similarly named companies assumed. Salary page has no role-specific current amount/sample;other marketing/QA salaries are not an intern benchmark. Original posting date unknown;crawl is not original publication.",
+          "requirements": [
+            {
+              "id": "2f0c0fac8a26",
+              "text": "Assist research,interviews,surveys and usability testing",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575"
+            },
+            {
+              "id": "2a214ab21f26",
+              "text": "Create flows,sitemaps,wireframes,storyboards and interactive prototypes",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575"
+            },
+            {
+              "id": "0d20f40fb1b1",
+              "text": "Web/mobile UI,design reviews and design-system support",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575"
+            },
+            {
+              "id": "4b82decc9bd1",
+              "text": "Full-time in-person Shivajinagar,Bengaluru;cohort,duration and paid terms unstated",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575"
+            }
+          ]
+        }
+      ],
+      "nextAction": "First confirm the actual recruiting legal employer,accepting internship and role-specific supervisor/project. Confirm guaranteed paid/no-fee terms at least INR15,000/month,Bengaluru office,3–6month duration,current-student cohort and joining. Food benefit is not stipend;no salary inferred from other roles.",
+      "contact": {
+        "url": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575",
+        "kind": "Published role/careers route;purpose limited to its stated application function,no message sent",
+        "sourceUrl": "https://in.indeed.com/viewjob?jk=c3fb3cfb19688575"
+      }
+    },
+    {
+      "id": "millbrain",
+      "name": "Millbrain",
+      "company": "Millbrain",
+      "companyType": "Services team",
+      "sector": "AI/software,product innovation,research and consulting",
+      "focus": "AI/software,product innovation,research and consulting",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on relevant design scope;current intake,pay,identity and location limits explicit. Not a hiring probability,workplace endorsement or received offer.",
+      "careersUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567",
+      "locationNote": "Bengaluru employer label; exact advert says fully remote; India contract/hours to confirm",
+      "openingStatus": "Remote full-time UX internship across AI/product initiatives;current/recent students and academic projects welcome. Pay,duration and current intake unconfirmed.",
+      "currentOpeningVerified": false,
+      "payNote": "Remote full-time UX internship across AI/product initiatives;current/recent students and academic projects welcome. Pay,duration and current intake unconfirmed.",
+      "payConfidence": "Role-specific public evidence only;no historical salary sample or inferred benchmark.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567",
+          "label": "Exact public role research",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Exact indexed employer LinkedIn4483240567 advertises fully remote,full-time entry-level internship spanning AI experiences,research,journeys,wireframes,prototypes and product concepts. Design/HCI/InteractionDesign current or recent study preferred;academic,personal and independent portfolio projects accepted. Pay,paid status,duration and joining unstated. Normal exact LinkedIn robots-restricted;indexed body and public employer product-site context read. Official millbrain.com normal/research opens are shells;indexed official description documents AI/software/design practice,not a separate exact careers opening. Labs/Foundry/CulturalInnovationCenter are employer-described initiatives,not independently verified legal entities. Relative4weeks is an old listing label,not original verified date;this is a Jobs advert,not a newly dated social post. No current submission acceptance or separate ATS verified. General hello@ leadership/project inbox is not established recruiting contact."
+        },
+        {
+          "url": "https://www.millbrain.com/",
+          "label": "Official indexed company context",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Official indexed company description read;normal/research opens shells. No extra role or legal ownership inference."
+        }
+      ],
+      "roles": [
+        {
+          "id": "linkedin-millbrain-ux-design-intern-4483240567",
+          "jobId": "linkedin-millbrain-ux-design-intern-4483240567",
+          "title": "UX Design Intern — remote; pay and duration unknown",
+          "seniority": "Internship;terms and access limits explicit",
+          "url": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Exact indexed employer LinkedIn4483240567 advertises fully remote,full-time entry-level internship spanning AI experiences,research,journeys,wireframes,prototypes and product concepts. Design/HCI/InteractionDesign current or recent study preferred;academic,personal and independent portfolio projects accepted. Pay,paid status,duration and joining unstated. Normal exact LinkedIn robots-restricted;indexed body and public employer product-site context read. Official millbrain.com normal/research opens are shells;indexed official description documents AI/software/design practice,not a separate exact careers opening. Labs/Foundry/CulturalInnovationCenter are employer-described initiatives,not independently verified legal entities. Relative4weeks is an old listing label,not original verified date;this is a Jobs advert,not a newly dated social post. No current submission acceptance or separate ATS verified. General hello@ leadership/project inbox is not established recruiting contact.",
+          "requirements": [
+            {
+              "id": "c3a129201c5a",
+              "text": "Design Thinking,user-centred UX and research fundamentals",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567"
+            },
+            {
+              "id": "069593e9b268",
+              "text": "Interviews,surveys,usability testing and insight synthesis",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567"
+            },
+            {
+              "id": "ffc2cbfedf6a",
+              "text": "Flows,journey maps,wireframes,prototypes and visual fundamentals",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567"
+            },
+            {
+              "id": "89b4e94a2f8c",
+              "text": "Figma or similar;interest in AI/emerging technology",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567"
+            },
+            {
+              "id": "07253a5aee93",
+              "text": "Current/recent Design,HCI,InteractionDesign or related study preferred;academic/personal portfolio accepted",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567"
+            },
+            {
+              "id": "cbab757b6967",
+              "text": "Fully remote full-time internship;pay,duration and joining unconfirmed",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567"
+            }
+          ]
+        }
+      ],
+      "nextAction": "Confirm current accepting internship,India contracting/current-student eligibility,full-time hours,3–6month duration,joining and guaranteed paid/no-fee stipend at least INR10,000/month,prefer15,000+. Verify exact employer application destination;do not treat company initiatives or relative dates as new vacancies.",
+      "contact": {
+        "url": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567",
+        "kind": "Published role/careers route;purpose limited to its stated application function,no message sent",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/ux-design-intern-at-millbrain-4483240567"
+      }
+    },
+    {
+      "id": "event-horizon-digital",
+      "name": "Event Horizon Digital",
+      "company": "Event Horizon Digital",
+      "companyType": "Services team",
+      "sector": "Web/UI design,landing pages and digital agency services",
+      "focus": "Web/UI design,landing pages and digital agency services",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on relevant design scope;current intake,pay,identity and location limits explicit. Not a hiring probability,workplace endorsement or received offer.",
+      "careersUrl": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571",
+      "locationNote": "Karaikudi,Tamil Nadu agency;fully remote project-based assignments,no fixed hours",
+      "openingStatus": "Remote student/fresh-graduate internship paid per completed project. No amount or guaranteed monthly stipend;conditional hold,not a stipend-floor match.",
+      "currentOpeningVerified": false,
+      "payNote": "Remote student/fresh-graduate internship paid per completed project. No amount or guaranteed monthly stipend;conditional hold,not a stipend-floor match.",
+      "payConfidence": "Role-specific public evidence only;no historical salary sample or inferred benchmark.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571",
+          "label": "Exact public role research",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Exact indexed employer LinkedIn4433457571 has header User Experience Designer but body explicitly UI/UX Design Intern (Project-Based). College students/fresh graduates welcomed,academic/WIP portfolio accepted,basicFigma,web UI,landing pages,components withNext.js/Tailwind context andoccasionalbrandgraphics. Body says stipend paid per project completed,discussed upfront;fullyremote,no fixed hours. No numeric amount,monthly minimum,guaranteed workload or3–6month term stated. payMin/payMax null;no monthly stipend verification or conversion from project pay. Normal LinkedIn restricted;official agency homepage normal/research opens are shells,indexed company context read. Published contact@eventhorizondigital.in is explicitly a portfolio application route in this advert;no message sent. Original publication unverified;recentcrawl doesnot renewold listing or establishcurrent accepting intake."
+        },
+        {
+          "url": "https://www.eventhorizondigital.in/",
+          "label": "Official indexed agency context",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Normal/research homepage opens shells;indexed agency context only."
+        }
+      ],
+      "roles": [
+        {
+          "id": "linkedin-event-horizon-uiux-intern-4433457571",
+          "jobId": "linkedin-event-horizon-uiux-intern-4433457571",
+          "title": "UI/UX Design Intern — project-paid remote; monthly guarantee unknown",
+          "seniority": "Internship;terms and access limits explicit",
+          "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Exact indexed employer LinkedIn4433457571 has header User Experience Designer but body explicitly UI/UX Design Intern (Project-Based). College students/fresh graduates welcomed,academic/WIP portfolio accepted,basicFigma,web UI,landing pages,components withNext.js/Tailwind context andoccasionalbrandgraphics. Body says stipend paid per project completed,discussed upfront;fullyremote,no fixed hours. No numeric amount,monthly minimum,guaranteed workload or3–6month term stated. payMin/payMax null;no monthly stipend verification or conversion from project pay. Normal LinkedIn restricted;official agency homepage normal/research opens are shells,indexed company context read. Published contact@eventhorizondigital.in is explicitly a portfolio application route in this advert;no message sent. Original publication unverified;recentcrawl doesnot renewold listing or establishcurrent accepting intake.",
+          "requirements": [
+            {
+              "id": "c1b1f2ad55b5",
+              "text": "College students/fresh graduates welcome;portfolio or work-in-progress projects,including college work",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571"
+            },
+            {
+              "id": "699f9b3c25aa",
+              "text": "Basic Figma and clean UI fundamentals;respond to feedback",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571"
+            },
+            {
+              "id": "41f85ec7960b",
+              "text": "Website/landing-page UI and components;occasional brand graphics",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571"
+            },
+            {
+              "id": "196c9552c6b9",
+              "text": "Fully remote,no fixed hours;paid per completed project with amount agreed upfront",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571"
+            },
+            {
+              "id": "6896177fb8a4",
+              "text": "Monthly guarantee,duration,current intake and payment milestones unknown",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571"
+            }
+          ]
+        }
+      ],
+      "nextAction": "Confirm current projects,intake,student/joining eligibility,no-fee terms,per-project amount,payment milestones and guaranteed workload/monthly minimum. Recommend only if paid terms can meet at least INR10,000/month for remoteIndia,prefer15,000+,with a suitable3–6month engagement. Do not assume project pay is a monthly stipend.",
+      "contact": {
+        "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571",
+        "kind": "Published role/careers route;purpose limited to its stated application function,no message sent",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/user-experience-designer-at-event-horizon-digital-4433457571"
+      }
+    },
+    {
+      "id": "lenka-studio",
+      "name": "Lenka Studio",
+      "company": "Lenka Studio",
+      "companyType": "UX / product studio",
+      "sector": "Design,development,marketing anddigitalproducts",
+      "focus": "Design,development,marketing anddigitalproducts",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable preference based on relevant design scope;current intake,pay,identity and location limits explicit. Not a hiring probability,workplace endorsement or received offer.",
+      "careersUrl": "https://lenkastudio.com/career",
+      "locationNote": "Bali/Jakarta,Indonesia;roleBali/Remote,India contracting not established",
+      "openingStatus": "Exact current UI/UX Design Intern advertised,3–6months;India eligibility/pay unknown. Awareness only,not active India recommendation.",
+      "currentOpeningVerified": false,
+      "payNote": "Stipend andpaid status undisclosed;learningbudget isnot internship pay.",
+      "payConfidence": "Role-specific public evidence only;no historical salary sample or inferred benchmark.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not additional advertised vacancies.",
+      "researchedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://lenkastudio.com/career",
+          "checkedAt": "2026-12-04",
+          "label": "Normal official careers read",
+          "evidenceStatus": "Currentrole andapplication form visible;not submitted.India andpay unknown."
+        }
+      ],
+      "roles": [
+        {
+          "id": "lenka-uiux-intern-awareness",
+          "title": "UI/UX Design Intern — Indonesia/remote awareness",
+          "seniority": "Internship;India eligibility unverified",
+          "url": "https://lenkastudio.com/career",
+          "checkedAt": "2026-12-04",
+          "evidenceStatus": "Normal exact employer careers page read withUIUX internship andapplication form. Genericwherever/remote-friendly benefits do not verify India eligibility orpayment. Footer namesPT.LenteraKaryaDigital as employer context,not independently verified legal ownership.",
+          "requirements": [
+            {
+              "id": "1ac08678a035",
+              "text": "Student/fresh graduate inUIUX,DKV,informatics or related study;self-taught projects accepted",
+              "sourceUrl": "https://lenkastudio.com/career"
+            },
+            {
+              "id": "2bb24c63b99b",
+              "text": "Portfolio showing thinking;school,personal andbootcamp projects count",
+              "sourceUrl": "https://lenkastudio.com/career"
+            },
+            {
+              "id": "423b147a4c2e",
+              "text": "Figma auto layout,components andbasicprototypes;HTML/CSS/Framer/Webflow bonus",
+              "sourceUrl": "https://lenkastudio.com/career"
+            },
+            {
+              "id": "acfa465a7547",
+              "text": "Bali/Remote3–6months;India eligibility andpaid/no-fee terms unverified",
+              "sourceUrl": "https://lenkastudio.com/career"
+            }
+          ]
+        }
+      ],
+      "nextAction": "Confirm India student contracting,payment/paid-no-fee terms andspecificroleapplication before active recommendation. Do not assume genericremote benefits extendtoIndia.",
+      "contact": {
+        "url": "https://lenkastudio.com/career",
+        "kind": "Published role/careers route;purpose limited to its stated application function,no message sent",
+        "sourceUrl": "https://lenkastudio.com/career"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-03",
+    "researchedAt": "2026-12-04",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 378,
+    "directoryCount": 383,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-03"
+    "lastResearchRefresh": "2026-12-04"
   }
 }
