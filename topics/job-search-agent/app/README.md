@@ -2,11 +2,21 @@
 
 Live board: https://chatgpt-environment.vercel.app
 
-Production is READY from `topic/job-search-agent` page/data commit `23b20941f22abcbfde9d2f2c95ce1537fbd9f682`. Verified4December2026:Regional sweeps page has25datedchecks,18Gandhinagar/Ahmedabad and7otherlocations,with scoped14dayagewaiver.200retained /157active-held /43archived roles,125internships /32junior,388companies. Elevenlivefiles match;browser checks pass. Protection unchanged;assistant remains removed.
+Production is READY from `topic/job-search-agent` data commit `5bf6dc31d11270eecf0d13b625c246d0ee2c3f87`. Verified5December2026:200retained /156active-held /44archived roles,124internships /32junior,388companies;Regional sweeps45datedchecks. All11liveJSON/export files match exactcommit;browser checks pass. Protection unchanged;assistant remains removed.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
+
+## 5 December independent daily research — published
+
+No new distinct eligible card verified. Priberry Review Flows explicitly closed applications4December;one stable advert archived. AI Certs deadline5December retained through today;Comming21November remains within14days today. Related insiderOne Bengaluru UXResearch40–60k/month6months deduplicated into existing research card with geography caveat;Nudge existing junior0–2year Peerlist rechecked;Globalli old exact ATS now redirects to nine-job inventory without design role. No invented new headcount,salary,cohort or fit.
+
+200 retained /156active-held /44archived;124internships /32junior,388companies,8091sources,57coverage rows (38updated),1158requirements. Twenty dated regional source rechecks appended,prior25preserved,total45events. Tcules currentFIL separatefellowship,amount/durationunknown;PRAXINFO Cutshort19March2020/INR1lakhyear nowhistorical. Regional social-age waiver remains scoped;daily14day policy unchanged.
+
+139actualqueries (111plan+28adaptive),38receiptbatches;302dueURLs retried before72fixedqueries;156retained activepublicprimaryattempts. AccountingPASS642suppliedmatches/350unresolved includingnoise;publicledger708/350unresolved,next6December. Raw receipts/HTML/decisions/proofs:/workspace/job-refresh-dec5/. Indeed,Naukri,X,expandedboards,employers,YC,remote,HN,maps andseparate socialtracks checked withlimits;no authenticated/sharedsession. Exports regenerated. SixJS testfiles,22Python tests,build,deadline/schema/accounting/preservation checks pass. No UI/code,task/schedule/environmentsetting,private-state,application ormessage changes. [Report](public/data/collection-report.md).
+
+Production READY on exact data commit `5bf6dc31d11270eecf0d13b625c246d0ee2c3f87`,deployment `dpl_F5tiyyZDDN4iFB7XBMNHUCnkJ9LM`,verified5December2026 on the existing project/account/topic branch andproduction alias. All11 public JSON/export files returnHTTP200 andmatch exactcommit bytes,including regional-research.json. Live regional checks pass at1440/1024/850/390/320,with45datedevents,date/region/track/programme/status filters,role drawer,timezone-safe dates andsynthetic ID/name blacklist/saved-history preservation. Independent role-track UI checks pass at1440/390/320,including original annual employment units,archives andsynthetic saved stages/notes. No runtime errors orsubmissions. Discover/regional fit;Sources desktop1440fits andhas854px content overflow at320/390 in this data snapshot;no UI changes. Protection,framework,Node24 anddefault connection scope unchanged;no teamId. One explicit production deployment for changed public data. This documentation-only proof commit changes no feed andneeds no redeployment;publicreport remains the pre-deployment research snapshot.
 
 ## 4 December wider regional sweep — published
 
