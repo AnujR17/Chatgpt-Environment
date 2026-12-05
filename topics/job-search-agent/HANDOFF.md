@@ -1,3 +1,11 @@
+## 5 December daily research — prepared for exact production publication
+
+No new distinct eligible card verified. One explicit advert closure archived: Priberry Review Flows applications closed4December. AI Certs deadline5December retained through today;Comming21November is14days old today,not prematurely archived. Related insiderOne Bengaluru UXResearch40–60k/month6months saved as additional source to existing stable research card;no extra headcount/geography transfer. Existing Nudge junior exact Peerlist role rechecked;Globalli old ATS redirects to nine-job inventory without design role. No new junior card or reopening.
+
+200 retained /156 active-held /44 archived;124 internships /32 junior,388companies,8091sources,57coverage rows (38updated),1158requirements. Regional page45datedcheck events after20new due-source checks;prior25preserved. Tcules currentFIL separatefellowship,amount/durationunknown;PRAXINFO exactCutshort19March2020/1lakhINRyear nowhistorical. Scoped regional14day waiver unchanged;daily14day policy remains. Unknown pay and annual/monthly employment units preserved.
+
+139 actualqueries (111planned+28adaptive),38receipt batches;302dueURLs retried before72fixedqueries;156retained activepublic primary attempts. AccountingPASS642matches/350unresolved includingnoise;publicledger708/350unresolved,next6December. Targeted Indeed,Naukri,X andexpanded source coverage/access gaps explicit. Raw receipts/HTML/decisions/validation:/workspace/job-refresh-dec5/. No authenticated/shared session,private application-state access,submissions,messages,UI/code,task/schedule/environment-setting changes. Exports regenerated;6JS testfiles,22Python tests,build,deadline/schema/accounting/preservation checks pass. Production verification pending;branch push alone is not publication. [Report](app/public/data/collection-report.md).
+
 # Job search agent handoff
 
 ## 4 December wider regional sweep — published

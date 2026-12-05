@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-05",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -9850,7 +9850,7 @@
       "rationale": "Current official linked Greenhouse API exposes13 jobs and no designer role. Mirrored junior descriptions remain unverified; no active card added.",
       "careersUrl": "https://globalli.io/company/careers",
       "locationNote": "Indexed remote India/Pakistan; current intake unconfirmed",
-      "openingStatus": "Current official linked Greenhouse API exposes13 jobs and no designer role. Mirrored junior descriptions remain unverified; no active card added.",
+      "openingStatus": "Normal old exact Greenhouse destination redirects to the current inventory containing nine jobs and no designer role. CareerScan mirror says posted23September2026 and active, but cannot establish renewed employer intake. Not a company-wide closure claim. Employment pay remains undisclosed; no monthly stipend conversion.",
       "payNote": "No qualifying current stipend established unless explicitly stated in role evidence.",
       "likelyRoles": [
         "UX Designer",
@@ -9858,7 +9858,7 @@
         "Interaction Designer"
       ],
       "likelyRolesEvidence": "Inferred families, not additional advertised vacancies.",
-      "researchedAt": "2026-10-25",
+      "researchedAt": "2026-12-05",
       "sources": [
         {
           "url": "https://globalli.io/company/careers",
@@ -9871,6 +9871,12 @@
           "label": "Official ATS feed linked from employer careers",
           "evidenceStatus": "13 current jobs; no design role present",
           "checkedAt": "2026-10-25"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/globalli/jobs/5241585007",
+          "checkedAt": "2026-12-05",
+          "label": "Exact old ATS destination and current inventory",
+          "evidenceStatus": "Normal old exact Greenhouse destination redirects to the current inventory containing nine jobs and no designer role. CareerScan mirror says posted23September2026 and active, but cannot establish renewed employer intake. Not a company-wide closure claim. Employment pay remains undisclosed; no monthly stipend conversion."
         }
       ],
       "contact": {
@@ -9889,7 +9895,13 @@
           "evidenceStatus": "Current official linked Greenhouse API exposes13 jobs and no designer role. Mirrored junior descriptions remain unverified; no active card added."
         }
       ],
-      "currentOpeningVerified": false
+      "currentOpeningVerified": false,
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-05",
+          "previousOpeningStatus": "Current official linked Greenhouse API exposes13 jobs and no designer role. Mirrored junior descriptions remain unverified; no active card added."
+        }
+      ]
     },
     {
       "id": "payzoplus",
@@ -14247,7 +14259,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families; only the named sourced role is evidenced.",
-      "researchedAt": "2026-11-26",
+      "researchedAt": "2026-12-05",
       "sources": [
         {
           "url": "https://peerlist.io/company/justnudge/careers/junior-product-designer/jobhgnq9pralkmo8afm7on99jllrlp",
@@ -14302,6 +14314,12 @@
           "label": "26 November public research",
           "checkedAt": "2026-11-26",
           "evidenceStatus": "Indexed BeBetta-header JuniorProductDesigner advert contains the same Nudge purchase-data/rewards identity and0–2year role text asretained Nudge lead. Normal mirror410. Treat asoverlapping research,not anextra card,verified legal alias ornewheadcount. Resolve employer/publisher identity,current source andrequisition before applying."
+        },
+        {
+          "url": "https://peerlist.io/company/justnudge/careers/junior-product-designer/jobhgnq9pralkmo8afm7on99jllrlp",
+          "checkedAt": "2026-12-05",
+          "label": "Normal exact junior role recheck",
+          "evidenceStatus": "Normal exact Peerlist detail retains Bengaluru in-office full-time Junior Product Designer, 0–2 years, essential Figma, mobile UI, motion and AI-built prototypes; personal projects welcome. Pay, original publication, student employment eligibility and joining remain undisclosed/unconfirmed. Matching LinkedIn4484597515 is the same role, not another opening. This is a recheck of an existing card, not a new discovery."
         }
       ],
       "roles": [
@@ -18715,7 +18733,7 @@
       "rationale": "Product/design/research work andstudent route fit the directory scope. Editable qualitative preference;no hiring probability or quality guarantee.",
       "careersUrl": "https://priberry.com/careers/",
       "locationNote": "RemoteIndia;Priberry dashboard role requires Bengaluru-area residence.",
-      "openingStatus": "Three specific six-month design internship adverts:Expert Tools India-wide,Customer Dashboardsnear Bengaluru,Review Flowsnear Pune. Current joining/written terms to confirm.",
+      "openingStatus": "Review Flows advert explicitly closed 4 December; separate retained Expert Tools and Customer Dashboards adverts still require cohort, location and written terms confirmation.",
       "currentOpeningVerified": true,
       "payNote": "Explicit role adverts40–60kINR/month for six-month internships. Listing evidence only;written offer/startnotconfirmed.",
       "payConfidence": "Explicit advertised monthly range;not offer/intake acceptance",
@@ -18724,7 +18742,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-10",
+      "researchedAt": "2026-12-05",
       "sources": [
         {
           "url": "https://www.insiderone.in/jobs/ui-ux-design-intern-expert-tools-at-priberry-remote-85c6c419-b3c7-4122-8f52-5d230dff7f9a",
@@ -18749,6 +18767,12 @@
           "label": "Distinct review-flows requisition",
           "checkedAt": "2026-11-10",
           "evidenceStatus": "Normal exact employer-platform description and JobPosting metadata agree on INR40,000–60,000/month,six months,full-time,students/recent graduates and remote only for people living in or near Pune. Platform date5November2026 and apply-by4December2026 are distinct from discovery10November. This is a separate review-workflow role with a distinct requisition and responsibilities,not a duplicate of prior expert-tools/customer-dashboard roles. Official Priberry careers links to insiderOne;both identify Aurist Private Limited as operator. Platform verification labels are self-reported,not independent employer audit. Current cohort,joining,legal employer and written terms remain unconfirmed;no received offer or selection work submitted."
+        },
+        {
+          "url": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb",
+          "checkedAt": "2026-12-05",
+          "label": "Exact advert closure",
+          "evidenceStatus": "5 December normal exact employer-platform page explicitly states Applications Closed On 4 Dec 2026 and Applications closed on 4 Dec 2026. Applications are being reviewed. No renewed eligible intake verified in exact-role search. This closes this advert; it does not establish company-wide hiring closure or a filled role."
         }
       ],
       "roles": [
@@ -18855,8 +18879,9 @@
               "sourceUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb"
             }
           ],
-          "checkedAt": "2026-11-10",
-          "evidenceStatus": "Normal exact employer-platform description and JobPosting metadata agree on INR40,000–60,000/month,six months,full-time,students/recent graduates and remote only for people living in or near Pune. Platform date5November2026 and apply-by4December2026 are distinct from discovery10November. This is a separate review-workflow role with a distinct requisition and responsibilities,not a duplicate of prior expert-tools/customer-dashboard roles. Official Priberry careers links to insiderOne;both identify Aurist Private Limited as operator. Platform verification labels are self-reported,not independent employer audit. Current cohort,joining,legal employer and written terms remain unconfirmed;no received offer or selection work submitted."
+          "checkedAt": "2026-12-05",
+          "evidenceStatus": "5 December normal exact employer-platform page explicitly states Applications Closed On 4 Dec 2026 and Applications closed on 4 Dec 2026. Applications are being reviewed. No renewed eligible intake verified in exact-role search. This closes this advert; it does not establish company-wide hiring closure or a filled role.",
+          "status": "closed"
         }
       ],
       "contact": {
@@ -18869,6 +18894,12 @@
       "aliases": [
         "Priberry",
         "Aurist Private Limited"
+      ],
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-05",
+          "previousOpeningStatus": "Three specific six-month design internship adverts:Expert Tools India-wide,Customer Dashboardsnear Bengaluru,Review Flowsnear Pune. Current joining/written terms to confirm."
+        }
       ]
     },
     {
@@ -18883,8 +18914,8 @@
       "categorySuggestedOnly": true,
       "rationale": "Product/design/research work andstudent route fit the directory scope. Editable qualitative preference;no hiring probability or quality guarantee.",
       "careersUrl": "https://www.insiderone.in/companies/insiderone-ai",
-      "locationNote": "Remote,anywhere in India.",
-      "openingStatus": "Two distinct retained employer adverts: UXResearch and UI/UXDesign, six months remoteIndia,40–60k/month stated;current cohort/joining and actual headcount require confirmation.",
+      "locationNote": "Retained adverts state anywhere in India; related UX Research d4a6497b specifically requires living in or near Bengaluru. Do not transfer geography between adverts.",
+      "openingStatus": "Retained UX Research and UI/UX Design adverts plus a related Bengaluru-restricted UX Research advert, deduplicated without extra headcount. Current cohort and joining remain conditional.",
       "currentOpeningVerified": true,
       "payNote": "Explicit role adverts40–60kINR/month for six-month internships. Listing evidence only;written offer/startnotconfirmed.",
       "payConfidence": "Explicit advertised monthly range;not offer/intake acceptance",
@@ -18893,7 +18924,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-23",
+      "researchedAt": "2026-12-05",
       "sources": [
         {
           "url": "https://www.insiderone.in/jobs/ux-research-intern-at-insiderone-ai-remote-5e98ec57-34a6-4dfe-9382-71fdeb9d46d8",
@@ -18918,6 +18949,12 @@
           "label": "23 November public research",
           "checkedAt": "2026-11-23",
           "evidenceStatus": "Normal exact employer/platform advert ef26d395 names UI/UX Design Intern: paid full-time six months,remote anywhereIndia,INR40,000–60,000/month,students/recent graduates,0–1year. Visible terms and MONTH metadata agree. Responsibilities are screen design,usability testing,flow improvement and consistency,with a reasoning portfolio andFigma. This is distinct from retained UXResearch5e98ec57 and its research-focused requirements; no duplicate research card or additional headcount inferred. Platform date31October2026 and apply-by27January2027 retained; discovered23November,not freshly posted. Current joining/cohort and actual contract remain unconfirmed. Platform/employer verified labels are self-reported,not independent audits. Account/application gate not accessed; no fees to apply/train/join are stated."
+        },
+        {
+          "url": "https://www.insiderone.in/jobs/ux-research-intern-at-insiderone-ai-bengaluru-d4a6497b-dbe3-4811-9ec3-d40e33a63788",
+          "checkedAt": "2026-12-05",
+          "label": "Related employer UX Research advert; deduplicated",
+          "evidenceStatus": "Normal exact related UX Research employer-platform advert d4a6497b is readable: INR40,000–60,000/month, six months full-time, students/recent graduates, 0–1 year. Unlike the retained anywhere-in-India advert, this one requires living in or near Bengaluru. Same research duties; separate headcount/cohort not established, so no second card. Platform datePosted9November2026 and visible apply-by31January2027 are not new posting dates. Sign-in/code and skill-check/work-sample steps were read, never started. Written pay, student cohort, residence and joining still need confirmation; platform verification badge is not an independent audit."
         }
       ],
       "roles": [
@@ -19009,6 +19046,10 @@
           "fields": {
             "openingStatus": "1 specific six-month design/research internship advert(s),40–60kINR/month;current joining confirmation needed."
           }
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "previousOpeningStatus": "Two distinct retained employer adverts: UXResearch and UI/UXDesign, six months remoteIndia,40–60k/month stated;current cohort/joining and actual headcount require confirmation."
         }
       ]
     },
@@ -31323,7 +31364,7 @@
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-04",
+    "researchedAt": "2026-12-05",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
@@ -31331,6 +31372,6 @@
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-04"
+    "lastResearchRefresh": "2026-12-05"
   }
 }

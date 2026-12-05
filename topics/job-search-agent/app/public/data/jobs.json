@@ -1,6 +1,6 @@
 {
   "meta": {
-    "researchedAt": "2026-12-04",
+    "researchedAt": "2026-12-05",
     "collectorLastRun": "2026-10-23T15:37:35+00:00",
     "scheduleStatus": "Daily exact07:00 Asia/Kolkata search enabled from26October2026. Existing browser-local blacklist/progress preserved; background task cannot read private overrides.",
     "coverage": "Employer careers and public ATS, Indeed, Naukri, X, LinkedIn, YC, startup directories, Wellfound, India job boards, remote boards and Hacker News; access and zero-result limitations are recorded in sources.json.",
@@ -1176,7 +1176,7 @@
     "companyWatchlistAt": "2026-11-21",
     "companyDirectoryCount": 322,
     "coverageNote": "Expanded public research across YC, Wellfound, remote boards, Who is hiring, startup maps and India job boards. Newly discovered is not newly posted; older listings and access limits are labelled.",
-    "lastResearchRefresh": "2026-11-21",
+    "lastResearchRefresh": "2026-12-05",
     "researchRuns": [
       {
         "date": "2026-10-25",
@@ -1965,7 +1965,7 @@
         "note": "Qurious employment salary stays annual. Vytron optional fee training excluded from paid/no-fee recommendations. No UI/private-state/schedule/applications/messages changed."
       }
     ],
-    "refreshSummary": "Four heldinternships:Xpentra15k/month,Fortune/Millbrainpayunknown,EventHorizonprojectpaid;Vytrondirectintakearchived,Moonstablecardcurrentrelatedprimary;fivecompanyprofiles. No newjunior orreopening.",
+    "refreshSummary": "No new distinct eligible card verified. One explicit Review Flows closure archived; related insiderOne research advert deduplicated; existing junior role and regional programme/original sources rechecked. Unknown pay and prior salary units preserved.",
     "stipendPolicy": {
       "effectiveAt": "2026-11-05",
       "currency": "INR",
@@ -1994,9 +1994,18 @@
         ],
         "newRoles": 3,
         "note": "Public-only;14day social age cutoff waived for this regional sweep,not a posting-date reset. Known closed/expired/cohort/location/pay restrictions remain. No applications or messages."
+      },
+      {
+        "checkedAt": "2026-12-05",
+        "scope": "Independent daily internship and junior research plus dated regional source checks",
+        "newRoles": 0,
+        "retiredRoleIds": [
+          "insiderone-priberry-review-flows-cef2bd4c"
+        ],
+        "note": "Exact employer-platform closure; no source quota, vacancy invention, social date reset, applications or messages. Regional social age waiver remains separate from daily14day policy."
       }
     ],
-    "regionalResearchUpdatedAt": "2026-12-04T18:23:04+05:30"
+    "regionalResearchUpdatedAt": "2026-12-05"
   },
   "jobs": [
     {
@@ -2034,7 +2043,7 @@
       "summary": "Figma, reusable components, design tokens, responsive and accessible interfaces, research and Hindi/English communication.",
       "nextAction": "Confirm current intake and three-to-six-month start window; employer description states remote India and INR30,000/month.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -2218,6 +2227,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
         }
@@ -2412,7 +2426,7 @@
       "summary": "Portfolio showing design decisions and process, Figma, user research and design systems.",
       "nextAction": "Confirm cohort start date and three-to-six-month Bengaluru office commitment; INR35,000/month remains stated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -2596,6 +2610,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
         }
@@ -3168,9 +3187,9 @@
       "companyId": "chiblu",
       "listingVerification": "older-listing",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "b783134b0da9d278cd04e1671250f3f1cda62b296863d8b7b4ac2eef465033c2"
       },
       "sourceCheckHistory": [
@@ -3362,6 +3381,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "b783134b0da9d278cd04e1671250f3f1cda62b296863d8b7b4ac2eef465033c2"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "b783134b0da9d278cd04e1671250f3f1cda62b296863d8b7b4ac2eef465033c2"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -3411,9 +3436,9 @@
       "lastPageFetched": "2026-11-28",
       "companyId": "neuralpath-technologies",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "1f1c008d0dea56e8388d0472a0a6db078d1e467dd2b35f9bb8e47ad499e9ca85"
       },
       "sourceCheckHistory": [
@@ -3605,6 +3630,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "1f1c008d0dea56e8388d0472a0a6db078d1e467dd2b35f9bb8e47ad499e9ca85"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "1f1c008d0dea56e8388d0472a0a6db078d1e467dd2b35f9bb8e47ad499e9ca85"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -3647,9 +3678,9 @@
       "summary": "Portfolio showing layout, typography and colour; Figma auto-layout and prototypes; component documentation and development handoff..",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "8bff83fdb1d6eb49e4150795960a59c5d238d2240c1e4768b61888552107391c"
       },
       "sourceCheckHistory": [
@@ -3841,6 +3872,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "8bff83fdb1d6eb49e4150795960a59c5d238d2240c1e4768b61888552107391c"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "8bff83fdb1d6eb49e4150795960a59c5d238d2240c1e4768b61888552107391c"
         }
       ],
       "companyId": "fit-krmrsolutions",
@@ -3897,9 +3934,9 @@
       "lastPageFetched": "2026-11-28",
       "companyId": "zavio",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "6f9eade4e9bc6d83cea66c3346479bd3d0076d645f81e629b81bad761adc984c"
       },
       "sourceCheckHistory": [
@@ -4091,6 +4128,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "6f9eade4e9bc6d83cea66c3346479bd3d0076d645f81e629b81bad761adc984c"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "6f9eade4e9bc6d83cea66c3346479bd3d0076d645f81e629b81bad761adc984c"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -4135,7 +4178,7 @@
       "listingVerification": "employer-original-advertised-pay-current-cohort-unconfirmed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "error",
         "note": "HTTP 503"
       },
@@ -4326,6 +4369,11 @@
           "checkedAt": "2026-12-03",
           "status": "error",
           "note": "HTTP 503"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "error",
+          "note": "HTTP 503"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -4384,6 +4432,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://www.gnixar.in/careers/product-design-intern",
           "note": "Normal check HTTP 503;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://www.gnixar.in/careers/product-design-intern",
+          "note": "Normal public check HTTP 503; no employer closure inferred."
         }
       ],
       "requirementItems": [
@@ -4716,9 +4769,9 @@
       "benchmarkSummary": "Reported 15000–29000 INR/month; current listing pay undisclosed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "5e7452dd5f4e91c730f40000254908acf0b6411a3ad81e3371ef6e29a47ef5d6"
       },
       "sourceCheckHistory": [
@@ -4910,6 +4963,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "5e7452dd5f4e91c730f40000254908acf0b6411a3ad81e3371ef6e29a47ef5d6"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "5e7452dd5f4e91c730f40000254908acf0b6411a3ad81e3371ef6e29a47ef5d6"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -5011,7 +5070,7 @@
       "benchmarkSummary": "Reported 10000–10000 INR/month; current listing pay undisclosed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -5201,6 +5260,11 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 404"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -5234,6 +5298,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://in.indeed.com/viewjob?jk=fef929ca634359c7",
           "note": "Normal check HTTP 404;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=fef929ca634359c7",
+          "note": "Normal public check HTTP 404; no employer closure inferred."
         }
       ]
     },
@@ -5548,9 +5617,9 @@
       "benchmarkSummary": "Reported 19000–21000 INR/month; current listing pay undisclosed",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
       "sourceCheckHistory": [
@@ -5741,6 +5810,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         }
       ],
@@ -6349,10 +6424,10 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "2b135ec1fb344800c86084b54a986dd74a4f4e0df79a7b390f6bd50ddb24cfb6"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "9c56c1d946ea3bf3df5e1cb46ccaf00382c082bac5588a97eb3218b1261b205f"
       },
       "sourceCheckHistory": [
         {
@@ -6543,6 +6618,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "2b135ec1fb344800c86084b54a986dd74a4f4e0df79a7b390f6bd50ddb24cfb6"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "2b135ec1fb344800c86084b54a986dd74a4f4e0df79a7b390f6bd50ddb24cfb6"
         }
       ],
       "termReviewHistory": [
@@ -6615,10 +6696,10 @@
       ],
       "lastPageFetched": "2026-10-31",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "eb7d5ffed8d8cd7f8bf811cf31c50c7b56667a5f4e674ae4b938e81863aa9922"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "e510e5f353174401682eb44d8bd4b41864403a735923eb9cd2282f06aad414da"
       },
       "additionalSources": [
         {
@@ -6678,6 +6759,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "eb7d5ffed8d8cd7f8bf811cf31c50c7b56667a5f4e674ae4b938e81863aa9922"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "eb7d5ffed8d8cd7f8bf811cf31c50c7b56667a5f4e674ae4b938e81863aa9922"
         }
       ],
@@ -6890,9 +6977,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "c5bda4eaf53ffc35afabcaa8c9066ab8268136a8e70b4f360946727cc00b13dc"
       },
       "sourceCheckHistory": [
@@ -7084,6 +7171,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "c5bda4eaf53ffc35afabcaa8c9066ab8268136a8e70b4f360946727cc00b13dc"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "c5bda4eaf53ffc35afabcaa8c9066ab8268136a8e70b4f360946727cc00b13dc"
         }
       ],
       "researchObservations": [
@@ -7219,7 +7312,7 @@
       ],
       "lastPageFetched": "2026-11-08",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -7405,6 +7498,11 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "researchObservations": [
@@ -7469,9 +7567,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
       },
       "sourceCheckHistory": [
@@ -7662,6 +7760,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
         }
       ],
@@ -7718,9 +7822,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
       },
       "sourceCheckHistory": [
@@ -7911,6 +8015,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "b53e1a0fa839e7ac007284da5e431186a2458a2e21296f0c9002d062a91bb30f"
         }
       ],
@@ -8017,9 +8127,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "35409a171a48cc7b790574f71f1809b936e22080d8b9ea38621d0e9f2a8d2b85"
       },
       "sourceCheckHistory": [
@@ -8211,6 +8321,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "35409a171a48cc7b790574f71f1809b936e22080d8b9ea38621d0e9f2a8d2b85"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "35409a171a48cc7b790574f71f1809b936e22080d8b9ea38621d0e9f2a8d2b85"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -8299,9 +8415,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "442900f830a81d143dea754fd9a7b2935d82fd9ec71a5f51bccc09dea03ca2ff"
       },
       "sourceCheckHistory": [
@@ -8492,6 +8608,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "442900f830a81d143dea754fd9a7b2935d82fd9ec71a5f51bccc09dea03ca2ff"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "442900f830a81d143dea754fd9a7b2935d82fd9ec71a5f51bccc09dea03ca2ff"
         }
       ],
@@ -8737,9 +8859,9 @@
       "companyId": "victorflow",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "2cd6fb3fa3797dfadb8f5b93d70382a68f56f2fda5ad772f5c1495ecc0a5d197"
       },
       "sourceCheckHistory": [
@@ -8931,6 +9053,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "2cd6fb3fa3797dfadb8f5b93d70382a68f56f2fda5ad772f5c1495ecc0a5d197"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "2cd6fb3fa3797dfadb8f5b93d70382a68f56f2fda5ad772f5c1495ecc0a5d197"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -9080,9 +9208,9 @@
       "companyId": "gunadhya-software-solutions",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "c4245e0bdfb57410bee232c8546d9061b53d3b5609019d2bc8efac02fc7d1d84"
       },
       "sourceCheckHistory": [
@@ -9274,6 +9402,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "c4245e0bdfb57410bee232c8546d9061b53d3b5609019d2bc8efac02fc7d1d84"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "c4245e0bdfb57410bee232c8546d9061b53d3b5609019d2bc8efac02fc7d1d84"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -9369,9 +9503,9 @@
       "companyId": "qoruz",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ea862be81bf18c66ee213d5566cb4f8d225c42caf45188eb6a403ff7a385afaf"
       },
       "dateObservation": {
@@ -9568,6 +9702,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "ea862be81bf18c66ee213d5566cb4f8d225c42caf45188eb6a403ff7a385afaf"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "ea862be81bf18c66ee213d5566cb4f8d225c42caf45188eb6a403ff7a385afaf"
         }
       ],
@@ -10250,9 +10390,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "39ff5c77cc5e12ecaac2a74713e5e5149274d8441260c703341de315ea11f5e5"
       },
       "sourceCheckHistory": [
@@ -10441,6 +10581,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "39ff5c77cc5e12ecaac2a74713e5e5149274d8441260c703341de315ea11f5e5"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "39ff5c77cc5e12ecaac2a74713e5e5149274d8441260c703341de315ea11f5e5"
         }
       ],
@@ -10634,9 +10780,9 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "642e14fc0590315ded7624824b2818dd59afb151c38b1a5964f3e85be7db03cf"
       },
       "sourceCheckHistory": [
@@ -10827,6 +10973,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "642e14fc0590315ded7624824b2818dd59afb151c38b1a5964f3e85be7db03cf"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "642e14fc0590315ded7624824b2818dd59afb151c38b1a5964f3e85be7db03cf"
         }
       ],
@@ -11228,10 +11380,10 @@
       ],
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "e1559b65599f407e3c798230306460803d9b4519f2e1ea81fe06b2c98ad2209f"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "40cea0af909ff3ef0786aa5d21424dda11cb72502ecd8777e1b787fe5fd77b95"
       },
       "sourceCheckHistory": [
         {
@@ -11422,6 +11574,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "e1559b65599f407e3c798230306460803d9b4519f2e1ea81fe06b2c98ad2209f"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "e1559b65599f407e3c798230306460803d9b4519f2e1ea81fe06b2c98ad2209f"
         }
       ],
       "termReviewHistory": [
@@ -11537,9 +11695,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "78217041c21d65bb440fc6ddd6b794edc7ff2f8462eb304dc2900df760c2d7ec"
       },
       "sourceCheckHistory": [
@@ -11731,6 +11889,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "78217041c21d65bb440fc6ddd6b794edc7ff2f8462eb304dc2900df760c2d7ec"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "78217041c21d65bb440fc6ddd6b794edc7ff2f8462eb304dc2900df760c2d7ec"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -11787,9 +11951,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "5d29c9025f7df71206f972b21c8b4a1df877cac6cff2af46bc6c4c9e846392ee"
       },
       "sourceCheckHistory": [
@@ -11981,6 +12145,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "5d29c9025f7df71206f972b21c8b4a1df877cac6cff2af46bc6c4c9e846392ee"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "5d29c9025f7df71206f972b21c8b4a1df877cac6cff2af46bc6c4c9e846392ee"
         }
       ],
       "researchObservations": [
@@ -12051,9 +12221,9 @@
       "applicationInstructions": "Employer requests portfolio, resume and a short note about design technology and AI.",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "07a626b47d12633a7d73cac72358373ea82413ec181af266c3105fbbf9a32e7e"
       },
       "sourceCheckHistory": [
@@ -12245,6 +12415,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "07a626b47d12633a7d73cac72358373ea82413ec181af266c3105fbbf9a32e7e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "07a626b47d12633a7d73cac72358373ea82413ec181af266c3105fbbf9a32e7e"
         }
       ],
       "researchObservations": [
@@ -12320,9 +12496,9 @@
       "applicationInstructions": "Published careers contact for the Hyderabad product/UI internship; confirm paid terms before sending an application.",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "f0468b5f10a663eb33e6acc499b9247b412e962657381bdfef3292d9660fa0af"
       },
       "sourceCheckHistory": [
@@ -12514,6 +12690,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "f0468b5f10a663eb33e6acc499b9247b412e962657381bdfef3292d9660fa0af"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "f0468b5f10a663eb33e6acc499b9247b412e962657381bdfef3292d9660fa0af"
         }
       ],
       "researchObservations": [
@@ -12582,9 +12764,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "171280029fb356e994641ea6be9dfba81aca82fab29cf73aa370eff47e99472d"
       },
       "sourceCheckHistory": [
@@ -12775,6 +12957,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "171280029fb356e994641ea6be9dfba81aca82fab29cf73aa370eff47e99472d"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "171280029fb356e994641ea6be9dfba81aca82fab29cf73aa370eff47e99472d"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -12836,9 +13024,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "4c1f09a3f025a0e7dfe0aa3aeb5ad0d3827fc44522e68cdb799c1158dba592b5"
       },
       "sourceCheckHistory": [
@@ -13030,6 +13218,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "4c1f09a3f025a0e7dfe0aa3aeb5ad0d3827fc44522e68cdb799c1158dba592b5"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "4c1f09a3f025a0e7dfe0aa3aeb5ad0d3827fc44522e68cdb799c1158dba592b5"
         }
       ],
       "researchObservations": [
@@ -13103,9 +13297,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "990302d0b69b703fa1a2c5982346367eb37644f91174b4b7a7786fa05a32959a"
       },
       "sourceCheckHistory": [
@@ -13296,6 +13490,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "990302d0b69b703fa1a2c5982346367eb37644f91174b4b7a7786fa05a32959a"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "990302d0b69b703fa1a2c5982346367eb37644f91174b4b7a7786fa05a32959a"
         }
       ],
@@ -13625,7 +13825,7 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-25",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -13813,6 +14013,11 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 404"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "researchObservations": [
@@ -13855,6 +14060,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://www.aeronsystems.com/careers/design-intern-visuals-ui-ux/",
           "note": "Normal check HTTP 404;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://www.aeronsystems.com/careers/design-intern-visuals-ui-ux/",
+          "note": "Normal public check HTTP 404; no employer closure inferred."
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -13916,9 +14126,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "6c1e19e3bffe52216efb198a207f60a470892784ca01ae88479f750528157456"
       },
       "sourceCheckHistory": [
@@ -14109,6 +14319,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "6c1e19e3bffe52216efb198a207f60a470892784ca01ae88479f750528157456"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "6c1e19e3bffe52216efb198a207f60a470892784ca01ae88479f750528157456"
         }
       ],
@@ -14858,9 +15074,9 @@
       "applicationDeadline": "2027-01-24",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "85f3428a5c162c954ace4f745cfdcd4ecd5476e6e101cdef36dc4028655c6f9e"
       },
       "sourceCheckHistory": [
@@ -15052,6 +15268,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "85f3428a5c162c954ace4f745cfdcd4ecd5476e6e101cdef36dc4028655c6f9e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "85f3428a5c162c954ace4f745cfdcd4ecd5476e6e101cdef36dc4028655c6f9e"
         }
       ],
       "termReviewHistory": [
@@ -15126,9 +15348,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "fd611ee3d104e27db689585b76222af7b19304335832baae5ae70d16ea34a87d"
       },
       "sourceCheckHistory": [
@@ -15320,6 +15542,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "fd611ee3d104e27db689585b76222af7b19304335832baae5ae70d16ea34a87d"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "fd611ee3d104e27db689585b76222af7b19304335832baae5ae70d16ea34a87d"
         }
       ],
       "researchObservations": [
@@ -15413,7 +15641,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -15475,6 +15703,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
         }
@@ -15636,7 +15869,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -15822,6 +16055,11 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "researchObservations": [
@@ -15892,7 +16130,7 @@
       "automationNotes": "Read-only research; no application, form or employer message submitted.",
       "listingVerification": "board-detail",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -16078,6 +16316,11 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -16207,9 +16450,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "9eb1f04553f30799c423647323dcbc898efe1ed1610178496f3fcfc29215746e"
       },
       "sourceCheckHistory": [
@@ -16401,6 +16644,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "9eb1f04553f30799c423647323dcbc898efe1ed1610178496f3fcfc29215746e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "9eb1f04553f30799c423647323dcbc898efe1ed1610178496f3fcfc29215746e"
         }
       ],
       "researchObservations": [
@@ -16474,9 +16723,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ddc798a8d9df0782fe7f19577318ba81f192ebfea56863e19993ce4ab914425d"
       },
       "sourceCheckHistory": [
@@ -16668,6 +16917,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "ddc798a8d9df0782fe7f19577318ba81f192ebfea56863e19993ce4ab914425d"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "ddc798a8d9df0782fe7f19577318ba81f192ebfea56863e19993ce4ab914425d"
         }
       ],
       "researchObservations": [
@@ -16745,9 +17000,9 @@
       "email": "careers@alignminds.com",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "35e712741eff47c4bd9bde086f20c5b67f2089ba85eb29dbbcc8ffdf58ff72e9"
       },
       "sourceCheckHistory": [
@@ -16939,6 +17194,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "35e712741eff47c4bd9bde086f20c5b67f2089ba85eb29dbbcc8ffdf58ff72e9"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "35e712741eff47c4bd9bde086f20c5b67f2089ba85eb29dbbcc8ffdf58ff72e9"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -16992,7 +17253,7 @@
       "automationNotes": "Read-only public research; no application, form or employer message submitted.",
       "listingVerification": "public-job-detail",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -17178,6 +17439,11 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -17237,9 +17503,9 @@
       "listingVerification": "employer-detail",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "d699f91d60261167d1f4950073e8de46f0fb0147969c2c16215cbbfa0fa8e525"
       },
       "sourceCheckHistory": [
@@ -17431,6 +17697,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "d699f91d60261167d1f4950073e8de46f0fb0147969c2c16215cbbfa0fa8e525"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "d699f91d60261167d1f4950073e8de46f0fb0147969c2c16215cbbfa0fa8e525"
         }
       ],
       "termReviewHistory": [
@@ -17547,9 +17819,9 @@
       "automationNotes": "Public read-only research. No form, application or employer message sent.",
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "67688edca9782bac151d0c28cb1128a18de53cda0527855284e05400e6c2dd7e"
       },
       "sourceCheckHistory": [
@@ -17736,6 +18008,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "67688edca9782bac151d0c28cb1128a18de53cda0527855284e05400e6c2dd7e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "67688edca9782bac151d0c28cb1128a18de53cda0527855284e05400e6c2dd7e"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -17823,9 +18101,9 @@
       },
       "lastPageFetched": "2026-11-28",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "16cd0e837da5420e19b8174836f63ca1863245c9585b7b5b464c2a4ae29aef3c"
       },
       "sourceCheckHistory": [
@@ -18012,6 +18290,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "16cd0e837da5420e19b8174836f63ca1863245c9585b7b5b464c2a4ae29aef3c"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "16cd0e837da5420e19b8174836f63ca1863245c9585b7b5b464c2a4ae29aef3c"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -18071,10 +18355,10 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, form or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "4ef5860349c837e2a6ce88d7a8e926a7f0e3a0374fa7b6872dd9428c3c5a386e"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "be74c8596300a901e42133c046bc2184765500410aaab97afc95603d62939b2e"
       },
       "lastPageFetched": "2026-11-28",
       "sourceCheckHistory": [
@@ -18256,6 +18540,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "4ef5860349c837e2a6ce88d7a8e926a7f0e3a0374fa7b6872dd9428c3c5a386e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "4ef5860349c837e2a6ce88d7a8e926a7f0e3a0374fa7b6872dd9428c3c5a386e"
         }
       ],
       "termReviewHistory": [
@@ -18396,9 +18686,9 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, form or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "b02b55e2ff7b4677462ebc71d0f9896a242ba70662b972ff146b2800d14ae33a"
       },
       "lastPageFetched": "2026-11-27",
@@ -18579,6 +18869,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "b02b55e2ff7b4677462ebc71d0f9896a242ba70662b972ff146b2800d14ae33a"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "b02b55e2ff7b4677462ebc71d0f9896a242ba70662b972ff146b2800d14ae33a"
         }
       ],
       "researchObservations": [
@@ -18670,9 +18966,9 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, form or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "b02b55e2ff7b4677462ebc71d0f9896a242ba70662b972ff146b2800d14ae33a"
       },
       "lastPageFetched": "2026-11-27",
@@ -18853,6 +19149,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "b02b55e2ff7b4677462ebc71d0f9896a242ba70662b972ff146b2800d14ae33a"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "b02b55e2ff7b4677462ebc71d0f9896a242ba70662b972ff146b2800d14ae33a"
         }
       ],
       "researchObservations": [
@@ -18935,9 +19237,9 @@
       "email": "careers@storestory.in",
       "applicationMethod": "Published role application email; no email sent",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "54fbdafa05da6f702620c22685a87e9132d65d6501d3232b79c915045adba1d3"
       },
       "lastPageFetched": "2026-11-28",
@@ -19115,6 +19417,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "54fbdafa05da6f702620c22685a87e9132d65d6501d3232b79c915045adba1d3"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "54fbdafa05da6f702620c22685a87e9132d65d6501d3232b79c915045adba1d3"
         }
       ],
       "researchObservations": [
@@ -19209,9 +19517,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "bb3cbef06e9f872a18afd47e0b301d95469214c72403e07c94566b6132d21d4a"
       },
       "lastPageFetched": "2026-11-28",
@@ -19389,6 +19697,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "bb3cbef06e9f872a18afd47e0b301d95469214c72403e07c94566b6132d21d4a"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "bb3cbef06e9f872a18afd47e0b301d95469214c72403e07c94566b6132d21d4a"
         }
       ],
       "termReviewHistory": [
@@ -19464,9 +19778,9 @@
       "automationNotes": "Public read-only research; no application, form or employer message sent.",
       "email": "hrpaoyaila@gmail.com",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "d3c33bcedd3e901636841866e917dc1f03fcbaee2d13b68a5c1c16b520c4dc58"
       },
       "lastPageFetched": "2026-11-28",
@@ -19643,6 +19957,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "d3c33bcedd3e901636841866e917dc1f03fcbaee2d13b68a5c1c16b520c4dc58"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "d3c33bcedd3e901636841866e917dc1f03fcbaee2d13b68a5c1c16b520c4dc58"
         }
       ],
@@ -20185,7 +20505,7 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, message or form submission initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -20365,6 +20685,11 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "researchObservations": [
@@ -20428,9 +20753,9 @@
       "listingVerification": "original-detail",
       "automationNotes": "Public read-only research; no application, interview, message or form submission initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "a1400f70145b6a13eac2a77d37c337bf8f16ab8eee02b7caddaee975dd9cbfd2"
       },
       "lastPageFetched": "2026-11-28",
@@ -20609,6 +20934,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "a1400f70145b6a13eac2a77d37c337bf8f16ab8eee02b7caddaee975dd9cbfd2"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "a1400f70145b6a13eac2a77d37c337bf8f16ab8eee02b7caddaee975dd9cbfd2"
         }
       ],
       "researchObservations": [
@@ -20708,9 +21039,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "522d2581cf224b7319306593170d7ca7e595ab162b39ac4d0f360523b2ec1575"
       },
       "lastPageFetched": "2026-11-28",
@@ -20893,6 +21224,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "522d2581cf224b7319306593170d7ca7e595ab162b39ac4d0f360523b2ec1575"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "522d2581cf224b7319306593170d7ca7e595ab162b39ac4d0f360523b2ec1575"
         }
       ],
       "researchObservations": [
@@ -20910,6 +21247,11 @@
           "checkedAt": "2026-11-06",
           "sourceUrl": "https://peerlist.io/company/justnudge/careers/junior-product-designer/jobhgnq9pralkmo8afm7on99jllrlp",
           "note": "Peerlist retains Bengaluru0–2years junior role with motion/AI-prototyping criteria; salary undisclosed. Historical annual benchmark is not current salary."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://peerlist.io/company/justnudge/careers/junior-product-designer/jobhgnq9pralkmo8afm7on99jllrlp",
+          "note": "Normal exact Peerlist detail retains Bengaluru in-office full-time Junior Product Designer, 0–2 years, essential Figma, mobile UI, motion and AI-built prototypes; personal projects welcome. Pay, original publication, student employment eligibility and joining remain undisclosed/unconfirmed. Matching LinkedIn4484597515 is the same role, not another opening. This is a recheck of an existing card, not a new discovery."
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -20982,10 +21324,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
-        "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "75fadfbe2db02337f3b4b7647ddf0a24017848cb18a270776f8fb17e2c4fbe86"
+        "checkedAt": "2026-12-05",
+        "status": "missing",
+        "note": "HTTP 410"
       },
       "lastPageFetched": "2026-11-28",
       "termReviewHistory": [
@@ -21158,6 +21499,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "75fadfbe2db02337f3b4b7647ddf0a24017848cb18a270776f8fb17e2c4fbe86"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "75fadfbe2db02337f3b4b7647ddf0a24017848cb18a270776f8fb17e2c4fbe86"
         }
       ],
       "researchObservations": [
@@ -21170,6 +21517,11 @@
           "checkedAt": "2026-11-06",
           "sourceUrl": "https://boseprofessional.applytojob.com/apply/d4TpRXTpW3/Software-Development-Intern-UXUI-Design",
           "note": "Original retains full-time six-month Mangalore UX/UI internship; application asks experience/graduation-project status. No guaranteed student eligibility or pay inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://boseprofessional.applytojob.com/apply/d4TpRXTpW3/Software-Development-Intern-UXUI-Design",
+          "note": "Normal public check HTTP 410; no employer closure inferred."
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -21219,9 +21571,9 @@
       "applicationMethod": "Employer-published route; manual review required",
       "automationNotes": "Read-only public research; no application, form, interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "963c546c23f3c3c6ce1b2eb3cb7be152eda7983b0027855dadbdea89830ef595"
       },
       "lastPageFetched": "2026-11-28",
@@ -21394,6 +21746,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "963c546c23f3c3c6ce1b2eb3cb7be152eda7983b0027855dadbdea89830ef595"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "963c546c23f3c3c6ce1b2eb3cb7be152eda7983b0027855dadbdea89830ef595"
         }
       ],
@@ -21694,7 +22052,7 @@
       "applicationMethod": "Employer-published route;manual review required",
       "automationNotes": "Read-only public research;no application,form,AI interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -21744,6 +22102,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://www.ytt.global/careers/ux-designer-intern",
           "note": "Normal check HTTP 404;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://www.ytt.global/careers/ux-designer-intern",
+          "note": "Normal public check HTTP 404; no employer closure inferred."
         }
       ],
       "sourceCheckHistory": [
@@ -21900,6 +22263,11 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 404"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -21955,9 +22323,9 @@
       "applicationMethod": "Employer-published route;manual review required",
       "automationNotes": "Read-only public research;no application,form,AI interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "2b9f9872b718bf3a8a35719b68229fd67e62a47f9a3dfd8e0b096dae820b5c27"
       },
       "lastPageFetched": "2026-11-28",
@@ -22132,6 +22500,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "2b9f9872b718bf3a8a35719b68229fd67e62a47f9a3dfd8e0b096dae820b5c27"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "2b9f9872b718bf3a8a35719b68229fd67e62a47f9a3dfd8e0b096dae820b5c27"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -22186,9 +22560,9 @@
       "applicationMethod": "Employer-published route;manual review required",
       "automationNotes": "Read-only public research;no application,form,AI interview or employer message initiated.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "246e2a41456ab4cd915ea8a408d14593de2a337a764fd914f57d08a6a85717c4"
       },
       "lastPageFetched": "2026-11-28",
@@ -22358,6 +22732,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "246e2a41456ab4cd915ea8a408d14593de2a337a764fd914f57d08a6a85717c4"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "246e2a41456ab4cd915ea8a408d14593de2a337a764fd914f57d08a6a85717c4"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -22412,9 +22792,9 @@
       "applicationMethod": "Published employer form;manual review and submission",
       "automationNotes": "Research only;no form,exercise,application or message sent.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "7dbd785ce5f05b34924685f5ef9edd2451791ff143ca22f5a8db0bcb19b8b761"
       },
       "lastPageFetched": "2026-11-28",
@@ -22578,6 +22958,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "7dbd785ce5f05b34924685f5ef9edd2451791ff143ca22f5a8db0bcb19b8b761"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "7dbd785ce5f05b34924685f5ef9edd2451791ff143ca22f5a8db0bcb19b8b761"
         }
       ],
@@ -22938,10 +23324,10 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "8c41764cc28f353fc97c1bfd5f234e368ffa01bb247d6323057a86fb3afa5c92"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "2d6049df1669f965ace9607ef680447854d22147b2220b9382a59e7095d7997a"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -23100,6 +23486,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "7187a61e6d41eef42b50b6008783e8f4ff97c01c25c10f35411d2ab6cde9226d"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "8c41764cc28f353fc97c1bfd5f234e368ffa01bb247d6323057a86fb3afa5c92"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -23156,10 +23548,10 @@
       "automationNotes": "No application or employer message sent. A readable public page does not mean authenticated account access.",
       "applicationDeadline": "2026-12-05",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "67465372bd519e6e3572473e0bfa05c0a548bc0c06ecce2f446c64b0a2a02b14"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "3972c7c3772aeaed5c4112379e445069e88eb67cb4fefa702d7a602f436ad4a8"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -23232,6 +23624,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://internshala.com/internship/detail/graphic-uiux-design-internship-in-gandhinagar-at-ai-certs1793856702",
           "note": "Normal exactoriginal retains15–18k/month,Gandhinagar,apply5December,join3November–8December;3versus3–6monthdurationcaveat remains."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://internshala.com/internship/detail/graphic-uiux-design-internship-in-gandhinagar-at-ai-certs1793856702",
+          "note": "Normal exact advert still lists apply-by5December2026, INR15,000–18,000/month, Gandhinagar office and joining3November–8December. No exact cutoff/explicit closure established, so retained through today; recheck6December. Three-month versus3–6month duration wording remains unresolved."
         }
       ],
       "sourceCheckHistory": [
@@ -23383,6 +23780,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "67465372bd519e6e3572473e0bfa05c0a548bc0c06ecce2f446c64b0a2a02b14"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "67465372bd519e6e3572473e0bfa05c0a548bc0c06ecce2f446c64b0a2a02b14"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -23463,7 +23866,7 @@
         "verifiedMonthlyAmount": false
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -23518,6 +23921,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://wellfound.com/jobs/4716470-product-design-intern",
           "note": "Normal check HTTP 410;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://wellfound.com/jobs/4716470-product-design-intern",
+          "note": "Normal public check HTTP 410; no employer closure inferred."
         }
       ],
       "sourceCheckHistory": [
@@ -23661,6 +24069,11 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 410"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 410"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -23728,7 +24141,7 @@
         "resolution": "Monthly listing amount established from explicit description; confirm written terms"
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -23793,6 +24206,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://wellfound.com/jobs/4691346-ui-ux-design-intern",
           "note": "Normal check HTTP 410;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://wellfound.com/jobs/4691346-ui-ux-design-intern",
+          "note": "Normal public check HTTP 410; no employer closure inferred."
         }
       ],
       "sourceCheckHistory": [
@@ -23932,6 +24350,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "missing",
+          "note": "HTTP 410"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "missing",
           "note": "HTTP 410"
         }
@@ -24191,9 +24614,9 @@
       "automationNotes": "No application, form submission or employer message sent. Public evidence does not establish authenticated browser access.",
       "applicationEmail": "hr.fute3@gmail.com",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "4faf545991935d63b4a129ab0235ffe08607fa15e950225197706f35d52edf7c"
       },
       "lastPageFetched": "2026-11-28",
@@ -24363,6 +24786,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "4faf545991935d63b4a129ab0235ffe08607fa15e950225197706f35d52edf7c"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "4faf545991935d63b4a129ab0235ffe08607fa15e950225197706f35d52edf7c"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -24434,9 +24863,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "0dbe6b470966b6a023f39f10205946167dfb1b1df32b6da177635411b5e5ecad"
       },
       "lastPageFetched": "2026-11-28",
@@ -24584,6 +25013,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "0dbe6b470966b6a023f39f10205946167dfb1b1df32b6da177635411b5e5ecad"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "0dbe6b470966b6a023f39f10205946167dfb1b1df32b6da177635411b5e5ecad"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -24642,10 +25077,10 @@
       "platformPostedAt": "2026-07-02",
       "applicationDeadline": "2026-12-29",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "de59e2329a3e4ead66c02a47c8912aef02f83222b6755689a9e63b80dc85b65c"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "749e61690d11840d1d05fb8a380334dd924c3e80ca3e633e45be58b9c700eab1"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -24809,6 +25244,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "4d21375f32bdc8147ff42c773eb2c0a5575346cb2b55edbfaefbbadae948a545"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "de59e2329a3e4ead66c02a47c8912aef02f83222b6755689a9e63b80dc85b65c"
         }
       ],
       "lastPageFetchedAt": "2026-11-10",
@@ -24879,9 +25320,9 @@
       "automationNotes": "No application, form submission or employer message sent. Public evidence does not establish authenticated browser access.",
       "applicationEmail": "mayur.lunawat@99px.in",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "6f96584d2c3cca8a47ea19dfe57f6ae3cd4a9d15f33ce0a76c07563667210896"
       },
       "lastPageFetched": "2026-11-28",
@@ -25041,6 +25482,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "6f96584d2c3cca8a47ea19dfe57f6ae3cd4a9d15f33ce0a76c07563667210896"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "6f96584d2c3cca8a47ea19dfe57f6ae3cd4a9d15f33ce0a76c07563667210896"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -25110,7 +25557,7 @@
         "note": "Older advert now redirects to category. Not pay for current4476413333, not a received offer."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -25251,6 +25698,11 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -25332,7 +25784,7 @@
         "note": "Historical/indexed advertised stipend, not a verified current offer or salary survey. Mirror updated13October2026; original date unknown."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -25471,6 +25923,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
         }
@@ -25710,10 +26167,10 @@
         "note": "Platform/mirror date, not employer-original posting. Amount not independently corroborated; not a received offer."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "2c87930b077f1776229d86a467c0d12432245ce28a99935e634c621c66baeec6"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "7b1b9b19387c9966f8c4a89f6a9743fa18f048336846cb6ba1427294d00f1314"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -25862,6 +26319,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "71bd9a6406a7310e70eba76c4807f62cfc645443f7847f4e0a86fefb5bfd99b8"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "2c87930b077f1776229d86a467c0d12432245ce28a99935e634c621c66baeec6"
         }
       ],
       "lastPageFetchedAt": "2026-11-10"
@@ -25920,10 +26383,10 @@
       "platformPostedAt": "2026-11-05",
       "applicationDeadline": "2026-12-14",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "44c76a4f8c0d710e1ecb8670abfdd1eb71d62c52d807a9f6b9f07d892fa3dca3"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "8677c9eeec7c7c4835e82ba8b77e3a6aeb8d3f5ca3df2aa390ee8181d9f841fa"
       },
       "lastPageFetchedAt": "2026-11-10",
       "researchObservations": [
@@ -26092,6 +26555,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "58f1dfcba291dfe51535aeead5335ddb089d212100b233dd0e6a00ecfe901eb6"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "44c76a4f8c0d710e1ecb8670abfdd1eb71d62c52d807a9f6b9f07d892fa3dca3"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -26151,10 +26620,10 @@
       "platformPostedAt": "2026-11-05",
       "applicationDeadline": "2027-01-06",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "93ebd5c8a72ff63db313c45136373369bed5405b551a949cdc11ee9f0bf94713"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "f40b2fba612de77fa16fa09ceb430d31efbd773de7baec995ea4b347968862f8"
       },
       "lastPageFetchedAt": "2026-11-10",
       "researchObservations": [
@@ -26323,6 +26792,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "ebf01e2978e254c3b58408f2a15373bc7af6735fc24559f7b34049421956408a"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "93ebd5c8a72ff63db313c45136373369bed5405b551a949cdc11ee9f0bf94713"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -26381,10 +26856,10 @@
       "platformPostedAt": "2026-11-05",
       "applicationDeadline": "2026-12-07",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "4244c92fc2b86b9288bbac15d40841e37d7dd2cefcd3dbe0425042c2a1200246"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "8dd18bbdf719c17a202e7f30279c490ff76fdd18d8ce58c883044df6135f5fb0"
       },
       "lastPageFetchedAt": "2026-11-10",
       "researchObservations": [
@@ -26392,6 +26867,11 @@
           "checkedAt": "2026-11-09",
           "url": "https://www.insiderone.in/jobs/ux-research-intern-at-insiderone-ai-remote-5e98ec57-34a6-4dfe-9382-71fdeb9d46d8",
           "note": "Normal exact still40–60kINR/month,sixmonths,remoteanywhereIndia,studentproject/researchreasoning route. Originalplatformdate5Novemberretained;no renewedoriginalpublication claimed."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://www.insiderone.in/jobs/ux-research-intern-at-insiderone-ai-bengaluru-d4a6497b-dbe3-4811-9ec3-d40e33a63788",
+          "note": "Normal exact related UX Research employer-platform advert d4a6497b is readable: INR40,000–60,000/month, six months full-time, students/recent graduates, 0–1 year. Unlike the retained anywhere-in-India advert, this one requires living in or near Bengaluru. Same research duties; separate headcount/cohort not established, so no second card. Platform datePosted9November2026 and visible apply-by31January2027 are not new posting dates. Sign-in/code and skill-check/work-sample steps were read, never started. Written pay, student cohort, residence and joining still need confirmation; platform verification badge is not an independent audit."
         }
       ],
       "sourceCheckHistory": [
@@ -26528,9 +27008,24 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "3ebbff19b2916ea5a0ec37f6ae0cad428850cff86f0fec7447f67f6fac584100"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "4244c92fc2b86b9288bbac15d40841e37d7dd2cefcd3dbe0425042c2a1200246"
         }
       ],
-      "lastPageFetched": "2026-11-28"
+      "lastPageFetched": "2026-11-28",
+      "additionalSources": [
+        {
+          "platform": "Employer / insiderOne",
+          "url": "https://www.insiderone.in/jobs/ux-research-intern-at-insiderone-ai-bengaluru-d4a6497b-dbe3-4811-9ec3-d40e33a63788",
+          "sourceJobId": "d4a6497b-dbe3-4811-9ec3-d40e33a63788",
+          "checkedAt": "2026-12-05",
+          "note": "Normal exact related UX Research employer-platform advert d4a6497b is readable: INR40,000–60,000/month, six months full-time, students/recent graduates, 0–1 year. Unlike the retained anywhere-in-India advert, this one requires living in or near Bengaluru. Same research duties; separate headcount/cohort not established, so no second card. Platform datePosted9November2026 and visible apply-by31January2027 are not new posting dates. Sign-in/code and skill-check/work-sample steps were read, never started. Written pay, student cohort, residence and joining still need confirmation; platform verification badge is not an independent audit."
+        }
+      ]
     },
     {
       "id": "careers-admark-digitals-uiux-intern",
@@ -26582,9 +27077,9 @@
       "applicationMethod": "Careers page links to general website contact section for portfolio/CV with role title;internship-enquiry purpose,not a guessed HR email",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "a083c27dbec29a54ab004e17fef4db685664352e11cf2db458888cfb5b71d947"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -26728,6 +27223,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "a083c27dbec29a54ab004e17fef4db685664352e11cf2db458888cfb5b71d947"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "a083c27dbec29a54ab004e17fef4db685664352e11cf2db458888cfb5b71d947"
         }
       ],
@@ -27132,9 +27633,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "7f5b2ea4ead59bd1de65b8c2264c4f445157e860b70a8614c95567bd11493488"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -27270,6 +27771,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "7f5b2ea4ead59bd1de65b8c2264c4f445157e860b70a8614c95567bd11493488"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "7f5b2ea4ead59bd1de65b8c2264c4f445157e860b70a8614c95567bd11493488"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -27329,9 +27836,9 @@
       "applicationMethod": "Published public application route; manual user submission only",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "450bedf3492541c0a1e68277b57cc2369dc9e34da5dd9858d3c4c73d2ae684e4"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -27477,6 +27984,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "450bedf3492541c0a1e68277b57cc2369dc9e34da5dd9858d3c4c73d2ae684e4"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "450bedf3492541c0a1e68277b57cc2369dc9e34da5dd9858d3c4c73d2ae684e4"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -27531,9 +28044,9 @@
       "applicationMethod": "Published public application route; manual user submission only",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "52f389ebfb645d84a4a129022cdbd42607ad34ab17ce62f4fc118d1dc1332c21"
       },
       "lastPageFetchedAt": "2026-11-10",
@@ -27674,6 +28187,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "52f389ebfb645d84a4a129022cdbd42607ad34ab17ce62f4fc118d1dc1332c21"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "52f389ebfb645d84a4a129022cdbd42607ad34ab17ce62f4fc118d1dc1332c21"
         }
       ],
       "lastPageFetched": "2026-11-28"
@@ -27724,7 +28243,7 @@
       "applicationMethod": "Published public application route; manual user submission only",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -27789,6 +28308,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://pixelarc.co.in/syndicates/join/",
           "note": "Normal check HTTP 404;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://pixelarc.co.in/syndicates/join/",
+          "note": "Normal public check HTTP 404; no employer closure inferred."
         }
       ],
       "sourceCheckHistory": [
@@ -27911,6 +28435,11 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 404"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "lastPageFetched": "2026-11-22"
@@ -27930,15 +28459,15 @@
       "payMin": 40000,
       "payMax": 60000,
       "payVerified": true,
-      "status": "on_hold",
+      "status": "closed",
       "firstSeen": "2026-11-10",
       "feedAddedAt": "2026-11-10",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-05",
       "postedAt": null,
       "postedLabel": "insiderOne structured platform posting5November2026;discovered10November,not newly posted today",
-      "summary": "Advertised INR40,000–60,000/month,six months;remote only in/near Pune. Current joining and written terms to confirm.",
-      "evidence": "Normal exact employer-platform description and JobPosting metadata agree on INR40,000–60,000/month,six months,full-time,students/recent graduates and remote only for people living in or near Pune. Platform date5November2026 and apply-by4December2026 are distinct from discovery10November. This is a separate review-workflow role with a distinct requisition and responsibilities,not a duplicate of prior expert-tools/customer-dashboard roles. Official Priberry careers links to insiderOne;both identify Aurist Private Limited as operator. Platform verification labels are self-reported,not independent employer audit. Current cohort,joining,legal employer and written terms remain unconfirmed;no received offer or selection work submitted.",
-      "nextAction": "Confirm Pune-area residence and relocation timing,current six-month cohort,student eligibility,joining date and written fixed monthly stipend with the legal employer. Review later three-hour work-sample terms before proceeding;do not assume India-wide remote permission.",
+      "summary": "Archived: exact Review Flows advert explicitly closed applications on 4 December 2026.",
+      "evidence": "Normal exact employer-platform description and JobPosting metadata agree on INR40,000–60,000/month,six months,full-time,students/recent graduates and remote only for people living in or near Pune. Platform date5November2026 and apply-by4December2026 are distinct from discovery10November. This is a separate review-workflow role with a distinct requisition and responsibilities,not a duplicate of prior expert-tools/customer-dashboard roles. Official Priberry careers links to insiderOne;both identify Aurist Private Limited as operator. Platform verification labels are self-reported,not independent employer audit. Current cohort,joining,legal employer and written terms remain unconfirmed;no received offer or selection work submitted. 5 December normal exact employer-platform page explicitly states Applications Closed On 4 Dec 2026 and Applications closed on 4 Dec 2026. Applications are being reviewed. No renewed eligible intake verified in exact-role search. This closes this advert; it does not establish company-wide hiring closure or a filled role.",
+      "nextAction": "Retain the stable application/source history. Reopen only after verified renewed eligible intake; separate Priberry Expert Tools and Customer Dashboards adverts retain their own terms and deadlines.",
       "requirements": "Portfolio explaining design reasoning,strong Figma and curiosity about work practices; Design reviewer compare/correct/approve flows;prototype,test and measure time savings; Write clear implementation notes for engineers; Full-time six-month internship;remote requires residence in or near Pune",
       "requirementItems": [
         {
@@ -27968,7 +28497,7 @@
         "Six months",
         "Joining date to confirm"
       ],
-      "listingVerification": "public-job-detail",
+      "listingVerification": "employer-platform-explicit-applications-closed-4-december",
       "applicationMethod": "Published public application route; manual user submission only",
       "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
       "sourceJobId": "cef2bd4c-6d30-403d-94c5-4f8df0c703eb",
@@ -28099,13 +28628,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "c35d7e2f02d6baca1cf31f4fc20e8160764935c7fff86659812004de9ee108ec"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "c7a388f1c7ce68f4a896269036a56bbd6c5a91ac8b0f41cd58cf2977de1e2b09"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "c7a388f1c7ce68f4a896269036a56bbd6c5a91ac8b0f41cd58cf2977de1e2b09"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "61b091d48acdba7742892160da683341209bd285369edf013122556c1701428e"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -28139,7 +28674,81 @@
           "sourceUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb",
           "note": "Normal exact advert stillshowsapplyby4December,40–60k/month andPune-arearemote;deadline today retaineduntilactual cutoff verified. No numericalcutoff inferred."
         }
-      ]
+      ],
+      "sourceHistory": [
+        {
+          "checkedAt": "2026-12-05",
+          "note": "Before explicit employer-platform application closure archive",
+          "previous": {
+            "id": "insiderone-priberry-review-flows-cef2bd4c",
+            "companyId": "priberry",
+            "company": "Priberry",
+            "title": "Product Design Intern — Review Flows",
+            "roleType": "Internship",
+            "sourceUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb",
+            "applicationUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb",
+            "sourceType": "Job board",
+            "location": "Remote only for people living in or near Pune,India",
+            "workMode": "Remote",
+            "region": "Maharashtra",
+            "payMin": 40000,
+            "payMax": 60000,
+            "payVerified": true,
+            "status": "on_hold",
+            "firstSeen": "2026-11-10",
+            "feedAddedAt": "2026-11-10",
+            "checkedAt": "2026-11-15",
+            "postedAt": null,
+            "postedLabel": "insiderOne structured platform posting5November2026;discovered10November,not newly posted today",
+            "summary": "Advertised INR40,000–60,000/month,six months;remote only in/near Pune. Current joining and written terms to confirm.",
+            "evidence": "Normal exact employer-platform description and JobPosting metadata agree on INR40,000–60,000/month,six months,full-time,students/recent graduates and remote only for people living in or near Pune. Platform date5November2026 and apply-by4December2026 are distinct from discovery10November. This is a separate review-workflow role with a distinct requisition and responsibilities,not a duplicate of prior expert-tools/customer-dashboard roles. Official Priberry careers links to insiderOne;both identify Aurist Private Limited as operator. Platform verification labels are self-reported,not independent employer audit. Current cohort,joining,legal employer and written terms remain unconfirmed;no received offer or selection work submitted.",
+            "nextAction": "Confirm Pune-area residence and relocation timing,current six-month cohort,student eligibility,joining date and written fixed monthly stipend with the legal employer. Review later three-hour work-sample terms before proceeding;do not assume India-wide remote permission.",
+            "requirements": "Portfolio explaining design reasoning,strong Figma and curiosity about work practices; Design reviewer compare/correct/approve flows;prototype,test and measure time savings; Write clear implementation notes for engineers; Full-time six-month internship;remote requires residence in or near Pune",
+            "requirementItems": [
+              {
+                "id": "1f1b423c3a40",
+                "text": "Portfolio explaining design reasoning,strong Figma and curiosity about work practices",
+                "sourceUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb"
+              },
+              {
+                "id": "1ae0fa7c0612",
+                "text": "Design reviewer compare/correct/approve flows;prototype,test and measure time savings",
+                "sourceUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb"
+              },
+              {
+                "id": "6a68538cf5fa",
+                "text": "Write clear implementation notes for engineers",
+                "sourceUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb"
+              },
+              {
+                "id": "3dc3630acf0d",
+                "text": "Full-time six-month internship;remote requires residence in or near Pune",
+                "sourceUrl": "https://www.insiderone.in/jobs/product-design-intern-review-flows-at-priberry-pune-cef2bd4c-6d30-403d-94c5-4f8df0c703eb"
+              }
+            ],
+            "tags": [
+              "Advertised monthly stipend",
+              "Pune-area residence required",
+              "Six months",
+              "Joining date to confirm"
+            ],
+            "listingVerification": "public-job-detail",
+            "applicationMethod": "Published public application route; manual user submission only",
+            "automationNotes": "No application or employer message sent. Public page access does not provide a signed-in account or authenticated browser session.",
+            "sourceJobId": "cef2bd4c-6d30-403d-94c5-4f8df0c703eb",
+            "platformPostedAt": "2026-11-05",
+            "applicationDeadline": "2026-12-04",
+            "lastSourceCheck": {
+              "checkedAt": "2026-12-05",
+              "status": "fetched",
+              "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+              "contentHash": "61b091d48acdba7742892160da683341209bd285369edf013122556c1701428e"
+            },
+            "lastPageFetched": "2026-11-28"
+          }
+        }
+      ],
+      "retiredAt": "2026-12-05"
     },
     {
       "id": "wellfound-flip-design-intern-4985537",
@@ -28340,10 +28949,15 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 410"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 410"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -28393,6 +29007,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://wellfound.com/jobs/4985537-design-intern",
           "note": "Normal check HTTP 410;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://wellfound.com/jobs/4985537-design-intern",
+          "note": "Normal public check HTTP 410; no employer closure inferred."
         }
       ]
     },
@@ -28762,12 +29381,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "c7822bdf4f7a1d9517ee61778061034fbda4b9a452b6387094b6b544389501ce"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "7fe43c3ae02f9d93c8a81b1699ff0190d1933973e3f5aa04047e6b7253a41966"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "7fe43c3ae02f9d93c8a81b1699ff0190d1933973e3f5aa04047e6b7253a41966"
       },
       "lastPageFetched": "2026-11-28",
@@ -28963,10 +29588,15 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 410"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 410"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -29012,6 +29642,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://wellfound.com/jobs/4261038-ui-ux-design-intern-cop-drop",
           "note": "Normal check HTTP 410;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://wellfound.com/jobs/4261038-ui-ux-design-intern-cop-drop",
+          "note": "Normal public check HTTP 410; no employer closure inferred."
         }
       ]
     },
@@ -29604,13 +30239,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "e19e509a60548f2aad0f28f3c15876a6560cc64ecce4b5f196571a6f641df1a1"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "5b927e027d42124b788a7e49f6d3007c7de0bc5dd5d1888b3151875f21737e68"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "5b927e027d42124b788a7e49f6d3007c7de0bc5dd5d1888b3151875f21737e68"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "dc714c506eee0b9bd8425285e0d4c55582bef24b0cbbe7643ef021161ce553be"
       },
       "lastPageFetched": "2026-11-28",
       "listingHistory": [
@@ -29803,12 +30444,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "e2eea269345dd142bb4683fdfcaaa3b593fce0c80db9f046c3941391538f3870"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "e2eea269345dd142bb4683fdfcaaa3b593fce0c80db9f046c3941391538f3870"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "e2eea269345dd142bb4683fdfcaaa3b593fce0c80db9f046c3941391538f3870"
       },
       "lastPageFetched": "2026-11-28",
@@ -30017,12 +30664,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "be66e7b9319b2b1de2e4d0b64fa20ebefcfad1258bf3595a6a68b195b095b6de"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "be66e7b9319b2b1de2e4d0b64fa20ebefcfad1258bf3595a6a68b195b095b6de"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "be66e7b9319b2b1de2e4d0b64fa20ebefcfad1258bf3595a6a68b195b095b6de"
       },
       "lastPageFetched": "2026-11-28",
@@ -30240,12 +30893,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "49744a12cf45dcd01f854aa307aaaad4fa47f0f3d9d648c24a5895c233a4019c"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "49744a12cf45dcd01f854aa307aaaad4fa47f0f3d9d648c24a5895c233a4019c"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "49744a12cf45dcd01f854aa307aaaad4fa47f0f3d9d648c24a5895c233a4019c"
       },
       "lastPageFetched": "2026-11-28",
@@ -30450,10 +31109,15 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 410"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 410"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 410"
       },
@@ -30488,6 +31152,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://wellfound.com/jobs/4225414-ui-ux-designer",
           "note": "Normal check HTTP 410;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://wellfound.com/jobs/4225414-ui-ux-designer",
+          "note": "Normal public check HTTP 410; no employer closure inferred."
         }
       ]
     },
@@ -30774,12 +31443,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "388b919ef0de19f6fcfc97e25d0f575c621129d7ffb9d3648042c0d571851499"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "388b919ef0de19f6fcfc97e25d0f575c621129d7ffb9d3648042c0d571851499"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "388b919ef0de19f6fcfc97e25d0f575c621129d7ffb9d3648042c0d571851499"
       },
       "lastPageFetched": "2026-11-28",
@@ -31229,10 +31904,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -31414,12 +32094,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "27538d906f4d7090fe6d2f2711e8be4d48f7bec03ea618d8fca19dcdc5de48e1"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "27538d906f4d7090fe6d2f2711e8be4d48f7bec03ea618d8fca19dcdc5de48e1"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "27538d906f4d7090fe6d2f2711e8be4d48f7bec03ea618d8fca19dcdc5de48e1"
       },
       "lastPageFetched": "2026-11-28",
@@ -31814,12 +32500,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "ad70d3a5d7f9e5c7b1594f7745a9f684044f87128f0e0b92455ab708344887c6"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "ad70d3a5d7f9e5c7b1594f7745a9f684044f87128f0e0b92455ab708344887c6"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ad70d3a5d7f9e5c7b1594f7745a9f684044f87128f0e0b92455ab708344887c6"
       },
       "lastPageFetched": "2026-11-28"
@@ -31974,13 +32666,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "5ea3ef084661a2789d53fed5b082d85923cd95b0b78a32513fa227c523238aa0"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "3de0668fe81eb31f2b569a56ac41543f27f3276589369d3675f9eaa463b8b3b4"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "3de0668fe81eb31f2b569a56ac41543f27f3276589369d3675f9eaa463b8b3b4"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "9d77f4a56559afbec907dcb0fb90a3a278a42103f2d80f4837130662a7f0ce64"
       },
       "lastPageFetched": "2026-11-28"
     },
@@ -32280,12 +32978,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "d4ab8218917f8d911a8a122b27b3efc89dec1a226c188b481d48d6a3040120f3"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "d4ab8218917f8d911a8a122b27b3efc89dec1a226c188b481d48d6a3040120f3"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "d4ab8218917f8d911a8a122b27b3efc89dec1a226c188b481d48d6a3040120f3"
       },
       "lastPageFetched": "2026-11-28",
@@ -32486,12 +33190,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "28976bd7a0c043f3e7ac811b28492792819f7a0b74c70190cd1f42bf2d4b4287"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "28976bd7a0c043f3e7ac811b28492792819f7a0b74c70190cd1f42bf2d4b4287"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "28976bd7a0c043f3e7ac811b28492792819f7a0b74c70190cd1f42bf2d4b4287"
       },
       "lastPageFetched": "2026-11-28",
@@ -32992,12 +33702,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "01c115eadbea9893cca339edc214415e23ec741fbcc122316763c44e8c00e37e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "01c115eadbea9893cca339edc214415e23ec741fbcc122316763c44e8c00e37e"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "01c115eadbea9893cca339edc214415e23ec741fbcc122316763c44e8c00e37e"
       },
       "lastPageFetched": "2026-11-28",
@@ -33145,12 +33861,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "deced9184ca7c2aff0303d5baa115f9b4f8855d0cdfb104a86a4c578ec59620c"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "deced9184ca7c2aff0303d5baa115f9b4f8855d0cdfb104a86a4c578ec59620c"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "deced9184ca7c2aff0303d5baa115f9b4f8855d0cdfb104a86a4c578ec59620c"
       },
       "lastPageFetched": "2026-11-28"
@@ -33287,10 +34009,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -33436,12 +34163,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "458492b92bbf8c50e388b60ad5760d06002f12131b2372d396f82541dc657cbf"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "ca223772d0694f32ee64337b5a1c5db5313e1e086b2758da28d4215a78b4ea4f"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ca223772d0694f32ee64337b5a1c5db5313e1e086b2758da28d4215a78b4ea4f"
       },
       "lastPageFetched": "2026-11-28",
@@ -33593,12 +34326,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "5402e5c8c4b2afe3e9e3b0854501d70303c04a0cd21dadaf7c483e6155778d24"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "5402e5c8c4b2afe3e9e3b0854501d70303c04a0cd21dadaf7c483e6155778d24"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "5402e5c8c4b2afe3e9e3b0854501d70303c04a0cd21dadaf7c483e6155778d24"
       },
       "lastPageFetched": "2026-11-28",
@@ -33740,12 +34479,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "ccc15dbf6a03746cbbb5e256aaa75223e72f0542759708d9940199384edc93af"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "ccc15dbf6a03746cbbb5e256aaa75223e72f0542759708d9940199384edc93af"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ccc15dbf6a03746cbbb5e256aaa75223e72f0542759708d9940199384edc93af"
       },
       "lastPageFetched": "2026-11-28",
@@ -33897,10 +34642,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -34282,13 +35032,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "458b029cda68d6dde19f181ba2a0bb375849946e787c78592beefeb529ebddcc"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "b1547c39e65260f3c62afe0405a0fb30f9f8b0b48c71728831a419e22ab52d56"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "b1547c39e65260f3c62afe0405a0fb30f9f8b0b48c71728831a419e22ab52d56"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "ac19c611a3b3bb16258fe83018e4d91cec198f838b1ae2ad192e8302f9e24501"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -34423,12 +35179,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "558d5dba035bc46feccd9f0dbf780f8dc841ae347fe5c5fee504d18ba3d0f06a"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "558d5dba035bc46feccd9f0dbf780f8dc841ae347fe5c5fee504d18ba3d0f06a"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "558d5dba035bc46feccd9f0dbf780f8dc841ae347fe5c5fee504d18ba3d0f06a"
       },
       "lastPageFetched": "2026-11-28",
@@ -34570,12 +35332,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "2dd01b7382b1755e5a56c7eea692d41493f2fe548066c1c5372aa5e0edcb55c8"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "2dd01b7382b1755e5a56c7eea692d41493f2fe548066c1c5372aa5e0edcb55c8"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "2dd01b7382b1755e5a56c7eea692d41493f2fe548066c1c5372aa5e0edcb55c8"
       },
       "lastPageFetched": "2026-11-28",
@@ -34711,12 +35479,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "0c42b2470d6b5d8850367913431a4ff9b1a955f193f8781acb3b6ec5cf58c066"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "0c42b2470d6b5d8850367913431a4ff9b1a955f193f8781acb3b6ec5cf58c066"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "0c42b2470d6b5d8850367913431a4ff9b1a955f193f8781acb3b6ec5cf58c066"
       },
       "lastPageFetched": "2026-11-28"
@@ -34845,12 +35619,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "9e365180b908fd3c3c147ac798b5c13bda24631bbd7e7076ec3462011eba47ae"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "9e365180b908fd3c3c147ac798b5c13bda24631bbd7e7076ec3462011eba47ae"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "9e365180b908fd3c3c147ac798b5c13bda24631bbd7e7076ec3462011eba47ae"
       },
       "lastPageFetched": "2026-11-28"
@@ -35062,12 +35842,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "6ece256e311c6d9ead651c7163e1797a632d3951dee44da3164d5f67f8329227"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "6ece256e311c6d9ead651c7163e1797a632d3951dee44da3164d5f67f8329227"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "6ece256e311c6d9ead651c7163e1797a632d3951dee44da3164d5f67f8329227"
       },
       "lastPageFetched": "2026-11-28"
@@ -35186,12 +35972,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "fe4c4c993cc3877a7ef8f3e04b1eeea17a067af431fb276c6344cb6aee55578e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "fe4c4c993cc3877a7ef8f3e04b1eeea17a067af431fb276c6344cb6aee55578e"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "fe4c4c993cc3877a7ef8f3e04b1eeea17a067af431fb276c6344cb6aee55578e"
       },
       "lastPageFetched": "2026-11-28"
@@ -35336,12 +36128,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "4d009e88f6da6126d0e2bb6601056b343b4c17b1ea04e4efd4bff7bd07c45883"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "4d009e88f6da6126d0e2bb6601056b343b4c17b1ea04e4efd4bff7bd07c45883"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "4d009e88f6da6126d0e2bb6601056b343b4c17b1ea04e4efd4bff7bd07c45883"
       },
       "lastPageFetched": "2026-11-28"
@@ -35467,10 +36265,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -35613,10 +36416,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -35765,13 +36573,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "385acb0240cef9b84909d7de7e23a6edeec566fe7ea53667f74691bb724463c9"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "url": "https://in.indeed.com/viewjob?jk=29168595803b161c",
+          "note": "Normal matching29168595803b161c independentlyread withApply andINR15–18k/month salary;oldprimarydd5d86affe937da3 explicitlyexpired. Cohort/joining stillunconfirmed."
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "url": "https://in.indeed.com/viewjob?jk=29168595803b161c",
-        "note": "Normal matching29168595803b161c independentlyread withApply andINR15–18k/month salary;oldprimarydd5d86affe937da3 explicitlyexpired. Cohort/joining stillunconfirmed."
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "6a7c7f2addaecaa69bcf518b6b6b15ec20856f349467b45c5449960bd8b37c53"
       },
       "lastPageFetched": "2026-11-28",
       "additionalSources": [
@@ -35970,12 +36784,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "c4dc9a72bc8a5e9f3094f0def7b6635ae7dad94c277778c8f70d02bf1a1694f3"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "5fa23e0554a110f9fd768505ec619a09a92b17c54b9258354666fedd11fee8cf"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "5fa23e0554a110f9fd768505ec619a09a92b17c54b9258354666fedd11fee8cf"
       },
       "lastPageFetched": "2026-11-28",
@@ -36120,13 +36940,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "d575bd3c53dd456da910b86c59481776e6908c9a6d91883d18c798cbd640319d"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "84359c38ef0f4d4443db6ab518ce8dc51920b7231bf4bab7ae2dc26c50f7ae5b"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "84359c38ef0f4d4443db6ab518ce8dc51920b7231bf4bab7ae2dc26c50f7ae5b"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "f1b1a94935444588dbc3a7cdbdec753a0495c57235c3bff10c293cf443b4dc72"
       },
       "lastPageFetched": "2026-11-28"
     },
@@ -36251,12 +37077,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "b74ffed49194761d823874d73d1dac59e81afb34335c8ace8d501d5876fe9db3"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "b74ffed49194761d823874d73d1dac59e81afb34335c8ace8d501d5876fe9db3"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "b74ffed49194761d823874d73d1dac59e81afb34335c8ace8d501d5876fe9db3"
       },
       "lastPageFetched": "2026-11-28"
@@ -36388,10 +37220,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -36516,13 +37353,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "22c358e4953008b73adb7cccdf79ea7e1a855397dc902ab7957e8125e73a4029"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "8ce202aec0369038c9c65759d2d1633947bb645cbd2761a9bf7943a138a22fb2"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "8ce202aec0369038c9c65759d2d1633947bb645cbd2761a9bf7943a138a22fb2"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "49ca25bfc794353740f43084ee77aa8565a83ceef24e716d09d8fef290829415"
       },
       "lastPageFetched": "2026-11-28"
     },
@@ -36635,13 +37478,19 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "e6ccba1231416764287c82815f3dbf66d41b8d4c99a0042287c21125c08b9709"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "ade4e4ae0b87e7bc7cf2dce9d505184cff01a33554e3e3428b4c2ffdbc62fd02"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "ade4e4ae0b87e7bc7cf2dce9d505184cff01a33554e3e3428b4c2ffdbc62fd02"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "b889196dae188ea5ddbff3802b74652ca10b105b865d788e2528d664c07ccbd2"
       },
       "lastPageFetched": "2026-11-28"
     },
@@ -36751,10 +37600,15 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 404"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -36784,6 +37638,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://we3vision.com/careers/ui-ux-designer",
           "note": "Normal check HTTP 404;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://we3vision.com/careers/ui-ux-designer",
+          "note": "Normal public check HTTP 404; no employer closure inferred."
         }
       ]
     },
@@ -36898,12 +37757,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "26ec83f53995fd25dfa822c1327a24a72f211ac5cd95a3d28a464739f730c0f7"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "26ec83f53995fd25dfa822c1327a24a72f211ac5cd95a3d28a464739f730c0f7"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "26ec83f53995fd25dfa822c1327a24a72f211ac5cd95a3d28a464739f730c0f7"
       },
       "lastPageFetched": "2026-11-28"
@@ -37013,12 +37878,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "8b82d5610a214c9556712e0ecd211b1ab1ab3829bff77f5c7f83ff07124ab589"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "8b82d5610a214c9556712e0ecd211b1ab1ab3829bff77f5c7f83ff07124ab589"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "8b82d5610a214c9556712e0ecd211b1ab1ab3829bff77f5c7f83ff07124ab589"
       },
       "lastPageFetched": "2026-11-28"
@@ -37138,10 +38009,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -37248,10 +38124,15 @@
           "checkedAt": "2026-12-03",
           "status": "missing",
           "note": "HTTP 404"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "missing",
+          "note": "HTTP 404"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "missing",
         "note": "HTTP 404"
       },
@@ -37281,6 +38162,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://in.indeed.com/viewjob?jk=bd9348158552cfce",
           "note": "Normal check HTTP 404;no employer closure inferred."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=bd9348158552cfce",
+          "note": "Normal public check HTTP 404; no employer closure inferred."
         }
       ]
     },
@@ -37415,10 +38301,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -37467,6 +38358,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "mailto:comming.hq@gmail.com",
           "note": "Originalactivity-derived21November remains within20November–4December window. Normalrestricted;no originaldate renewal fromcrawl."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://www.linkedin.com/posts/nishij0_hiring-uiux-productdesign-activity-7529988955732140032-jXIL",
+          "note": "Original21November is exactly14days before this5December research date and remains within the daily social cutoff today. Normal original read is restricted. No new post, original-date reset or accepting intake inferred; recheck6December before active recommendation."
         }
       ]
     },
@@ -37595,10 +38491,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -37702,12 +38603,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "793e7dafcd2bb8e5eaf949f5335ed2605ec697e9150d3f932db3f8d1ecc9573f"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
-        "status": "restricted",
-        "note": "Robots policy unavailable or disallows automated read"
+        "checkedAt": "2026-12-05",
+        "status": "fetched",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "96802c1e5cf5c88a92ea0fee866237da0b8f053496ca7fa224d6aa7545f50872"
       },
       "lastPageFetched": "2026-11-28",
       "researchObservations": [
@@ -37817,12 +38724,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "4b269f1839a3c56792bf0af5f55c804b5eaed4e8c8e393fb850b96304530faf5"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "4b269f1839a3c56792bf0af5f55c804b5eaed4e8c8e393fb850b96304530faf5"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "4b269f1839a3c56792bf0af5f55c804b5eaed4e8c8e393fb850b96304530faf5"
       },
       "lastPageFetched": "2026-11-28"
@@ -37928,12 +38841,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "a8ae76c86347bf8ee44615f569c2387055cc83c8a02324e2e9512b2ef28d7c95"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "a8ae76c86347bf8ee44615f569c2387055cc83c8a02324e2e9512b2ef28d7c95"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "a8ae76c86347bf8ee44615f569c2387055cc83c8a02324e2e9512b2ef28d7c95"
       },
       "lastPageFetched": "2026-11-28"
@@ -38244,12 +39163,18 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "cbf7fbf1079b93ebec9118f21da8b738c2c648f2628126754c6222957f9b8a5d"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "cbf7fbf1079b93ebec9118f21da8b738c2c648f2628126754c6222957f9b8a5d"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "cbf7fbf1079b93ebec9118f21da8b738c2c648f2628126754c6222957f9b8a5d"
       },
       "lastPageFetched": "2026-11-28"
@@ -38346,10 +39271,15 @@
           "checkedAt": "2026-12-03",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       }
@@ -38595,7 +39525,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -38622,6 +39552,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
         }
@@ -38706,9 +39641,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "cc1543ca6a80f5dfab519c1f553623417802b7f65968e1e6fe98d0f2497dd9a5"
       },
       "sourceCheckHistory": [
@@ -38740,6 +39675,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "cc1543ca6a80f5dfab519c1f553623417802b7f65968e1e6fe98d0f2497dd9a5"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "cc1543ca6a80f5dfab519c1f553623417802b7f65968e1e6fe98d0f2497dd9a5"
         }
       ],
@@ -38865,6 +39806,11 @@
           "checkedAt": "2026-12-04",
           "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdncizp_YQrsd6XN165F2GaBhPCpBGE53k6TrR2Rfs18WfPPA/viewform?usp=header",
           "note": "Exact publishedGoogleform stillredirectsclosedform andexplicitlyno longeracceptsresponses. Stablearchive retained,no company-widefilledroleclaim."
+        },
+        {
+          "checkedAt": "2026-12-05",
+          "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdncizp_YQrsd6XN165F2GaBhPCpBGE53k6TrR2Rfs18WfPPA/viewform?usp=header",
+          "note": "Normal published boAt form redirects to closedform and explicitly no longer accepts responses; archived advert remains historical. No employer-wide filled-role claim."
         }
       ],
       "sourceCheckHistory": [
@@ -39072,7 +40018,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -39099,6 +40045,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
         }
@@ -39160,9 +40111,9 @@
       "automationNotes": "No application, employer message, account access or form submission performed.",
       "duration": "1-month probation + 6-month internship;probation pay unconfirmed",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ec00bad27b2949824f8fbb8e6cf3583d19206c8ed964ddaad8acb7962f85abc5"
       },
       "sourceCheckHistory": [
@@ -39188,6 +40139,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "ec00bad27b2949824f8fbb8e6cf3583d19206c8ed964ddaad8acb7962f85abc5"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "ec00bad27b2949824f8fbb8e6cf3583d19206c8ed964ddaad8acb7962f85abc5"
         }
       ]
@@ -39259,9 +40216,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "5cb6184ce0fc3da01d370fe51794dd9c0f5746b139664196c3f1911e2d31c1a2"
       },
       "sourceCheckHistory": [
@@ -39287,6 +40244,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "5cb6184ce0fc3da01d370fe51794dd9c0f5746b139664196c3f1911e2d31c1a2"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "5cb6184ce0fc3da01d370fe51794dd9c0f5746b139664196c3f1911e2d31c1a2"
         }
       ]
@@ -39369,7 +40332,7 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
       },
@@ -39391,6 +40354,11 @@
         },
         {
           "checkedAt": "2026-12-03",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        },
+        {
+          "checkedAt": "2026-12-04",
           "status": "restricted",
           "note": "Robots policy unavailable or disallows automated read"
         }
@@ -39469,9 +40437,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ad51750d077eacf547aa348520d4278329f9625954d40a8ceff0c35dbc46375e"
       },
       "sourceCheckHistory": [
@@ -39498,6 +40466,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "dd1cee7bebacef17daf53792503e6dff667c6e5f8fc1c812631c34a81a276457"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "ad51750d077eacf547aa348520d4278329f9625954d40a8ceff0c35dbc46375e"
         }
       ]
     },
@@ -39577,9 +40551,9 @@
         "note": "Exact employer advert states monthly employment salary. Not an internship stipend, conversion, salary benchmark or received offer."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "b1ecf7c2421a74ffff1def92b68be29dec48e6bcbdfd1853cb5119d6035ce759"
       },
       "sourceCheckHistory": [
@@ -39599,6 +40573,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "b1ecf7c2421a74ffff1def92b68be29dec48e6bcbdfd1853cb5119d6035ce759"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "b1ecf7c2421a74ffff1def92b68be29dec48e6bcbdfd1853cb5119d6035ce759"
         }
       ]
@@ -39670,9 +40650,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "784544114abc4a336b7898787aa2e86f22c3962b80eed827012c9a25b8bb0c17"
       },
       "sourceCheckHistory": [
@@ -39692,6 +40672,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "784544114abc4a336b7898787aa2e86f22c3962b80eed827012c9a25b8bb0c17"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "784544114abc4a336b7898787aa2e86f22c3962b80eed827012c9a25b8bb0c17"
         }
       ]
@@ -39768,9 +40754,9 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "6ff27d7fd3ed72f2fb714f7bff7fd7d4d83d50f7fb5344287a0dedd8c2f5c76e"
       },
       "sourceCheckHistory": [
@@ -39790,6 +40776,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "6ff27d7fd3ed72f2fb714f7bff7fd7d4d83d50f7fb5344287a0dedd8c2f5c76e"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "6ff27d7fd3ed72f2fb714f7bff7fd7d4d83d50f7fb5344287a0dedd8c2f5c76e"
         }
       ]
@@ -39871,9 +40863,9 @@
       "applicationMethod": "Published exact employer role/form;manual submission only",
       "automationNotes": "No account,application,employer message or form submission performed.",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "43728dbc2594d59b6139e044fbc9ec9145027a5904883a9c4a0581f040b51f01"
       },
       "sourceCheckHistory": [
@@ -39893,6 +40885,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "43728dbc2594d59b6139e044fbc9ec9145027a5904883a9c4a0581f040b51f01"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "43728dbc2594d59b6139e044fbc9ec9145027a5904883a9c4a0581f040b51f01"
         }
       ]
@@ -39968,10 +40966,10 @@
       ],
       "duration": "6months",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
-        "contentHash": "6f13c620ac9f7ef805c50122f7da0c16077f8cdcf3453e7db9b6237c9302fc12"
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "ffcd01c034187ba79317e2a3c61b4a134c66ea7e39194e10b93cba62a3a8d04a"
       },
       "sourceCheckHistory": [
         {
@@ -39985,6 +40983,12 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "4451bf7952a9ecf6618f15b03b281d79985017682585226844e3cf3af1c02eeb"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "6f13c620ac9f7ef805c50122f7da0c16077f8cdcf3453e7db9b6237c9302fc12"
         }
       ]
     },
@@ -40072,9 +41076,9 @@
         "label": "Advertised employment salary: up to ₹5,00,000/year; lower bound not stated."
       },
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "00cc6f0bc4fbbde8e600639ec9a8dd4259580ba7df53287cb5fd7a1582a55d7c"
       },
       "sourceCheckHistory": [
@@ -40088,6 +41092,12 @@
           "checkedAt": "2026-12-03",
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
+          "contentHash": "00cc6f0bc4fbbde8e600639ec9a8dd4259580ba7df53287cb5fd7a1582a55d7c"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
           "contentHash": "00cc6f0bc4fbbde8e600639ec9a8dd4259580ba7df53287cb5fd7a1582a55d7c"
         }
       ]
@@ -40161,9 +41171,10 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
-        "status": "restricted",
-        "note": "Robots policy unavailable or disallows automated read"
+        "checkedAt": "2026-12-05",
+        "status": "fetched",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "6393b4eddff26457a4fb0e30fc56687900257fe4709c2071842f867533a5e932"
       },
       "sourceCheckHistory": [
         {
@@ -40171,6 +41182,11 @@
           "status": "fetched",
           "note": "Normal public response;access/shell alone isnot confirmation ofpay,cohort,intake,all requirements orapplication acceptance.",
           "contentHash": "6393b4eddff26457a4fb0e30fc56687900257fe4709c2071842f867533a5e932"
+        },
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
         }
       ]
     },
@@ -40243,10 +41259,17 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
-      }
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        }
+      ]
     },
     {
       "id": "linkedin-allen-visual-design-intern-4496924142",
@@ -40323,10 +41346,17 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "restricted",
         "note": "Robots policy unavailable or disallows automated read"
-      }
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-12-04",
+          "status": "restricted",
+          "note": "Robots policy unavailable or disallows automated read"
+        }
+      ]
     },
     {
       "id": "careers-honeywell-ux-intern-162363",
@@ -40409,11 +41439,19 @@
         }
       ],
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "7a23266ba6f58eb2c9920bad406be76cb7b5098283e0d43d2daf26b799a278f9"
-      }
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "7a23266ba6f58eb2c9920bad406be76cb7b5098283e0d43d2daf26b799a278f9"
+        }
+      ]
     },
     {
       "id": "unstop-sorai-product-strategy-design-1840464",
@@ -40495,11 +41533,19 @@
       "deadlineNote": "Visible Unstop registration cutoff00:00IST16December,not end-of-day16December.",
       "deadlineSourceUrl": "https://unstop.com/internships/founders-office-internship-product-strategy-design-school-of-responsible-ai-1840464/amp",
       "lastSourceCheck": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "status": "fetched",
-        "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
         "contentHash": "ad0a5ce0d5abc3659297d3aa7b1d06161d9e6fb187c6918e21329f07cf8cd8e8"
-      }
+      },
+      "sourceCheckHistory": [
+        {
+          "checkedAt": "2026-12-04",
+          "status": "fetched",
+          "note": "Normal public response;access/shell alone does not confirm all terms,current cohort,pay or application acceptance.",
+          "contentHash": "ad0a5ce0d5abc3659297d3aa7b1d06161d9e6fb187c6918e21329f07cf8cd8e8"
+        }
+      ]
     },
     {
       "id": "linkedin-xpentra-uiux-design-intern-4493817614",
@@ -40574,7 +41620,12 @@
           "checkedAt": "2026-12-04",
           "note": "Employer-published Q2Pay platform context;not independent legal ownership proof or separate vacancy."
         }
-      ]
+      ],
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-05",
+        "status": "restricted",
+        "note": "Robots policy unavailable or disallows automated read"
+      }
     },
     {
       "id": "indeed-fortune-uiux-intern-c3fb3cfb19688575",
@@ -40631,7 +41682,13 @@
       "tags": [
         "Current intake/student/joining to confirm"
       ],
-      "additionalSources": []
+      "additionalSources": [],
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-05",
+        "status": "fetched",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "9a5d6d1a923c4cf0d152c4a68da4fa42ae16a8c284ecdc0c6a6042ecd8515695"
+      }
     },
     {
       "id": "linkedin-millbrain-ux-design-intern-4483240567",
@@ -40698,7 +41755,12 @@
       "tags": [
         "Current intake/student/joining to confirm"
       ],
-      "additionalSources": []
+      "additionalSources": [],
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-05",
+        "status": "restricted",
+        "note": "Robots policy unavailable or disallows automated read"
+      }
     },
     {
       "id": "linkedin-event-horizon-uiux-intern-4433457571",
@@ -40761,7 +41823,12 @@
         "Current intake/student/joining to confirm",
         "Project pay;monthly minimum unverified"
       ],
-      "additionalSources": []
+      "additionalSources": [],
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-05",
+        "status": "restricted",
+        "note": "Robots policy unavailable or disallows automated read"
+      }
     },
     {
       "id": "linkedin-town-plan-map-uiux-intern-4493891653",
@@ -40841,7 +41908,12 @@
         "Pay and current intake to confirm"
       ],
       "applicationMethod": "Only published application routes;manual user submission",
-      "automationNotes": "Public research only;no application,message,OTP,account or form submission."
+      "automationNotes": "Public research only;no application,message,OTP,account or form submission.",
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-05",
+        "status": "restricted",
+        "note": "Robots policy unavailable or disallows automated read"
+      }
     },
     {
       "id": "careers-bda-uiux-intern-2160766c",
@@ -40910,7 +41982,13 @@
         "Pay and current intake to confirm"
       ],
       "applicationMethod": "Only published application routes;manual user submission",
-      "automationNotes": "Public research only;no application,message,OTP,account or form submission."
+      "automationNotes": "Public research only;no application,message,OTP,account or form submission.",
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-05",
+        "status": "fetched",
+        "note": "Normal public response; access or a shell alone does not confirm current cohort, all requirements, pay or application acceptance.",
+        "contentHash": "1d66d75afb7081cc201a865647cb780f66c9ea1c6aedd313ae3f9587dfcc04ea"
+      }
     },
     {
       "id": "linkedin-gamegenesis-web-uiux-intern-4495973604",
@@ -40979,7 +42057,12 @@
         "Pay and current intake to confirm"
       ],
       "applicationMethod": "Only published application routes;manual user submission",
-      "automationNotes": "Public research only;no application,message,OTP,account or form submission."
+      "automationNotes": "Public research only;no application,message,OTP,account or form submission.",
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-05",
+        "status": "restricted",
+        "note": "Robots policy unavailable or disallows automated read"
+      }
     }
   ]
 }
