@@ -1,3 +1,11 @@
+## 6 December 2026 — blocked research, no board refresh
+
+Read [the blocked-run handoff](RESEARCH_2026-12-06_BLOCKED.md) before the next refresh. Workspace startup failed andlarge listing-data GitHub writes repeatedly reset the execution runtime;branch checks confirmed no listing update. Only this documentation handoff was committed. No production deployment requested;live data/workbook remain the5December snapshot.
+
+Pending cleanup:archive AI Certs stable Internshala1793856702 afterlisted5December deadline andComming7529988955732140032 for15day social age,retaining all history andwithout employer-closure claims. No verified renewed eligible intake. Related AI CERTs LinkedIn4486523170 has Gandhinagar/Bengaluru conflict andunknown stipend/cohort.
+
+Independent internship/junior public discovery ran,butdurable receipts andprovisional accounting were lost inexecution resets. Required Python audit/generator/deadline/regional scripts,Excel/CSV workflow andlocal tests did notrun;no complete-pass/auditPASS claim. We-intern fee-cohort/expired-crosspost,TensorGo old original,UrbanHiring passed25November deadline andMailerMen below-floor evidence are sourced inlinked handoff,with unresolved next-check7December. Nudge existing junior andTcules separate fellowship remain conditional awareness. No neweligible role,company tier,UI,task,schedule,environment setting,private application state,application ormessage changes.
+
 ## 5 December daily research — published
 
 No new distinct eligible card verified. One explicit advert closure archived: Priberry Review Flows applications closed4December. AI Certs deadline5December retained through today;Comming21November is14days old today,not prematurely archived. Related insiderOne Bengaluru UXResearch40–60k/month6months saved as additional source to existing stable research card;no extra headcount/geography transfer. Existing Nudge junior exact Peerlist role rechecked;Globalli old ATS redirects to nine-job inventory without design role. No new junior card or reopening.
