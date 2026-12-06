@@ -8,6 +8,18 @@ Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The p
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
 
+## 6 December successful workspace retry — prepared for exact production publication
+
+This retry supersedes the blocked connector-only attempt below. Workspace became available;new actual receipts andnormal HTML saved durably outsideGit:/workspace/job-refresh-dec6-redo/. Supported Python generator/audits,Excel/CSV,npm/Python tests andbuild nowrun. Earlier blocked-run history retained,not erased.
+
+200 stable records /154active-held /46archived;122internships /32junior. AI Certs normal original explicitlyClosed forapplications after5December;Comming21Novemberderived/relative evidence now15days,archived forresearchage withoutemployerclosure. No newdistincteligible role orreopening. Moon3230matching trainee Indeed salaryundisclosed addedasrelatedsource,no transfer fromseparatelycurrent29168515–18k/month employment. AI CERTs relatedLinkedInGandhinagar/Bengaluru conflict notrenewedcohort. Tcules FIL programme separate;TensorGo original410/careersno designmatch remainsawareness.
+
+388companies,8384sources,57coverage rows(38updated),1158requirements. Regional64datedevents after19due checks,prior45exactpreserved;regionalagewaiver unchanged.151actualretryqueries (111plan+40adaptive),41successful receiptbatches;350dueURLs before72fixedqueries,155activepublicprimaryattempts. Python discoveryaccountingPASS670matches/397unresolvedincludingnoise;publicledger767/400unresolved,next7December. Fiveinternaltoolerrors normallyretried,rawerrors+replacementmanifest retained. No vacancy/completeness claim. [Report](public/data/collection-report.md).
+
+We-intern fee-cohort/expired-crosspost context needsseparaterenewedno-feeemployment;Supercode8–10kBengaluru belowfloor;Codeatrix exactoriginalclosed29October despitefreshmirrors;DBERT conflictingemployer/mode/pay;BastiKiPathshala mirrorone-monthterm/currentoriginalunverified. NewAusterePuneauthorpost2months old;InfiniteLocusjuniorGurugram outsideusualgeo,repostdateunknown. No studenteligibility,pay,companyrelationship orcurrentcohort invented.
+
+Exports regenerated;6JS testfiles,22Python tests,build,deadline(zero past/today),regional schema,accounting andpreservation pass. StableIDs/sourcehistory/payunits/requirementIDs/priorcoveragepolicies/reviewqueue/watchlist andbrowseroverridecompatibility retained. No UI/code,task,schedule,environment-setting,private-state,application,OTP ormessage changes. Production verification pending;branch push alone isnot publication.
+
 ## 5 December independent daily research — published
 
 No new distinct eligible card verified. Priberry Review Flows explicitly closed applications4December;one stable advert archived. AI Certs deadline5December retained through today;Comming21November remains within14days today. Related insiderOne Bengaluru UXResearch40–60k/month6months deduplicated into existing research card with geography caveat;Nudge existing junior0–2year Peerlist rechecked;Globalli old exact ATS now redirects to nine-job inventory without design role. No invented new headcount,salary,cohort or fit.
