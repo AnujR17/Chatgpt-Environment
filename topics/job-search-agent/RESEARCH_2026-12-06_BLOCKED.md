@@ -1,3 +1,5 @@
+**Resolved later on6December2026:** the workspace became available andthe complete retry was published successfully. Exact production data commit `564ad0d73196a5c6629405a9926255679cc0797d`,deployment `dpl_8Pan11UpGArANK9vS1yyMpBL9K2D`,READY withall11 livefiles matching. AI Certs andComming nowarchived,workbook/CSV regenerated,andrequired audits/tests/build/browser checks pass. See [current handoff](HANDOFF.md) and[retry report](app/public/data/collection-report.md). The blocked-attempt record below isretained ashistory,not current release status.
+
 # 6 December 2026 — blocked daily research handoff
 
 This is a partial-run handoff, not a feed refresh or completed research pass.

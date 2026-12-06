@@ -2,13 +2,13 @@
 
 Live board: https://chatgpt-environment.vercel.app
 
-Production is READY from `topic/job-search-agent` data commit `5bf6dc31d11270eecf0d13b625c246d0ee2c3f87`. Verified5December2026:200retained /156active-held /44archived roles,124internships /32junior,388companies;Regional sweeps45datedchecks. All11liveJSON/export files match exactcommit;browser checks pass. Protection unchanged;assistant remains removed.
+Production is READY from `topic/job-search-agent` data commit `564ad0d73196a5c6629405a9926255679cc0797d`. Verified6December2026:200retained /154active-held /46archived roles,122internships /32junior,388companies;Regional sweeps64datedchecks. All11liveJSON/export files match exactcommit;browser checks pass. Protection unchanged;assistant remains removed.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
 Personal internship discovery and application Kanban for Anuj. Primary GitHub owner: **AnujR17**. Deployment target: **Vercel**.
 
-## 6 December successful workspace retry — prepared for exact production publication
+## 6 December successful workspace retry — published
 
 This retry supersedes the blocked connector-only attempt below. Workspace became available;new actual receipts andnormal HTML saved durably outsideGit:/workspace/job-refresh-dec6-redo/. Supported Python generator/audits,Excel/CSV,npm/Python tests andbuild nowrun. Earlier blocked-run history retained,not erased.
 
@@ -18,7 +18,7 @@ This retry supersedes the blocked connector-only attempt below. Workspace became
 
 We-intern fee-cohort/expired-crosspost context needsseparaterenewedno-feeemployment;Supercode8–10kBengaluru belowfloor;Codeatrix exactoriginalclosed29October despitefreshmirrors;DBERT conflictingemployer/mode/pay;BastiKiPathshala mirrorone-monthterm/currentoriginalunverified. NewAusterePuneauthorpost2months old;InfiniteLocusjuniorGurugram outsideusualgeo,repostdateunknown. No studenteligibility,pay,companyrelationship orcurrentcohort invented.
 
-Exports regenerated;6JS testfiles,22Python tests,build,deadline(zero past/today),regional schema,accounting andpreservation pass. StableIDs/sourcehistory/payunits/requirementIDs/priorcoveragepolicies/reviewqueue/watchlist andbrowseroverridecompatibility retained. No UI/code,task,schedule,environment-setting,private-state,application,OTP ormessage changes. Production verification pending;branch push alone isnot publication.
+Exports regenerated;6JS testfiles,22Python tests,build,deadline(zero past/today),regional schema,accounting andpreservation pass. StableIDs/sourcehistory/payunits/requirementIDs/priorcoveragepolicies/reviewqueue/watchlist andbrowseroverridecompatibility retained. No UI/code,task,schedule,environment-setting,private-state,application,OTP ormessage changes. Production READY on exact data commit `564ad0d73196a5c6629405a9926255679cc0797d`,deployment `dpl_8Pan11UpGArANK9vS1yyMpBL9K2D`,verified6December2026 on the existing project/account/topic branch andproduction alias. All11 public JSON/export files returnHTTP200 andmatch exactcommit bytes,including the regenerated workbook andregional data. Live role-track checks pass at1440/390/320,with original employment salary units,archives,filters andsynthetic saved-stage/blacklist/notes preservation. Live regional deep-link/date/region/track/programme/status filters,64events,role drawer,timezone-safe dates andID/name blacklist/history checks pass at1440/1024/850/390/320. No runtime errors orsubmissions. Initial final synthetic-name check timedout while waitingforfeed loading;retry withshared publicGET cache/20second expectation inoutsideGit testcopy passed. No product/test-source change committed. Discover/regional fit;existingSources854px narrow overflow remains,desktop1440fits. Project protection,framework,Node24 anddefault authenticated scope unchanged;no teamId. One explicit production deployment forchanged research data. This documentation-only proof commit changes no feed andneeds no redeployment;publicreport remains the pre-deployment research snapshot.
 
 ## 5 December independent daily research — published
 
