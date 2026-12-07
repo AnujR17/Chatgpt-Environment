@@ -1,3 +1,7 @@
+## 7 December workspace retry — publication in progress
+
+203 retained roles /156 active-held /47 archived;123 internships /33 junior alternatives;391 companies;86 dated regional checks. Three new held records and one exact advert expiry;source history and original compensation units preserved. Supported discovery accounting PASS;exports regenerated. Exact production publication is being verified. [Research report](public/data/collection-report.md).
+
 # Design internship tracker
 
 Live board: https://chatgpt-environment.vercel.app

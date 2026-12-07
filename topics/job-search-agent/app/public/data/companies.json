@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-06",
+  "researchedAt": "2026-12-07",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -23505,7 +23505,7 @@
       "rationale": "Possible editable services-team preference from explicit early-career UI/UX work. Legal employer, paid/no-fee status, mentorship and current intake require confirmation; not workplace endorsement.",
       "careersUrl": "https://in.indeed.com/viewjob?jk=73215745dfd91098",
       "locationNote": "Irinjalakuda, Thrissur, Kerala, in person; not remote",
-      "openingStatus": "Readable original-platform internship; paid terms, duration and current student cohort unknown",
+      "openingStatus": "Normal exact Indeed advert explicitly states this job has expired. This archives this specific advert, not employer-wide hiring or a claim that it was filled. Stable requirements, compensation and source history remain.",
       "currentOpeningVerified": false,
       "payNote": "Exact advert says pay information not provided. No stipend amount or paid status inferred from other roles, training programmes or employer reputation.",
       "payConfidence": "Limited; inspect exact role evidence",
@@ -23514,7 +23514,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-18",
+      "researchedAt": "2026-12-07",
       "sources": [
         {
           "url": "https://in.indeed.com/viewjob?jk=73215745dfd91098",
@@ -23527,6 +23527,12 @@
           "label": "18 November public research",
           "checkedAt": "2026-11-18",
           "evidenceStatus": "Normal homepage client shell; indexed careers.php/contact.php routes 404. No original-site current recruitment or legal employer terms claimed verified."
+        },
+        {
+          "url": "https://in.indeed.com/viewjob?jk=73215745dfd91098",
+          "label": "Exact Indeed expiry notice",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Normal exact Indeed advert explicitly states this job has expired. This archives this specific advert, not employer-wide hiring or a claim that it was filled. Stable requirements, compensation and source history remain."
         }
       ],
       "roles": [
@@ -23568,7 +23574,13 @@
         "kind": "Exact public Indeed application route; not submitted",
         "sourceUrl": "https://in.indeed.com/viewjob?jk=73215745dfd91098"
       },
-      "website": "https://www.imitpark.com/"
+      "website": "https://www.imitpark.com/",
+      "researchHistory": [
+        {
+          "checkedAt": "2026-12-07",
+          "previousOpeningStatus": "Readable original-platform internship; paid terms, duration and current student cohort unknown"
+        }
+      ]
     },
     {
       "id": "bnp-group-events",
@@ -31191,7 +31203,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-12-06",
+      "researchedAt": "2026-12-07",
       "roles": [
         {
           "id": "tcules-fil-product-experience-fellowship",
@@ -31283,6 +31295,12 @@
           "checkedAt": "2026-12-06",
           "label": "Current fellowship programme recheck",
           "evidenceStatus": "6December normal current FIL application page remains readable andstates fixed monthly financial support,separate from employment,Ahmedabad in-person. Amount,duration,joining/current-student eligibility andno-fee terms unverified. No old DesignResidency duration/date orjob promise imported. No form submitted."
+        },
+        {
+          "url": "https://www.tcules.com/future-interfaces-lab/join",
+          "label": "Current programme recheck",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Normal current FIL join page remains open for next cohort;Ahmedabad in person,fixed monthly support amount/durationunknown,separate fellowship from employment,no job promise. No old residency dates or duration imported."
         }
       ],
       "nextAction": "Confirm current FIL amount(at least10k/month Gujarat,prefer15k+),duration,student/cohort,joining and written no-fee terms. Do not inherit three-monthResidency or six-monthsocialFIL duration into current original.",
@@ -31416,10 +31434,229 @@
         "kind": "Published careers/application route for its stated purpose;no message sent",
         "sourceUrl": "https://studiohuncho.com/careers"
       }
+    },
+    {
+      "id": "minerva-project",
+      "name": "Minerva Project",
+      "company": "Minerva Project",
+      "companyType": "Product company",
+      "sector": "Education software / Minerva Forum",
+      "focus": "Education software / Minerva Forum",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Sourced junior pathway on education software and acceptance of internship/coursework/personal design examples.",
+      "careersUrl": "https://minerva-project.breezy.hr/",
+      "locationNote": "Worldwide remote in advert; India engagement and overlap require confirmation.",
+      "openingStatus": "Current exact employer advert welcomes junior through senior; held for India contracting, working-hour overlap, current-student employment and application access.",
+      "currentOpeningVerified": true,
+      "payNote": "Exact employer ATS advert and its live inventory list a full-time worldwide remote Product Designer. It explicitly welcomes juniors with guidance and accepts internship, coursework or substantial personal projects. Direct public TinyFish fetch independently corroborates the body and annual range. Work-hour overlap to be agreed; India legal engagement and student employment not stated. Application extraction has no readable lines; vacancy labels have untranslated placeholders.",
+      "payConfidence": "High for advertised terms; conditional for individual eligibility and India contracting.",
+      "caveats": "Preference suggestion only; not hiring probability, workplace endorsement or job offer.",
+      "likelyRoles": [
+        "UX/UI Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-07",
+      "nextAction": "Verify India employment/contracting, required overlap, current-student full-time eligibility, joining and junior-specific annual offer range; ensure exact application form renders. Retain USD/year units.",
+      "roles": [
+        {
+          "id": "careers-minerva-project-product-designer-16caca3b823c",
+          "jobId": "careers-minerva-project-product-designer-16caca3b823c",
+          "title": "Product Designer — junior through senior, remote worldwide",
+          "seniority": "Junior / fresher",
+          "url": "https://minerva-project.breezy.hr/p/16caca3b823c-product-designer",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Exact employer ATS advert and its live inventory list a full-time worldwide remote Product Designer. It explicitly welcomes juniors with guidance and accepts internship, coursework or substantial personal projects. Direct public TinyFish fetch independently corroborates the body and annual range. Work-hour overlap to be agreed; India legal engagement and student employment not stated. Application extraction has no readable lines; vacancy labels have untranslated placeholders.",
+          "requirements": [
+            {
+              "id": "minerva-product-design-portfolio",
+              "text": "Provide one or two software-design projects explaining contribution, constraints, decisions and iteration; internship, coursework and substantial personal work are welcome.",
+              "sourceUrl": "https://minerva-project.breezy.hr/p/16caca3b823c-product-designer"
+            },
+            {
+              "id": "minerva-product-design-figma",
+              "text": "Working knowledge of Figma components and prototyping, accessibility and responsive web design.",
+              "sourceUrl": "https://minerva-project.breezy.hr/p/16caca3b823c-product-designer"
+            },
+            {
+              "id": "minerva-product-design-overlap",
+              "text": "Worldwide remote candidates must maintain regular working-hour overlap, with required window confirmed early.",
+              "sourceUrl": "https://minerva-project.breezy.hr/p/16caca3b823c-product-designer"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://minerva-project.breezy.hr/",
+          "label": "Public employer or role evidence",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Preference suggestion only; not hiring probability, workplace endorsement or job offer."
+        },
+        {
+          "url": "https://minerva-project.breezy.hr/p/16caca3b823c-product-designer",
+          "label": "Public employer or role evidence",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Preference suggestion only; not hiring probability, workplace endorsement or job offer."
+        }
+      ],
+      "contact": {
+        "url": "https://minerva-project.breezy.hr/",
+        "kind": "Published careers/application route only; no message sent",
+        "sourceUrl": "https://minerva-project.breezy.hr/"
+      }
+    },
+    {
+      "id": "sindhura-smart-interface",
+      "name": "Sindhura Smart Interface",
+      "company": "Sindhura Smart Interface",
+      "companyType": "Design/development services and education initiative",
+      "sector": "Digital products / UIUX teaching",
+      "focus": "Digital products / UIUX teaching",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "A related teaching opportunity for freshers; relevance depends on teaching preference and fixed stipend verification.",
+      "careersUrl": "https://sindhura.org/careers/openings",
+      "locationNote": "Remote India, part time, 20–25 hours/week in the Wellfound body.",
+      "openingStatus": "Matching current employer inventory and employer-authored Wellfound list a part-time UI/UX Design Instructor Intern. Fixed-pay conflict, student eligibility, joining and no-fee terms remain conditional.",
+      "currentOpeningVerified": true,
+      "payNote": "Employer-authored Wellfound body specifies INR 10,000–12,000/month, three months, 20–25 hours/week, remote India and final-year/recent-graduate eligibility. The header amount is separate from the explicit monthly body. The matching public employer inventory was readable through TinyFish and gives an absolute 8 December deadline; its relative days-left label is inconsistent with the check date. The exact employer role route returned a loading shell. A Jobsii mirror reports INR 8,000–10,000 fixed plus INR 3,000–5,000 incentives, so a guaranteed stipend floor remains disputed. Retry: normal Wellfound and Jobsii originals were saved; employer inventory separately fetched through public TinyFish. Normal employer detail is a loading shell. No fixed stipend guarantee inferred.",
+      "payConfidence": "Moderate; original inventory corroborates title/deadline, compensation conflict remains.",
+      "caveats": "Training delivery role; no evidence here that applicants must buy training. Verify no-fee engagement and guaranteed stipend directly.",
+      "likelyRoles": [
+        "UX/UI Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-07",
+      "nextAction": "Confirm guaranteed fixed monthly stipend of at least INR 10,000 despite the conflicting mirror; confirm student eligibility, the three-month teaching schedule, 20–25 hours/week, joining and no fees. Inspect the accepting application before the 8 December cutoff. This is a teaching alternative with part-time hours.",
+      "roles": [
+        {
+          "id": "wellfound-sindhura-uiux-instructor-intern-5153794",
+          "jobId": "wellfound-sindhura-uiux-instructor-intern-5153794",
+          "title": "UI/UX Design Instructor Intern — part time; compensation conflict",
+          "seniority": "Internship",
+          "url": "https://wellfound.com/jobs/5153794-ui-ux-design-instructor-intern",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Employer-authored Wellfound body specifies INR 10,000–12,000/month, three months, 20–25 hours/week, remote India and final-year/recent-graduate eligibility. The header amount is separate from the explicit monthly body. The matching public employer inventory was readable through TinyFish and gives an absolute 8 December deadline; its relative days-left label is inconsistent with the check date. The exact employer role route returned a loading shell. A Jobsii mirror reports INR 8,000–10,000 fixed plus INR 3,000–5,000 incentives, so a guaranteed stipend floor remains disputed. Retry: normal Wellfound and Jobsii originals were saved; employer inventory separately fetched through public TinyFish. Normal employer detail is a loading shell. No fixed stipend guarantee inferred.",
+          "requirements": [
+            {
+              "id": "ssi-instructor-teaching",
+              "text": "Prepare and deliver live or recorded UI/UX lessons and guide learner assignments.",
+              "sourceUrl": "https://wellfound.com/jobs/5153794-ui-ux-design-instructor-intern"
+            },
+            {
+              "id": "ssi-instructor-figma",
+              "text": "Demonstrate Figma Auto Layout, components, variants, wireframing and prototyping.",
+              "sourceUrl": "https://wellfound.com/jobs/5153794-ui-ux-design-instructor-intern"
+            },
+            {
+              "id": "ssi-instructor-student",
+              "text": "Final-year students, recent graduates and freshers may apply; teaching experience is not mandatory.",
+              "sourceUrl": "https://wellfound.com/jobs/5153794-ui-ux-design-instructor-intern"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://wellfound.com/jobs/5153794-ui-ux-design-instructor-intern",
+          "label": "Public employer or role evidence",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Training delivery role; no evidence here that applicants must buy training. Verify no-fee engagement and guaranteed stipend directly."
+        },
+        {
+          "url": "https://sindhura.org/careers/openings",
+          "label": "Public employer or role evidence",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Training delivery role; no evidence here that applicants must buy training. Verify no-fee engagement and guaranteed stipend directly."
+        }
+      ],
+      "contact": {
+        "url": "https://sindhura.org/careers/openings",
+        "kind": "Published careers/application route only; no message sent",
+        "sourceUrl": "https://sindhura.org/careers/openings"
+      }
+    },
+    {
+      "id": "kalvium",
+      "name": "Kalvium",
+      "company": "Kalvium",
+      "companyType": "Product company",
+      "sector": "Education software for students, mentors and university partners",
+      "focus": "Education software for students, mentors and university partners",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Sourced early-career product-design work on education software; portfolio process and freshers accepted.",
+      "careersUrl": "https://hiring.kalvium.org/",
+      "locationNote": "Bengaluru office, six days per week.",
+      "openingStatus": "Exact product-design internship advert lists7December deadline,25k/month,sixmonths,Bengaluru office;sixdays/week. Student/joining/application andno-fee terms conditional.",
+      "currentOpeningVerified": true,
+      "payNote": "Normal employer inventory and exact role both now state apply by 7 December 2026, 11:59 pm, INR 25,000/month, six months and six office days per week in Bengaluru. Earlier cached public extract showed 3 December; that observation is retained as history, not silently replaced. The page does not explicitly label the cutoff timezone. Published application redirects to Google sign-in; no sign-in or submission performed. Freshers and college/personal/concept projects accepted. Current-student cohort, joining, accepting signed-in application and no-fee engagement still require confirmation. A 25–30k mirror does not override the original 25k.",
+      "payConfidence": "High for listed role terms, conditional for cohort and joining.",
+      "caveats": "Suggested preference only, not hiring probability, workplace endorsement or job offer.",
+      "likelyRoles": [
+        "UX/UI Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-07",
+      "nextAction": "Review today before the published 11:59 pm cutoff; confirm timezone, current-student full-time eligibility, six-month/six-day office schedule, joining and no fees. Application requires Google sign-in; user must review and submit manually.",
+      "roles": [
+        {
+          "id": "careers-kalvium-product-design-intern-202611001",
+          "jobId": "careers-kalvium-product-design-intern-202611001",
+          "title": "Product Design Intern — six months, Bengaluru office",
+          "seniority": "Internship",
+          "url": "https://hiring.kalvium.org/202611001",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Normal employer inventory and exact role both now state apply by 7 December 2026, 11:59 pm, INR 25,000/month, six months and six office days per week in Bengaluru. Earlier cached public extract showed 3 December; that observation is retained as history, not silently replaced. The page does not explicitly label the cutoff timezone. Published application redirects to Google sign-in; no sign-in or submission performed. Freshers and college/personal/concept projects accepted. Current-student cohort, joining, accepting signed-in application and no-fee engagement still require confirmation. A 25–30k mirror does not override the original 25k.",
+          "requirements": [
+            {
+              "id": "kalvium-process-portfolio",
+              "text": "One to three college, personal or concept projects showing reasoning and process; freshers and diverse academic backgrounds accepted.",
+              "sourceUrl": "https://hiring.kalvium.org/202611001"
+            },
+            {
+              "id": "kalvium-research-ai-prototyping",
+              "text": "Research student and mentor needs, map journeys, prototype and test ideas; use AI tools critically and collaborate with engineering.",
+              "sourceUrl": "https://hiring.kalvium.org/202611001"
+            },
+            {
+              "id": "kalvium-office-term",
+              "text": "Bengaluru office, six months, six days per week; INR 25,000/month.",
+              "sourceUrl": "https://hiring.kalvium.org/202611001"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hiring.kalvium.org/",
+          "label": "Public employer or role evidence",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Suggested preference only, not hiring probability, workplace endorsement or job offer."
+        },
+        {
+          "url": "https://hiring.kalvium.org/202611001",
+          "label": "Public employer or role evidence",
+          "checkedAt": "2026-12-07",
+          "evidenceStatus": "Suggested preference only, not hiring probability, workplace endorsement or job offer."
+        }
+      ],
+      "contact": {
+        "url": "https://hiring.kalvium.org/",
+        "kind": "Published careers/application route only; no message sent",
+        "sourceUrl": "https://hiring.kalvium.org/"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-06",
+    "researchedAt": "2026-12-07",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
@@ -31427,6 +31664,6 @@
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-06"
+    "lastResearchRefresh": "2026-12-07"
   }
 }

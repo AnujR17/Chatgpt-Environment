@@ -1,3 +1,5 @@
+> Resolved later on 7 December: the workspace became usable. A separate retry with new durable receipts and supported audits prepared the listing feeds for exact production publication. See HANDOFF.md for the final deployment proof. The earlier failure and observations below are preserved; Kalvium normal direct employer pages now show a 7 December deadline, superseding the earlier cached 3 December observation.
+
 # 7 December 2026 — research findings, publication blocked
 
 This is an incomplete research attempt, not a completed refresh. The shell reports the selected environment unavailable. A wait-for-environment call explicitly failed with “failed to query executor configuration capabilities”. A later configuration status reported running/connected but the shell still failed. No environment configuration was changed.

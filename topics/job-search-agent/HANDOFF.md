@@ -1,3 +1,7 @@
+## 7 December successful workspace retry — publication in progress
+
+Three held roles added: Kalvium employer202611001, current direct7December deadline and INR25,000/month; Sindhura part-time teaching internship with fixed-pay conflict; Minerva worldwide junior-through-senior employment at USD70,000–125,000/year. One exact IMIT Park Indeed expiry archived. All prior IDs, source/pay/requirement history and regional checks preserved. Earlier blocked attempt is superseded by this retry, which has new durable receipts and supported audit PASS. Full validation and exact production proof are recorded after deployment. No UI, private-state, schedule, application or message changes. [Research report](app/public/data/collection-report.md).
+
 ## 7 December 2026 — research follow-through, publication blocked
 
 Read [the blocked-run report](RESEARCH_2026-12-07_BLOCKED.md) and [pending public draft records](RESEARCH_2026-12-07_PENDING.json). The cloud shell remained unavailable despite a later connected configuration status. The supported generator, audits, exports and build could not run, and durable outside-Git receipts were not saved. This is not a completed refresh. Public feeds and production remain on the verified 6 December data commit 564ad0d73196a5c6629405a9926255679cc0797d. No deployment is needed for these handoff-only changes.
