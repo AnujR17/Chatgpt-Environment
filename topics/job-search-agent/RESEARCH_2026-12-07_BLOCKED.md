@@ -1,4 +1,4 @@
-> Resolved later on 7 December: the workspace became usable. A separate retry with new durable receipts and supported audits prepared the listing feeds for exact production publication. See HANDOFF.md for the final deployment proof. The earlier failure and observations below are preserved; Kalvium normal direct employer pages now show a 7 December deadline, superseding the earlier cached 3 December observation.
+> Resolved later on 7 December: the workspace became usable. A separate retry with new durable receipts and supported audits prepared the listing feeds for exact production publication. Production now serves a09400330ceb6eb76dbca857bff8ec571077c27b, READY in dpl_3sJNADqVVWxz8fAiGNmyK5SqEcKk, with all11live files matching. See HANDOFF.md for final deployment and browser proof. The earlier failure and observations below are preserved; Kalvium normal direct employer pages now show a 7 December deadline, superseding the earlier cached 3 December observation.
 
 # 7 December 2026 — research findings, publication blocked
 

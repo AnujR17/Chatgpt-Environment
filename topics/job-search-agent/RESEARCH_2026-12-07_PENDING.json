@@ -3,7 +3,7 @@
   "kind": "Public research handoff — reviewed roles imported into feed during workspace retry",
   "checkedAt": "2026-12-07",
   "nextCheck": "2026-12-08",
-  "publicationStatus": "reviewed_and_imported_during_workspace_retry",
+  "publicationStatus": "published",
   "limits": "Historical pending draft preserved. See current jobs.json, companies.json and HANDOFF.md for reviewed feed records, source limitations and publication proof.",
   "roles": [
     {
@@ -164,5 +164,7 @@
         "https://sindhura.org/careers/openings"
       ]
     }
-  ]
+  ],
+  "productionCommit": "a09400330ceb6eb76dbca857bff8ec571077c27b",
+  "productionDeployment": "dpl_3sJNADqVVWxz8fAiGNmyK5SqEcKk"
 }
