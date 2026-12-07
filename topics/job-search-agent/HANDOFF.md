@@ -1,3 +1,11 @@
+## 7 December 2026 — research follow-through, publication blocked
+
+Read [the blocked-run report](RESEARCH_2026-12-07_BLOCKED.md) and [pending public draft records](RESEARCH_2026-12-07_PENDING.json). The cloud shell remained unavailable despite a later connected configuration status. The supported generator, audits, exports and build could not run, and durable outside-Git receipts were not saved. This is not a completed refresh. Public feeds and production remain on the verified 6 December data commit 564ad0d73196a5c6629405a9926255679cc0797d. No deployment is needed for these handoff-only changes.
+
+Time-sensitive: the retained insiderOne UX Research advert has a 7 December deadline; do not archive before its actual cutoff. Sindhura's employer inventory says 8 December, while Wellfound's INR 10,000–12,000/month conflicts with a mirror's INR 8,000–10,000 fixed plus incentives. It is a part-time UI/UX teaching alternative pending verification. Minerva's exact worldwide remote Product Designer advert welcomes juniors through seniors and lists USD 70,000–125,000/year; India contracting, overlap, student employment and application rendering remain conditional. Drafts are not active feed records.
+
+Kalvium's exact 202611001 deadline was 3 December. Gleamx's exact Indeed advert is expired and lists INR 8,000/month; Welty explicitly says unpaid. No original dates were reset, eligible intake invented, or private state, applications or messages changed. Retry unresolved checks on 8 December and earlier where deadlines require it.
+
 ## 6 December successful workspace retry — published
 
 This retry supersedes the blocked connector-only attempt below. Workspace became available;new actual receipts andnormal HTML saved durably outsideGit:/workspace/job-refresh-dec6-redo/. Supported Python generator/audits,Excel/CSV,npm/Python tests andbuild nowrun. Earlier blocked-run history retained,not erased.
