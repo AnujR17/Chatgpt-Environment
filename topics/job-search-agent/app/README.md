@@ -1,3 +1,15 @@
+## 8 December research — prepared for exact-commit publication
+
+Four new employer-original held internships: ThisUX Chennai (pay/duration unknown); Vel Labs Bengaluru30–60kINR/month3–6months with prior-internship and broad product/AI/design/analytics scope; Vestval Mumbai/remoteIndia paidamountunknown; Alokknight remote3–6months48hours/week paidamountunknown. Kalvium exact employer explicitly closed after7December archived. Existing insiderOne UXResearch card now restricted to current related Bengaluru source,31January deadline;old India-wide7December source historical. Sindhura8December deadline and fixed-pay conflict remain held.
+
+Independent junior checks produced no additional verified card: Arrow3–5years,ENFLIX2–3years/exact410,Premia/Jobgether/IxDF404,Solvix employment-versus-training/no-fee/schedule/student terms unresolved,HuptechWeb originalempty/indexed2024. No title-only fresher eligibility or salary-to-stipend conversion. New Possible company suggestions for the four employers; Tcules FIL remains separate supported-amount-unknown Ahmedabad fellowship.
+
+207retained /159active-held /48archived;126internships /33junior;395companies;116dated regional events,all86prior preserved.141actual queries,27rate-limited attempts saved and successfully retried;419dueURL attempts before fixed targets;155activepublicprimary attempts. Supported accountingPASS511supplied matches/286unresolved includingnoise;publicledger1020/531unresolved,next9December. Raw receipts/HTML/adapter/decisions/proofs outsideGit:/workspace/job-refresh-dec8/. No paid deep research,metered browser sweep,topup orauto-reload change. Wallet observed unchanged8.860928USD at01:26:49Z and01:41:21Z;observation isnot an account-wide usage audit.
+
+Validation:6JS testfiles,22Python tests,build,deadline/schema/accounting andpreservation pass;Excel/CSV regenerated. No active past deadline;Sindhura remains due today. Production verification follows below when complete.
+
+Research remains public-only,best-effort. No privateprofile/state/application changes,UI/code,schedule/environment changes ormessages. Regional social-age waiver scoped separately;no closed cohort revived. [Report](public/data/collection-report.md).
+
 ## 7 December successful workspace retry — published
 
 Production is READY on exact data commit `a09400330ceb6eb76dbca857bff8ec571077c27b`, deployment `dpl_3sJNADqVVWxz8fAiGNmyK5SqEcKk`, verified 7 December 2026 on the existing project, account, topic branch and production alias. All 11 live feed/export files return HTTP200 and match exact commit bytes; the default jobs URL without a query parameter also matches. Project protection, Vite settings and Node24 remain unchanged. One explicit deployment served the changed researched data. This documentation-only proof update needs no redeployment.
