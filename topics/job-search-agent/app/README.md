@@ -1,4 +1,8 @@
-## 8 December research — prepared for exact-commit publication
+## 8 December research — published
+
+Production is READY on exact data commit `0c09a59ce075e9adcd02dcd52a2b060e714b0705`, deployment `dpl_AVPDPziH6ggz3W23KBikAkNhixfy`, verified8December2026 on the existing project/account/topic branch andproduction alias. All11live feed/export files returnHTTP200 andmatch exactcommit bytes;default jobs URL withoutquery also matches. Project protection,Vite/Node24 andexisting connection unchanged;default scope,no teamId. One explicit production deployment;this documentation-only proof needsno redeploy.
+
+Live role tracks pass at1440/390/320:independent sections,keyboard/filters,annual units,archives andsynthetic applied/blacklist/notes preservation. Live regional page passes at1440/1024/850/390/320:116datedchecks,region/date/track/programme/status filters,drawers,timezone-safe dates andsynthetic ID/name blacklist/history. No runtimeerrors orsubmissions. The outsideGit regional harness now respects schema-optional companyId onawareness checks andexpects8December;no UI/test-source change committed. Discover/regional fit;existingSources814px narrow content overflow remains,desktop1440fits. No localserver started. Proofs outsideGit:/workspace/job-refresh-dec8/.
 
 Four new employer-original held internships: ThisUX Chennai (pay/duration unknown); Vel Labs Bengaluru30–60kINR/month3–6months with prior-internship and broad product/AI/design/analytics scope; Vestval Mumbai/remoteIndia paidamountunknown; Alokknight remote3–6months48hours/week paidamountunknown. Kalvium exact employer explicitly closed after7December archived. Existing insiderOne UXResearch card now restricted to current related Bengaluru source,31January deadline;old India-wide7December source historical. Sindhura8December deadline and fixed-pay conflict remain held.
 
@@ -6,7 +10,7 @@ Independent junior checks produced no additional verified card: Arrow3–5years,
 
 207retained /159active-held /48archived;126internships /33junior;395companies;116dated regional events,all86prior preserved.141actual queries,27rate-limited attempts saved and successfully retried;419dueURL attempts before fixed targets;155activepublicprimary attempts. Supported accountingPASS511supplied matches/286unresolved includingnoise;publicledger1020/531unresolved,next9December. Raw receipts/HTML/adapter/decisions/proofs outsideGit:/workspace/job-refresh-dec8/. No paid deep research,metered browser sweep,topup orauto-reload change. Wallet observed unchanged8.860928USD at01:26:49Z and01:41:21Z;observation isnot an account-wide usage audit.
 
-Validation:6JS testfiles,22Python tests,build,deadline/schema/accounting andpreservation pass;Excel/CSV regenerated. No active past deadline;Sindhura remains due today. Production verification follows below when complete.
+Validation:6JS testfiles,22Python tests,build,deadline/schema/accounting andpreservation pass;Excel/CSV regenerated. No active past deadline;Sindhura remains due today. Production andlivebrowser verification passed;seeabove.
 
 Research remains public-only,best-effort. No privateprofile/state/application changes,UI/code,schedule/environment changes ormessages. Regional social-age waiver scoped separately;no closed cohort revived. [Report](public/data/collection-report.md).
 
@@ -26,7 +30,7 @@ The prior failure was cloud startup followed by a sandbox loopback-proxy restric
 
 Live board: https://chatgpt-environment.vercel.app
 
-Production is READY from `topic/job-search-agent` data commit `a09400330ceb6eb76dbca857bff8ec571077c27b`. Verified 7 December 2026:203 retained /156 active-held /47 archived roles,123 internships /33 junior,391 companies;Regional sweeps86 dated checks. All11liveJSON/export files match exactcommit;live browser checks pass. Protection unchanged;assistant remains removed.
+Production is READY from `topic/job-search-agent` data commit `0c09a59ce075e9adcd02dcd52a2b060e714b0705`. Verified8December2026:207retained /159active-held /48archived roles,126internships /33junior,395companies;Regional sweeps116datedchecks. All11liveJSON/export files match exactcommit;live browser checks pass. Protection unchanged;assistant remains removed.
 
 Publish source: `topic/job-search-agent` in `AnujR17/Chatgpt-Environment`. The public link above serves that branch's published build. Automatic preview deployments are disabled for this Vercel project so unrelated topic branches do not attempt to build the job board.
 
