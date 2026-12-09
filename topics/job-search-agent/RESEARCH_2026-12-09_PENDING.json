@@ -1,0 +1,867 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-09",
+  "status": "blocked; unaudited handoff only,not an active feed or completed research pass",
+  "runtimeFailure": "failed to query executor configuration capabilities; shell unavailable and wait_for_environment explicitly failed",
+  "publicationFailure": "Vercel get_project and get_deployment returned MCP-32603 Internal error,including normal read retry",
+  "baseBranch": "topic/job-search-agent",
+  "baseCommit": "88ef930100b17fffd5dc76eebca1da0a9bb07de9",
+  "lastVerifiedProductionDataCommit": "0c09a59ce075e9adcd02dcd52a2b060e714b0705",
+  "lastVerifiedProductionDate": "2026-12-08",
+  "proposedRetirements": [
+    {
+      "id": "wellfound-sindhura-uiux-instructor-intern-5153794",
+      "status": "closed",
+      "listingVerification": "research-deadline-passed",
+      "reason": "Retained employer inventory deadline8December2026 has passed.9December public extraction is a loading shell;exact Wellfound read bot_blocked. No renewed eligible intake verified. This supports a research-deadline archive proposal,not an employer-closure claim.",
+      "retain": "Stable ID,original8December deadline,source/pay/requirement history and browser-local override compatibility. Do not claim employer closure."
+    }
+  ],
+  "newRoleDrafts": [],
+  "checks": [
+    {
+      "company": "Sindhura Smart Interface",
+      "jobId": "wellfound-sindhura-uiux-instructor-intern-5153794",
+      "roleTrack": "Internship",
+      "disposition": "historical",
+      "sourceUrl": "https://sindhura.org/careers/openings",
+      "reason": "Retained employer inventory deadline8December2026 has passed.9December public extraction is a loading shell;exact Wellfound read bot_blocked. No renewed eligible intake verified. This supports a research-deadline archive proposal,not an employer-closure claim.",
+      "nextAction": "Archive the stable record for passed stated deadline while retaining pay conflict,requirements,sources and private-stage compatibility;reopen only for independently verified renewed eligible intake.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Vel Labs",
+      "jobId": "careers-vel-labs-product-intern",
+      "roleTrack": "Internship",
+      "disposition": "duplicate",
+      "sourceUrl": "https://vellabs.in/careers/product-intern",
+      "reason": "Public employer-page extract still states Bengaluru office,3–6months,INR30,000–60,000/month and at least one prior relevant internship. Broad product/AI/design/analytics role,not pure UX. No new role or posting date.",
+      "nextAction": "Confirm current-student employment,joining,no fees,written pay and office schedule.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "ThisUX",
+      "jobId": "careers-thisux-product-design-intern",
+      "roleTrack": "Internship",
+      "disposition": "duplicate",
+      "sourceUrl": "https://thisux.com/careers/product-designer",
+      "reason": "Employer role remains readable;flows,Figma components,prototyping and2–3process-led projects. Stipend,duration,attendance andstudent/joining terms undisclosed;not a new discovery.",
+      "nextAction": "Confirm paid/no-fee Chennai terms and fixed INR15,000/month minimum,duration and student cohort.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Vestval",
+      "jobId": "careers-vestval-uiux-design-intern",
+      "roleTrack": "Internship",
+      "disposition": "duplicate",
+      "sourceUrl": "https://vestval.com/careers/ui-ux-design-intern",
+      "reason": "Employer role still says monthly stipend discussed at offer stage;no amount. Enterprise product design,accessibility and engineering collaboration. No original publication or current-student acceptance established.",
+      "nextAction": "Confirm remoteIndia option,applicable fixed stipend floor,duration,hours,no fees and student/joining terms.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Alokknight Technologies",
+      "jobId": "careers-alokknight-uiux-design-intern",
+      "roleTrack": "Internship",
+      "disposition": "duplicate",
+      "sourceUrl": "https://alokknight.com/careers/ui-ux-design-intern",
+      "reason": "Employer role still states paid amountunknown,remote/Lucknow,3–6months,48hours/weekMonday–Saturday,student projects accepted. Only job-page form accepted;no application/message sent.",
+      "nextAction": "Confirm remoteIndia eligibility,fixed stipend at least10kINR/month,no fees,48hour student schedule and task conditions.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "TradeTrust",
+      "jobId": "careers-tradetrust-uiux-design-intern-1012",
+      "roleTrack": "Internship",
+      "disposition": "duplicate",
+      "sourceUrl": "https://www.tradetrust.in/careers/ui-ux-designer-intern",
+      "reason": "Exact employer role remains readable:Surat-based collaboration,3–6months,source/catalog/order journeys,Figma,edge states/accessibility and handoff. Stipend and schedule discussed during selection,no amount.",
+      "nextAction": "Confirm fixed stipend at least10kINR/month,hybrid attendance,student eligibility,joining,no fees and hours.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Arihant AI",
+      "jobId": "careers-arihantai-uiux-product-intern-85",
+      "roleTrack": "Internship",
+      "disposition": "duplicate",
+      "sourceUrl": "https://arihantai.com/jobs/uiux-product-design-internship-web-mobile-ai-systems-85",
+      "reason": "Employer role readable:Ahmedabad onsite,6or12months,two positions,final-year students/recentgraduates;M.Des/B.Des/B.Tech among listed disciplines. Monthly stipend discussed per policy,no amount. No original date established.",
+      "nextAction": "Confirm six-month student route,joining,guaranteed monthly pay at least10k,no unpaid option/fees and broad AI/motion/design-system duties.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Onething Design",
+      "jobId": "careers-onething-product-design-intern-gurgaon",
+      "roleTrack": "Internship",
+      "disposition": "duplicate",
+      "sourceUrl": "https://www.onething.design/careers/product-design-intern-gurgaon",
+      "reason": "Exact employer extract still states15kINR/month,four office days,Wednesdayhome,10am–7pm. This is the named Gurgaon exception,not a broader NCR eligibility change.",
+      "nextAction": "Match existing stable ID on resume;confirm student cohort,duration,joining and relocation before recommendation.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Tcules",
+      "roleTrack": "Programme",
+      "disposition": "watchlist",
+      "sourceUrl": "https://www.tcules.com/future-interfaces-lab/join",
+      "reason": "Employer original still opens next-cohort FIL applications,in-personAhmedabad,fixed monthly financial support amount/durationunknown. Fellowship separate from employment,not a job promise.",
+      "nextAction": "Confirm support amount,duration,student eligibility,joining and programme terms;do not import old residency dates.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "EvolutionCo",
+      "jobId": "indeed-evolutionco-junior-ux-04139a287a9fd750",
+      "roleTrack": "Junior / fresher",
+      "disposition": "duplicate",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=04139a287a9fd750",
+      "reason": "Exact public Indeed extract states up toINR500,000/year,full-timeMarolMumbai onsite and1+year professional UX/Product/UIUX experience. Not a fresher guarantee;no monthly stipend conversion or new card.",
+      "nextAction": "Confirm professional-experience requirement,current-student full-time eligibility,joining and original annual salary;do not treat resume projects as professional years.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "TechGlora / Transket",
+      "jobId": "linkedin-techglora-transket-junior-design-4491479532",
+      "roleTrack": "Junior / fresher",
+      "disposition": "unresolved",
+      "sourceUrl": "https://www.naukri.com/job-listings-ai-prompt-engineer-ui-ux-designer-product-designer-techglora-integrated-it-services-remote-0-to-1-years-211126502972",
+      "reason": "Newly encountered indexed Naukri exact ID says remote0–1year AIprompt/UIUX/ProductDesigner atTechGlora. Original Naukri not read. ClientTransket identity/same-requisition relation not established in this snippet;do not append as confirmed crosspost yet.",
+      "nextAction": "Read permitted employer corroboration and establish exact client/requisition,employment vs internship,current intake,original pay unit and current-student/joining terms.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "AiDash",
+      "roleTrack": "Internship",
+      "disposition": "unresolved",
+      "sourceUrl": "https://jobs.lever.co/aidash/52d448e4-5e98-45c5-a951-4fca44fa97ef",
+      "reason": "Exact original fetch bot_blocked. Indexed same-role references include a19January2024freshers mirror and old uiuxjobsboard. Current intake,stipend and original publication not verified;no fresh vacancy inferred.",
+      "nextAction": "Find separately current employer inventory/requisition and eligible Bengaluru cohort,pay and student terms.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Wayground / Skillet",
+      "roleTrack": "Internship",
+      "disposition": "historical",
+      "sourceUrl": "https://jobs.lever.co/Wayground/a8ff901b-ffb9-4fbd-a97d-5006a02796b8",
+      "reason": "Original Lever fetch bot_blocked. Exact BuiltIn10454702 says removed2September2026;matching Prosple explicitlyOpportunityexpired. Relevant academic-project scope is historical,not current intake or original employer-closure proof.",
+      "additionalSources": [
+        "https://builtin.com/job/product-design-intern-skillet/10454702",
+        "https://in.prosple.com/graduate-employers/wayground/jobs-internships/product-design-intern-skillet"
+      ],
+      "nextAction": "Require separately current renewed employer intake before recommendation.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Revvity",
+      "roleTrack": "Internship",
+      "disposition": "historical",
+      "sourceUrl": "https://builtinpune.in/job/ux-intern/11787688",
+      "reason": "Exact BuiltInPune UXIntern detail explicitly says removed29October2026 and Mumbai office. Site city domain is not role location;questionnaire/Workday instructions are historical.",
+      "nextAction": "Find current original employer requisition and paid student cohort before recommending;do not submit old form.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Brainybuzz",
+      "roleTrack": "Internship",
+      "disposition": "unresolved",
+      "sourceUrl": "https://www.naukri.com/job-listings-figma-designer-intern-brainybuzz-solution-remote-0-to-1-years-231126502283",
+      "reason": "Naukri indexed FigmaIntern lead not read at original. Related BrainybuzzDigital DevsUnite exact mirror explicitlyNoLongerAcceptingApplications and21November mirror date. Solution/Digital identity and same requisition not independently established;no current opening inferred.",
+      "additionalSources": [
+        "https://devsunite.com/jobs/brainybuzz-digital-figma-designer-intern-india-nov2026-f12831"
+      ],
+      "nextAction": "Establish employer identity and independently renewed current paid/no-fee internship before adding a held card.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    },
+    {
+      "company": "Sanctory",
+      "roleTrack": "Internship",
+      "disposition": "unresolved",
+      "sourceUrl": "https://wellfound.com/jobs/4162920-ui-ux-design-intern",
+      "reason": "Exact original fetch bot_blocked. Index lists remote,noexperience,10–20kINR header without verified period and2month repost label. No current intake or monthly stipend guarantee established.",
+      "nextAction": "Verify current employer original,India engagement,stipend period and fixed amount,student cohort,duration,joining and no fees;keep stipend numbers null.",
+      "checkedAt": "2026-12-09",
+      "nextCheckAt": "2026-12-10"
+    }
+  ],
+  "queries": {
+    "executions": 80,
+    "distinct": 79,
+    "items": [
+      {
+        "query": "\"product design intern\" hiring",
+        "ids": [
+          "discovery-product-intern-simple"
+        ],
+        "checkedAt": "2026-12-09T01:26:42.219Z"
+      },
+      {
+        "query": "\"UX research intern\" hiring India",
+        "ids": [
+          "discovery-ux-research-simple"
+        ],
+        "checkedAt": "2026-12-09T01:26:42.220Z"
+      },
+      {
+        "query": "\"UI UX\" (trainee OR apprentice) India hiring",
+        "ids": [
+          "discovery-design-trainee-simple"
+        ],
+        "checkedAt": "2026-12-09T01:26:42.220Z"
+      },
+      {
+        "query": "(\"product design\" OR \"UX research\") (intern OR internship) (referral OR PPO)",
+        "ids": [
+          "discovery-referral-roundups"
+        ],
+        "checkedAt": "2026-12-09T01:26:42.220Z"
+      },
+      {
+        "query": "(\"product design intern\" OR \"UX research intern\") (\"forms.gle\" OR \"docs.google.com/forms\")",
+        "ids": [
+          "discovery-form-destinations"
+        ],
+        "checkedAt": "2026-12-09T01:26:52.221Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ \"product design intern\" after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "discovery-linkedin-simple"
+        ],
+        "checkedAt": "2026-12-09T01:26:52.221Z"
+      },
+      {
+        "query": "(\"product design intern\" OR \"UI/UX intern\" OR \"UX design intern\") (careers OR hiring) (India OR remote) -site:linkedin.com -site:myinternships.in",
+        "ids": [
+          "discovery-employer-product"
+        ],
+        "checkedAt": "2026-12-09T01:26:52.221Z"
+      },
+      {
+        "query": "(\"design intern\" OR \"junior UX designer\") (studio OR SaaS OR startup) (careers OR \"join us\") (India OR remote)",
+        "ids": [
+          "discovery-employer-studio"
+        ],
+        "checkedAt": "2026-12-09T01:26:52.221Z"
+      },
+      {
+        "query": "(\"UI/UX\" OR \"product design\") (intern OR fresher OR \"0–2\") (Gandhinagar OR Ahmedabad OR Vadodara OR Surat) (careers OR hiring)",
+        "ids": [
+          "discovery-gujarat"
+        ],
+        "checkedAt": "2026-12-09T01:27:02.222Z"
+      },
+      {
+        "query": "(\"UX intern\" OR \"product design intern\") (Pune OR Mumbai OR Hyderabad OR Bengaluru OR Chennai OR Goa OR Kerala) careers",
+        "ids": [
+          "discovery-south-west"
+        ],
+        "checkedAt": "2026-12-09T01:27:02.223Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ (\"UI/UX\" OR UIUX OR \"product design\") (intern OR fresher OR \"0–2 years\") (hiring OR portfolio) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "discovery-linkedin-posts"
+        ],
+        "checkedAt": "2026-12-09T01:27:02.223Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ (\"design intern\" OR \"UX intern\") (founder OR recruiter OR \"design lead\" OR \"send me\") after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "discovery-linkedin-authors"
+        ],
+        "checkedAt": "2026-12-09T01:27:02.223Z"
+      },
+      {
+        "query": "site:x.com (\"UI/UX\" OR UIUX OR \"product designer\") (intern OR junior OR fresher) (hiring OR portfolio) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "discovery-x-posts"
+        ],
+        "checkedAt": "2026-12-09T01:27:12.224Z"
+      },
+      {
+        "query": "(site:jobs.lever.co OR site:jobs.ashbyhq.com OR site:boards.greenhouse.io) (\"design intern\" OR \"UX intern\") (India OR remote)",
+        "ids": [
+          "discovery-employer-ats"
+        ],
+        "checkedAt": "2026-12-09T01:27:12.224Z"
+      },
+      {
+        "query": "(site:wellfound.com/jobs OR site:cutshort.io/job OR site:in.indeed.com/viewjob) (\"design intern\" OR \"junior UX\") (India OR remote)",
+        "ids": [
+          "discovery-board-employers"
+        ],
+        "checkedAt": "2026-12-09T01:27:12.224Z"
+      },
+      {
+        "query": "(\"UI/UX\" OR \"product design\") (intern OR junior) (\"parent company\" OR \"formerly\" OR \"part of\") hiring",
+        "ids": [
+          "discovery-parent-alias"
+        ],
+        "checkedAt": "2026-12-09T01:27:12.224Z"
+      },
+      {
+        "query": "\"junior product designer\" (India OR remote) hiring",
+        "ids": [
+          "junior-product-simple"
+        ],
+        "checkedAt": "2026-12-09T01:27:22.225Z"
+      },
+      {
+        "query": "\"junior UX designer\" India careers",
+        "ids": [
+          "junior-ux-simple"
+        ],
+        "checkedAt": "2026-12-09T01:27:22.225Z"
+      },
+      {
+        "query": "\"UI/UX designer\" (fresher OR trainee) (India OR remote)",
+        "ids": [
+          "junior-uiux-fresher"
+        ],
+        "checkedAt": "2026-12-09T01:27:22.225Z"
+      },
+      {
+        "query": "(site:jobs.lever.co OR site:jobs.ashbyhq.com OR site:boards.greenhouse.io) (\"junior designer\" OR \"associate designer\") India",
+        "ids": [
+          "junior-employer-ats"
+        ],
+        "checkedAt": "2026-12-09T01:27:22.225Z"
+      },
+      {
+        "query": "(site:wellfound.com/jobs OR site:cutshort.io/job OR site:in.indeed.com/viewjob) (junior OR fresher) (UX OR \"product design\") India",
+        "ids": [
+          "junior-boards"
+        ],
+        "checkedAt": "2026-12-09T01:27:32.226Z"
+      },
+      {
+        "query": "site:naukri.com/job-listings (junior OR fresher) (UX OR \"product designer\")",
+        "ids": [
+          "junior-naukri",
+          "junior-naukri"
+        ],
+        "checkedAt": "2026-12-09T01:27:32.226Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ (\"junior product designer\" OR \"junior UX designer\" OR \"UIUX fresher\") hiring after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "junior-linkedin-posts"
+        ],
+        "checkedAt": "2026-12-09T01:27:32.226Z"
+      },
+      {
+        "query": "site:x.com (\"junior product designer\" OR \"junior UX designer\" OR \"UIUX fresher\") hiring after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "junior-x-posts"
+        ],
+        "checkedAt": "2026-12-09T01:27:32.226Z"
+      },
+      {
+        "query": "\"AiDash\" \"UX - Intern\" Bengaluru internship",
+        "ids": [
+          "follow-aidash"
+        ],
+        "checkedAt": "2026-12-09T01:30:02.544Z"
+      },
+      {
+        "query": "\"Wayground\" \"Product Design\" \"Intern\" Skillet",
+        "ids": [
+          "follow-wayground"
+        ],
+        "checkedAt": "2026-12-09T01:30:02.545Z"
+      },
+      {
+        "query": "\"Transket\" \"Techglora\" \"UI\" \"0\"",
+        "ids": [
+          "follow-transket-naukri"
+        ],
+        "checkedAt": "2026-12-09T01:30:02.545Z"
+      },
+      {
+        "query": "\"product design intern\" \"January 2027\" (Bengaluru OR India OR remote) -site:myinternships.in",
+        "ids": [
+          "new-jan-intern"
+        ],
+        "checkedAt": "2026-12-09T01:30:12.515Z"
+      },
+      {
+        "query": "site:in.indeed.com/viewjob (\"junior product designer\" OR \"junior UX designer\") India",
+        "ids": [
+          "junior-indeed-extra"
+        ],
+        "checkedAt": "2026-12-09T01:30:12.515Z"
+      },
+      {
+        "query": "\"UX intern\" \"December 2026\" India careers -site:myinternships.in",
+        "ids": [
+          "new-ux-intern"
+        ],
+        "checkedAt": "2026-12-09T01:30:12.515Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ (\"product design intern\" OR \"UX intern\" OR \"interaction design intern\") (hiring OR internship) (India OR Ahmedabad OR Bengaluru OR Mumbai OR remote) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "linkedin-posts-broad"
+        ],
+        "checkedAt": "2026-12-09T01:30:51.348Z"
+      },
+      {
+        "query": "site:linkedin.com/feed/update/ (\"design intern\" OR \"UX internship\") (India OR remote) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "linkedin-updates-broad"
+        ],
+        "checkedAt": "2026-12-09T01:30:51.348Z"
+      },
+      {
+        "query": "site:x.com (\"product design intern\" OR \"UX intern\" OR \"design internship\") (hiring OR portfolio) (India OR remote) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "x-posts-broad"
+        ],
+        "checkedAt": "2026-12-09T01:30:51.348Z"
+      },
+      {
+        "query": "site:naukri.com/job-listings (\"UX\" OR \"product design\") (intern OR internship) (Ahmedabad OR Gandhinagar OR remote)",
+        "ids": [
+          "naukri-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:01.349Z"
+      },
+      {
+        "query": "site:in.indeed.com/viewjob (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "indeed-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:01.349Z"
+      },
+      {
+        "query": "site:wellfound.com/jobs (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "wellfound-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:01.349Z"
+      },
+      {
+        "query": "site:cutshort.io/job (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "cutshort-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:01.349Z"
+      },
+      {
+        "query": "site:unstop.com/internships (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "unstop-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:11.350Z"
+      },
+      {
+        "query": "site:internshala.com/internship/detail (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "internshala-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:11.350Z"
+      },
+      {
+        "query": "site:instahyre.com (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "instahyre-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:11.350Z"
+      },
+      {
+        "query": "site:in.prosple.com (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "prosple-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:11.350Z"
+      },
+      {
+        "query": "site:hirist.tech (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "hirist-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:21.351Z"
+      },
+      {
+        "query": "site:foundit.in (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "foundit-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:21.351Z"
+      },
+      {
+        "query": "site:apna.co/job (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "apna-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:21.351Z"
+      },
+      {
+        "query": "site:shine.com/jobs (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "shine-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:21.351Z"
+      },
+      {
+        "query": "site:peerlist.io/company (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "peerlist-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:31.352Z"
+      },
+      {
+        "query": "site:freshersworld.com (\"UX\" OR \"product design\") (intern OR internship) (India OR Ahmedabad OR Gandhinagar OR Bengaluru OR remote)",
+        "ids": [
+          "freshersworld-design-broad"
+        ],
+        "checkedAt": "2026-12-09T01:31:31.352Z"
+      },
+      {
+        "query": "\"AI-First Junior UX Designer\" \"Marol\"",
+        "ids": [
+          "indeed-employer-follow"
+        ],
+        "checkedAt": "2026-12-09T01:32:04.370Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ (\"Onething Design\" OR HireDesigners OR \"Devoq Design\") (intern OR internship) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "required-social-targets"
+        ],
+        "checkedAt": "2026-12-09T01:32:04.371Z"
+      },
+      {
+        "query": "(\"Brahmaverse\" OR \"Brahmaa.ai\" OR \"Fastor7\" OR \"Abhinav Kumar Dwivedi\") (\"UI/UX\" OR design) (intern OR hiring)",
+        "ids": [
+          "required-brahmaa"
+        ],
+        "checkedAt": "2026-12-09T01:32:04.371Z"
+      },
+      {
+        "query": "Snapdeal (\"Navya Grover\" OR \"Prateek Dayal\") \"design\" intern",
+        "ids": [
+          "required-snapdeal"
+        ],
+        "checkedAt": "2026-12-09T01:32:04.371Z"
+      },
+      {
+        "query": "\"EvolutionCo\" \"AI-First Junior UX Designer\" careers",
+        "ids": [
+          "evolutionco-original"
+        ],
+        "checkedAt": "2026-12-09T01:32:42.439Z"
+      },
+      {
+        "query": "\"Onething Design\" \"intern\" careers",
+        "ids": [
+          "onething-required"
+        ],
+        "checkedAt": "2026-12-09T01:32:42.440Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ \"HireDesigners\" internship after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "hiredesigners-required"
+        ],
+        "checkedAt": "2026-12-09T01:32:42.440Z"
+      },
+      {
+        "query": "\"Brahmaa.ai\" \"UX\" hiring",
+        "ids": [
+          "brahmaverse-alias-required"
+        ],
+        "checkedAt": "2026-12-09T01:32:42.440Z"
+      },
+      {
+        "query": "site:x.com (Onething OR HireDesigners OR Snapdeal OR Brahmaverse) (design OR UX) (intern OR hiring) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "x-required-targets"
+        ],
+        "checkedAt": "2026-12-09T01:32:56.223Z"
+      },
+      {
+        "query": "\"Brainybuzz\" \"Figma Designer Intern\"",
+        "ids": [
+          "brainybuzz-original"
+        ],
+        "checkedAt": "2026-12-09T01:32:56.223Z"
+      },
+      {
+        "query": "\"Sanctory\" \"UI/UX Design Intern\" stipend",
+        "ids": [
+          "sanctory-original"
+        ],
+        "checkedAt": "2026-12-09T01:32:56.223Z"
+      },
+      {
+        "query": "\"UI UX\" \"intern\" \"15000\" (Ahmedabad OR Pune OR Chennai) careers -site:linkedin.com -site:myinternships.in -site:glassdoor.co.in",
+        "ids": [
+          "new-paid-interns"
+        ],
+        "checkedAt": "2026-12-09T01:32:56.223Z"
+      },
+      {
+        "query": "site:ycombinator.com/companies \"design intern\" India",
+        "ids": [
+          "supplement-yc-intern"
+        ],
+        "checkedAt": "2026-12-09T01:36:05.241Z"
+      },
+      {
+        "query": "site:workatastartup.com \"designer\" (junior OR fresher OR \"0 years\") India",
+        "ids": [
+          "supplement-workatastartup-junior"
+        ],
+        "checkedAt": "2026-12-09T01:36:05.242Z"
+      },
+      {
+        "query": "site:himalayas.app/jobs (\"design intern\" OR \"junior designer\") India",
+        "ids": [
+          "supplement-himalayas"
+        ],
+        "checkedAt": "2026-12-09T01:36:05.242Z"
+      },
+      {
+        "query": "site:weworkremotely.com (\"junior designer\" OR \"design intern\")",
+        "ids": [
+          "supplement-wwr"
+        ],
+        "checkedAt": "2026-12-09T01:36:05.242Z"
+      },
+      {
+        "query": "site:remoteok.com (\"junior designer\" OR \"design intern\") India",
+        "ids": [
+          "supplement-remoteok"
+        ],
+        "checkedAt": "2026-12-09T01:36:15.242Z"
+      },
+      {
+        "query": "site:remotive.com/remote/jobs/design (intern OR junior) India",
+        "ids": [
+          "supplement-remotive"
+        ],
+        "checkedAt": "2026-12-09T01:36:15.242Z"
+      },
+      {
+        "query": "site:remote.co (\"design intern\" OR \"junior designer\")",
+        "ids": [
+          "supplement-remoteco"
+        ],
+        "checkedAt": "2026-12-09T01:36:15.242Z"
+      },
+      {
+        "query": "site:workingnomads.com (\"junior designer\" OR \"design intern\")",
+        "ids": [
+          "supplement-workingnomads"
+        ],
+        "checkedAt": "2026-12-09T01:36:15.242Z"
+      },
+      {
+        "query": "site:news.ycombinator.com \"December 2026\" \"design\" \"intern\" hiring",
+        "ids": [
+          "supplement-hn-intern"
+        ],
+        "checkedAt": "2026-12-09T01:36:25.242Z"
+      },
+      {
+        "query": "site:news.ycombinator.com \"December 2026\" \"designer\" \"junior\"",
+        "ids": [
+          "supplement-hn-junior"
+        ],
+        "checkedAt": "2026-12-09T01:36:25.242Z"
+      },
+      {
+        "query": "site:startupmap.in (Ahmedabad OR Gandhinagar) (product OR design)",
+        "ids": [
+          "supplement-startupmap"
+        ],
+        "checkedAt": "2026-12-09T01:36:25.242Z"
+      },
+      {
+        "query": "site:startupblink.com (Ahmedabad OR Gandhinagar) (product OR design)",
+        "ids": [
+          "supplement-startupblink"
+        ],
+        "checkedAt": "2026-12-09T01:36:25.242Z"
+      },
+      {
+        "query": "\"Indian Startup Map\" Gujarat product companies",
+        "ids": [
+          "supplement-indianstartupmap"
+        ],
+        "checkedAt": "2026-12-09T01:36:35.243Z"
+      },
+      {
+        "query": "site:internship.aicte-india.org \"UI UX\" paid",
+        "ids": [
+          "supplement-aicte"
+        ],
+        "checkedAt": "2026-12-09T01:36:35.243Z"
+      },
+      {
+        "query": "\"visual design intern\" (Bengaluru OR Ahmedabad OR remote) hiring careers",
+        "ids": [
+          "supplement-visual"
+        ],
+        "checkedAt": "2026-12-09T01:36:35.243Z"
+      },
+      {
+        "query": "\"junior UX designer\" (Ahmedabad OR Gandhinagar) careers",
+        "ids": [
+          "supplement-junior-gujarat"
+        ],
+        "checkedAt": "2026-12-09T01:36:35.243Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ \"boAt\" (design OR UIUX) (intern OR hiring) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "supplement-boat-public"
+        ],
+        "checkedAt": "2026-12-09T01:36:45.684Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ (\"Tech Mahindra\" OR \"BORN XDS\") (UX OR design) (intern OR junior) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "supplement-techmahindra-public"
+        ],
+        "checkedAt": "2026-12-09T01:36:45.684Z"
+      },
+      {
+        "query": "site:linkedin.com/posts/ \"Devoq\" (UX OR design) (intern OR hiring) after:2026-11-24 before:2026-12-10",
+        "ids": [
+          "supplement-devoq-public"
+        ],
+        "checkedAt": "2026-12-09T01:36:45.685Z"
+      },
+      {
+        "query": "(\"interaction design intern\" OR \"UX research intern\") (studio OR product) India careers paid",
+        "ids": [
+          "supplement-new-studio"
+        ],
+        "checkedAt": "2026-12-09T01:36:45.685Z"
+      }
+    ]
+  },
+  "fetchSummary": [
+    {
+      "url": "https://sindhura.org/careers/openings",
+      "status": "read",
+      "title": "Current Openings & Roles | Sindhura Careers"
+    },
+    {
+      "url": "https://vellabs.in/careers/product-intern",
+      "status": "read",
+      "title": "Product Intern — Vellabs"
+    },
+    {
+      "url": "https://thisux.com/careers/product-designer",
+      "status": "read",
+      "title": "Product Designer Internship | Careers at ThisUX"
+    },
+    {
+      "url": "https://vestval.com/careers/ui-ux-design-intern",
+      "status": "read",
+      "title": "UI/UX Design Intern — Vestval Careers"
+    },
+    {
+      "url": "https://alokknight.com/careers/ui-ux-design-intern",
+      "status": "read",
+      "title": "UI/UX Design Intern (Remote)"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5153794-ui-ux-design-instructor-intern",
+      "status": "bot_blocked"
+    },
+    {
+      "url": "https://builtinpune.in/job/ux-intern/11787688",
+      "status": "read",
+      "title": "UX Intern - Revvity | Built In Pune"
+    },
+    {
+      "url": "https://transket.ai/",
+      "status": "read",
+      "title": "Transket | Your AI growth engine on WhatsApp"
+    },
+    {
+      "url": "https://www.tradetrust.in/careers/ui-ux-designer-intern",
+      "status": "read",
+      "title": "UI/UX Designer Intern | TradeTrust Careers"
+    },
+    {
+      "url": "https://arihantai.com/jobs/uiux-product-design-internship-web-mobile-ai-systems-85",
+      "status": "read",
+      "title": "UI/UX & Product Design Internship | Arihant AI Ahmedabad"
+    },
+    {
+      "url": "https://jobs.lever.co/aidash/52d448e4-5e98-45c5-a951-4fca44fa97ef",
+      "status": "bot_blocked"
+    },
+    {
+      "url": "https://jobs.lever.co/Wayground/a8ff901b-ffb9-4fbd-a97d-5006a02796b8",
+      "status": "bot_blocked"
+    },
+    {
+      "url": "https://jobs.lever.co/hevodata/433ffdef-3125-48ed-a131-52c697c321ee",
+      "status": "bot_blocked"
+    },
+    {
+      "url": "https://in.indeed.com/viewjob?jk=04139a287a9fd750",
+      "status": "read",
+      "title": "AI-First Junior UX Designer - Marol, Mumbai, Maharashtra - Indeed.com"
+    },
+    {
+      "url": "https://builtin.com/job/product-design-intern-skillet/10454702",
+      "status": "read",
+      "title": "Product Design, Intern - Skillet - Wayground | Built In"
+    },
+    {
+      "url": "https://in.prosple.com/graduate-employers/wayground/jobs-internships/product-design-intern-skillet",
+      "status": "read",
+      "title": "Product Design, Intern - Skillet at Wayground"
+    },
+    {
+      "url": "https://www.tcules.com/future-interfaces-lab/join",
+      "status": "read",
+      "title": "Future Interfaces Lab fellowship: how to apply | Tcules"
+    },
+    {
+      "url": "https://devsunite.com/jobs/brainybuzz-digital-figma-designer-intern-india-nov2026-f12831",
+      "status": "read",
+      "title": "Figma Designer Intern at Brainybuzz Digital | DevsUnite"
+    },
+    {
+      "url": "https://www.onething.design/careers/product-design-intern-gurgaon",
+      "status": "read",
+      "title": "Product Design Intern Job Opening in Gurgaon | Onething"
+    },
+    {
+      "url": "https://wellfound.com/jobs/4162920-ui-ux-design-intern",
+      "status": "bot_blocked"
+    }
+  ],
+  "gaps": [
+    "531 due unresolved records were not fully retried;only three exact due URLs in this bounded read sample.",
+    "Full retained-board recheck not completed.",
+    "Actual Python social_search_plan.py,discovery_audit.py,audit_deadlines.py,exports,tests/build and browser checks could not run.",
+    "Raw tool receipts exist in this conversation/in-turn store but were not saved to a verified durable outside-Git workspace. No recovered filesystem receipt or supported audit PASS claimed.",
+    "Public/index query breadth is not exhaustive recall or verified original intake. No new date-verified social-only recommendation.",
+    "Neither active feeds nor production are changed by this handoff-only commit."
+  ],
+  "nextAction": "When the runtime and Vercel connectors work,read current branch first;save actual current receipts outsideGit,run versioned generator,complete due-candidate/board checks and supported audit,apply sourced deadline cleanup preserving IDs,regenerate supported exports,test/build,commit only publicdata/handoff and deploy/verify exact topic commit.",
+  "nextCheckAt": "2026-12-10"
+}
