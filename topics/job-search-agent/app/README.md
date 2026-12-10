@@ -1,3 +1,13 @@
+## 10 December — research prepared for exact-commit publication
+
+Workspace shell andVercel connector recovered without configuration changes. Current dated original reads anddurable receipts saved outsideGit:/workspace/job-refresh-dec10/. The9December blocked report remains history;no recovered volatile receipts orretroactive completion claimed.
+
+No new distinct eligible role/retirement/reopening. Sindhura employer inventory nowabsolute10December deadline,oldWellfound410:stablecard retainedonhold,payconflict andcontradictoryrelativecountdown preserved. This supersedes pending8Decemberdeadlinearchive proposal. ScoutSubs explicit19Decemberapplicationdeadline recorded,separate23Decemberjoiningwindow;12–15kmonthly unchanged. Hmmbiz genuineindexedNaukri170926504197 crosspost appended witholdindexdate/unreadableoriginallimits. All old IDs,requirements,payunits andsourcehistory preserved.
+
+207retained /159active-held /48archived;126internships /33junior;397companies. NewPossible awareness:Flam productcompany(currentVisualDesigner3–4years;oldjuniornotincurrentinventory),OLIVERAPAC services(currentDesigner4+years,WebDesigner3monthfreelance). No fresher/intern recommendation inferred. Regional148datedevents,all116priorpreserved.132actualqueries/132durable rawreceipts;531dueURL retries beforefixedqueries;158activeprimaryattempts. SupportedaccountingPASS450suppliedmatches/244unresolvedincludingnoise;publicledger1074/546unresolved,next11December. Nineexpiredresearchleads andonenondesignfalsepositive resolved,notactivefeedretirements. Best-effort coverage,notexhaustivevacancyrecall.
+
+No applications/messages/private-state,UI/code,task/schedule/environment-setting changes. Excel/CSV regenerated;6JS testfiles,22Python tests,build,deadline/schema/accounting andpreservation pass. Noactive pastdeadline;Sindhura due today. Exactproductionproof follows after verification. [Research report](public/data/collection-report.md).
+
 ## 9 December — research and publication blocked
 
 Today's connectors supported a limited public research sample, but the selected cloud shell and wait failed with “failed to query executor configuration capabilities.” Vercel project/deployment reads returned MCP-32603 Internal error, including retry. No feed, export, UI or production change is claimed. The last verified production data is8December commit0c09a59ce075e9adcd02dcd52a2b060e714b0705. Today's public feed extract shows8December metadata but truncates before a full-file comparison.
