@@ -1,4 +1,10 @@
-## 10 December — research prepared for exact-commit publication
+## 10 December — published
+
+Production is READY on final data commit `84c70133f47bb963548e95802f38abe2aee64680`, deployment `dpl_3mdAHQQPvJNogaNhKKzZYp8HsMSn`, verified10December2026 on the existing project/account/topic branch andproduction alias. All11live feed/export files returnHTTP200 andmatch exactcommit bytes;defaultjobs andsources URLs withoutquery also match. Project/account/framework/Node24/protection unchanged;default authenticatedscope,no teamId.
+
+SixJS testfiles,22Python tests,productionbuild,deadline/schema/accounting andpreservation pass;Excel/CSV regenerated. Final roletracks pass at1440/390/320,including originalannual units,archives andsynthetic savedstage/blacklist/notes. Regional checks pass at1440/1024/850/390/320 for148events,filters,drawers,timezone-safe dates andsyntheticID/name blacklist/history. Jobs/company/regional andothercorefeed bytes areunchanged betweeninitial research commit4ac4a19 andfinal wordingcommit84c7013. No runtimeerrors,submissions orprivate-state access.
+
+Initial liveSources text overflowed desktop because seven newcoverage paragraphs hadunbrokenwordstrings. Wording-only data correction andregenerated workbook published in asecond explicit data deployment;no UI/layout/code/test-source change. FinalSources desktop1440fits;existing narrowcontent width545px remains at390/320. Discover/regional fit. No localserver started. Proofs andactualreceipts outsideGit:/workspace/job-refresh-dec10/. This finaldocumentation-only proof needsno redeployment.
 
 Workspace shell andVercel connector recovered without configuration changes. Current dated original reads anddurable receipts saved outsideGit:/workspace/job-refresh-dec10/. The9December blocked report remains history;no recovered volatile receipts orretroactive completion claimed.
 
@@ -6,7 +12,7 @@ No new distinct eligible role/retirement/reopening. Sindhura employer inventory 
 
 207retained /159active-held /48archived;126internships /33junior;397companies. NewPossible awareness:Flam productcompany(currentVisualDesigner3–4years;oldjuniornotincurrentinventory),OLIVERAPAC services(currentDesigner4+years,WebDesigner3monthfreelance). No fresher/intern recommendation inferred. Regional148datedevents,all116priorpreserved.132actualqueries/132durable rawreceipts;531dueURL retries beforefixedqueries;158activeprimaryattempts. SupportedaccountingPASS450suppliedmatches/244unresolvedincludingnoise;publicledger1074/546unresolved,next11December. Nineexpiredresearchleads andonenondesignfalsepositive resolved,notactivefeedretirements. Best-effort coverage,notexhaustivevacancyrecall.
 
-No applications/messages/private-state,UI/code,task/schedule/environment-setting changes. Excel/CSV regenerated;6JS testfiles,22Python tests,build,deadline/schema/accounting andpreservation pass. Noactive pastdeadline;Sindhura due today. Exactproductionproof follows after verification. [Research report](app/public/data/collection-report.md).
+No applications/messages/private-state,UI/code,task/schedule/environment-setting changes. Excel/CSV regenerated;6JS testfiles,22Python tests,build,deadline/schema/accounting andpreservation pass. Noactive pastdeadline;Sindhura due today. Exactproduction/liveverification passed;seeabove. [Research report](app/public/data/collection-report.md).
 
 ## 9 December — research and publication blocked
 
