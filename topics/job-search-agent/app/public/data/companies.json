@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-10",
+  "researchedAt": "2026-12-11",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -9769,6 +9769,12 @@
           "label": "5November public evidence",
           "checkedAt": "2026-11-05",
           "evidenceStatus": "Normal archived Antler advert still no longer accepting;not reopened because Tally exists."
+        },
+        {
+          "url": "https://careers.antler.co/companies/figr/jobs/83521092-visual-design-intern",
+          "label": "Closed historical visual internship and compensation",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Exact Antler portfolio-board Visual Design Intern83521092 explicitly no longer accepts applications; posted 21 June 2026, Bengaluru and INR40,000–60,000/month. This historical visual/brand role is not renewed product-design intake, a current offer or a verified stipend for any other Figr role."
         }
       ],
       "contact": {
@@ -9787,7 +9793,24 @@
           "evidenceStatus": "Antler original detail explicitly says no longer accepting. Current opening not inferred from a stale search snippet."
         }
       ],
-      "currentOpeningVerified": false
+      "currentOpeningVerified": false,
+      "paySources": [
+        {
+          "url": "https://careers.antler.co/companies/figr/jobs/83521092-visual-design-intern",
+          "label": "Historical Visual Design Intern listing",
+          "checkedAt": "2026-12-11",
+          "role": "Visual Design Intern",
+          "min": 40000,
+          "max": 60000,
+          "currency": "INR",
+          "period": "month",
+          "publishedAt": "2026-06-21",
+          "dateKind": "Investor-board posting date, not independently verified original employer publication",
+          "sample": 1,
+          "confidence": "Moderate — exact mirrored role, explicitly closed",
+          "limitations": "Exact Antler portfolio-board Visual Design Intern83521092 explicitly no longer accepts applications; posted 21 June 2026, Bengaluru and INR40,000–60,000/month. This historical visual/brand role is not renewed product-design intake, a current offer or a verified stipend for any other Figr role."
+        }
+      ]
     },
     {
       "id": "grexa-ai",
@@ -12939,13 +12962,13 @@
       "careersUrl": "https://www.humanx.io/join-the-team",
       "locationNote": "Mumbai internship; junior header Mumbai/body Bengaluru conflict. Work mode unstated.",
       "payNote": "No numerical pay in either original role.",
-      "openingStatus": "Two advertised early-career roles; pay/start/locations require confirmation",
+      "openingStatus": "Current Mumbai internship and Mid designer listed. Internship pay/cohort and Mid role junior/student eligibility unconfirmed.",
       "likelyRoles": [
         "UX Designer",
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
-      "researchedAt": "2026-11-05",
+      "researchedAt": "2026-12-11",
       "sources": [
         {
           "url": "https://www.humanx.io/join-the-team",
@@ -12982,13 +13005,25 @@
           "label": "6 November retained-role terms",
           "checkedAt": "2026-11-06",
           "evidenceStatus": "Original retains full-time Mumbai1–2years product-design experience,not an internship. Salary undisclosed; junior stretch remains separate."
+        },
+        {
+          "url": "https://recruitcrm.io/apply/17301815425210068169ldp",
+          "label": "Published exact ATS destination",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Normal current employer inventory lists Product Design Intern, Intern level, Mumbai and links RecruitCRM17301815425210068169ldp, whose public title/employer/location match. Old detail redirects to this inventory. The rendered ATS exposes a public application form but no full role description; no fields filled or submitted. Prior 0–1 year, 3–6 month and student/personal-work requirements are historical, not freshly reconfirmed. Stipend, attendance, joining and accepting student cohort remain unknown."
+        },
+        {
+          "url": "https://recruitcrm.io/apply/17283921567990068169CeZ",
+          "label": "Published exact ATS destination",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Normal current employer inventory lists Product Designer, Mid level, Mumbai and links retained RecruitCRM17283921567990068169CeZ. Old detail now redirects to inventory. Public ATS title/location render, but no current experience requirement or salary body is readable. Historical 1–2 year criterion and old Mumbai/Bengaluru conflict remain in source history; current inventory alone does not reconfirm junior/fresher or current-student employment eligibility."
         }
       ],
       "roles": [
         {
           "id": "careers-humanx-product-design-intern",
           "title": "Product Design Intern",
-          "url": "https://www.humanx.io/job-roles/product-design-intern",
+          "url": "https://recruitcrm.io/apply/17301815425210068169ldp",
           "seniority": "Internship",
           "location": "Mumbai, Maharashtra, India; work mode unstated",
           "requirements": [
@@ -13013,14 +13048,14 @@
               "sourceUrl": "https://www.humanx.io/job-roles/product-design-intern"
             }
           ],
-          "evidenceStatus": "Fresh employer detail retains Mumbai0–1year internship,design reasoning and motionbonus. No numerical stipend or cohort confirmed.",
+          "evidenceStatus": "Normal current employer inventory lists Product Design Intern, Intern level, Mumbai and links RecruitCRM17301815425210068169ldp, whose public title/employer/location match. Old detail redirects to this inventory. The rendered ATS exposes a public application form but no full role description; no fields filled or submitted. Prior 0–1 year, 3–6 month and student/personal-work requirements are historical, not freshly reconfirmed. Stipend, attendance, joining and accepting student cohort remain unknown.",
           "jobId": "careers-humanx-product-design-intern",
-          "checkedAt": "2026-11-05"
+          "checkedAt": "2026-12-11"
         },
         {
           "id": "careers-humanx-product-designer-1-2years",
           "title": "Product Designer — junior/stretch,1–2years required",
-          "url": "https://www.humanx.io/job-roles/product-designer-1",
+          "url": "https://recruitcrm.io/apply/17283921567990068169CeZ",
           "seniority": "Junior / fresher",
           "location": "Mumbai header / Bengaluru body; employer location conflict",
           "requirements": [
@@ -13045,8 +13080,9 @@
               "sourceUrl": "https://www.humanx.io/job-roles/product-designer-1"
             }
           ],
-          "evidenceStatus": "Original full-time role requires1–2years; junior/stretch alternative, not an internship or assured fresher eligibility. Header says Mumbai, body says Bengaluru. Pay/start/work mode unstated. Linked RecruitCRM application restricted to research tool.",
-          "jobId": "careers-humanx-product-designer-1-2years"
+          "evidenceStatus": "Normal current employer inventory lists Product Designer, Mid level, Mumbai and links retained RecruitCRM17283921567990068169CeZ. Old detail now redirects to inventory. Public ATS title/location render, but no current experience requirement or salary body is readable. Historical 1–2 year criterion and old Mumbai/Bengaluru conflict remain in source history; current inventory alone does not reconfirm junior/fresher or current-student employment eligibility.",
+          "jobId": "careers-humanx-product-designer-1-2years",
+          "checkedAt": "2026-12-11"
         }
       ],
       "contact": {
@@ -13054,7 +13090,8 @@
         "kind": "General recruitment / speculative interest",
         "sourceUrl": "https://www.humanx.io/join-the-team"
       },
-      "evidenceConfidence": "High for original role requirements; pay/start unconfirmed and junior location conflicts."
+      "evidenceConfidence": "High for original role requirements; pay/start unconfirmed and junior location conflicts.",
+      "currentOpeningVerified": true
     },
     {
       "id": "tensorgo",
@@ -21951,7 +21988,7 @@
       "rationale": "Possible editable services-team suggestion for explicit fresher UI/UX advert and corroborated Kannur business identity. Contract,stipend and current student eligibility need confirmation.",
       "careersUrl": "https://www.srvinfotech.com/careers",
       "locationNote": "Kannur Kerala in person; relocation/student cohort to confirm",
-      "openingStatus": "Exact Indeed UI/UX internship body readable; official current internship inventory not established",
+      "openingStatus": "Normal exact Indeed advert e2539e49511a709d explicitly states This job has expired on Indeed. Retire this platform advert while retaining its original fresher/student requirements and unknown pay. No employer-wide closure or verified replacement inferred.",
       "currentOpeningVerified": false,
       "payNote": "Intern pay unknown; old official2022 developer/graphic salaries and aggregate company salaries are not intern evidence.",
       "payConfidence": "Limited; inspect exact role evidence",
@@ -21960,7 +21997,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-13",
+      "researchedAt": "2026-12-11",
       "sources": [
         {
           "url": "https://in.indeed.com/viewjob?jk=e2539e49511a709d",
@@ -21973,6 +22010,12 @@
           "label": "13 November public research",
           "checkedAt": "2026-11-13",
           "evidenceStatus": "Normal official careers page has older2022 developer/graphic roles and placeholder descriptions; exact current UI/UX internship not corroborated there. Corporate footer SRV IT Hub Private Limited,Kannur; no guess of recruiting email."
+        },
+        {
+          "url": "https://in.indeed.com/viewjob?jk=e2539e49511a709d",
+          "label": "Dated exact advert/deadline check",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Normal exact Indeed advert e2539e49511a709d explicitly states This job has expired on Indeed. Retire this platform advert while retaining its original fresher/student requirements and unknown pay. No employer-wide closure or verified replacement inferred."
         }
       ],
       "roles": [
@@ -22000,8 +22043,8 @@
               "sourceUrl": "https://in.indeed.com/viewjob?jk=e2539e49511a709d"
             }
           ],
-          "checkedAt": "2026-11-13",
-          "evidenceStatus": "Normal exact Indeede2539e49511a709d body advertises UI/UX Design Intern, freshers, in-person Kannur Kerala; mandatory Figma,UI fundamentals,wireframes/prototypes/responsive design and reusable components. Relevant degree/diploma, final-year/recent graduates or relevant courses/certifications welcomed. Header instead says Permanent,Fresher,Full-time, so actual internship contract needs confirmation. No pay,duration or joining date stated. Platform JobPosting datePosted12November2026 06:22:17UTC, not independently established employer-original date. Official srvinfotech.com identifies SRV IT Hub Private Limited in Kannur and UI/UX services. Official careers page shows2022 developer/graphic adverts with placeholder descriptions, not this exact internship; those salaries do not establish intern pay. Mirror12November date is mirror listing metadata only."
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Normal exact Indeed advert e2539e49511a709d explicitly states This job has expired on Indeed. Retire this platform advert while retaining its original fresher/student requirements and unknown pay. No employer-wide closure or verified replacement inferred."
         }
       ],
       "contact": {
@@ -22009,7 +22052,8 @@
         "kind": "Published public route; purpose and verification limits in role evidence",
         "sourceUrl": "https://www.srvinfotech.com/careers"
       },
-      "website": "https://www.srvinfotech.com/"
+      "website": "https://www.srvinfotech.com/",
+      "nextAction": "Retain stable history. Reopen only for independently verified renewed eligible original intake, with paid/no-fee terms and student eligibility."
     },
     {
       "id": "sure-financial",
@@ -31209,7 +31253,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-12-08",
+      "researchedAt": "2026-12-11",
       "roles": [
         {
           "id": "tcules-fil-product-experience-fellowship",
@@ -31313,6 +31357,12 @@
           "label": "Dated programme check",
           "checkedAt": "2026-12-08",
           "evidenceStatus": "8December normal FIL join page continues next-cohort Ahmedabad in-person fellowship applications;fixed monthly support amount/durationunknown. Separate programme,not employment or guaranteed job;older residency dates not renewed."
+        },
+        {
+          "url": "https://www.tcules.com/future-interfaces-lab/join",
+          "label": "Current FIL programme recheck",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Fresh exact FIL page still opens next-cohort applications and states fixed monthly financial support. Amount, duration and start date remain unknown. In-person Ahmedabad, final-year students/recent graduates/early professionals; proof-of-work and practical selection. Fellowship separate from employment, no job promise; old residency dates are not transferred."
         }
       ],
       "nextAction": "Confirm current FIL amount(at least10k/month Gujarat,prefer15k+),duration,student/cohort,joining and written no-fee terms. Do not inherit three-monthResidency or six-monthsocialFIL duration into current original.",
@@ -31533,8 +31583,8 @@
       "rationale": "A related teaching opportunity for freshers; relevance depends on teaching preference and fixed stipend verification.",
       "careersUrl": "https://sindhura.org/careers/openings",
       "locationNote": "Remote India, part time, 20–25 hours/week in the Wellfound body.",
-      "openingStatus": "10December public employer inventory extraction lists UI/UXDesignInstructorIntern,remoteIndia,oneavailableposition and absolute LastDateDec10,2026. This differs from the retained8December deadline. Relative1dayleft/Closes tomorrow andPosted1dayago wording is inconsistent/not a verified original publication. Normal Wellfound exact URL now410;official exact role route is a loading shell. Current inventory supports retaining the stable card onhold,not a new card or guaranteed accepting application. Earlier three-month20–25hours/week teaching duties and10–12k/month versus mirror8–10kfixedplusincentives remain historical/conflicting and must be reconfirmed. All numerical stipend fields remain null.",
-      "currentOpeningVerified": true,
+      "openingStatus": "Fresh employer inventory extraction still gives absolute Last Date Dec 10, 2026 for UI/UX Design Instructor Intern. Its Closes today label conflicts with that passed date on 11 December; no independently renewed cohort or later absolute deadline verified. Exact detail remains a loading shell and old Wellfound is HTTP410. Archived under research-deadline policy, not a claim the employer or all hiring closed. Historical pay conflict and null numerical stipend preserved.",
+      "currentOpeningVerified": false,
       "payNote": "Employer-authored Wellfound body specifies INR 10,000–12,000/month, three months, 20–25 hours/week, remote India and final-year/recent-graduate eligibility. The header amount is separate from the explicit monthly body. The matching public employer inventory was readable through TinyFish and gives an absolute 8 December deadline; its relative days-left label is inconsistent with the check date. The exact employer role route returned a loading shell. A Jobsii mirror reports INR 8,000–10,000 fixed plus INR 3,000–5,000 incentives, so a guaranteed stipend floor remains disputed. Retry: normal Wellfound and Jobsii originals were saved; employer inventory separately fetched through public TinyFish. Normal employer detail is a loading shell. No fixed stipend guarantee inferred.",
       "payConfidence": "Moderate; original inventory corroborates title/deadline, compensation conflict remains.",
       "caveats": "Training delivery role; no evidence here that applicants must buy training. Verify no-fee engagement and guaranteed stipend directly.",
@@ -31543,8 +31593,8 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
-      "researchedAt": "2026-12-10",
-      "nextAction": "Before the absolute10December cutoff,confirm actual accepting cohort/timezone,guaranteed fixed stipend at least10kINR/month despite prior conflict,current-student eligibility,teaching hours/three-month term,joining and no fees. Do not rely on relative countdown. User must review/submit manually.",
+      "researchedAt": "2026-12-11",
+      "nextAction": "Retain stable history. Reopen only for independently verified renewed eligible original intake, with paid/no-fee terms and student eligibility.",
       "roles": [
         {
           "id": "wellfound-sindhura-uiux-instructor-intern-5153794",
@@ -31552,8 +31602,8 @@
           "title": "UI/UX Design Instructor Intern — part time; compensation conflict",
           "seniority": "Internship",
           "url": "https://sindhura.org/careers/openings",
-          "checkedAt": "2026-12-10",
-          "evidenceStatus": "10December public employer inventory extraction lists UI/UXDesignInstructorIntern,remoteIndia,oneavailableposition and absolute LastDateDec10,2026. This differs from the retained8December deadline. Relative1dayleft/Closes tomorrow andPosted1dayago wording is inconsistent/not a verified original publication. Normal Wellfound exact URL now410;official exact role route is a loading shell. Current inventory supports retaining the stable card onhold,not a new card or guaranteed accepting application. Earlier three-month20–25hours/week teaching duties and10–12k/month versus mirror8–10kfixedplusincentives remain historical/conflicting and must be reconfirmed. All numerical stipend fields remain null.",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Fresh employer inventory extraction still gives absolute Last Date Dec 10, 2026 for UI/UX Design Instructor Intern. Its Closes today label conflicts with that passed date on 11 December; no independently renewed cohort or later absolute deadline verified. Exact detail remains a loading shell and old Wellfound is HTTP410. Archived under research-deadline policy, not a claim the employer or all hiring closed. Historical pay conflict and null numerical stipend preserved.",
           "requirements": [
             {
               "id": "ssi-instructor-teaching",
@@ -31591,6 +31641,12 @@
           "label": "Current absolute deadline in employer inventory",
           "checkedAt": "2026-12-10",
           "evidenceStatus": "10December public employer inventory extraction lists UI/UXDesignInstructorIntern,remoteIndia,oneavailableposition and absolute LastDateDec10,2026. This differs from the retained8December deadline. Relative1dayleft/Closes tomorrow andPosted1dayago wording is inconsistent/not a verified original publication. Normal Wellfound exact URL now410;official exact role route is a loading shell. Current inventory supports retaining the stable card onhold,not a new card or guaranteed accepting application. Earlier three-month20–25hours/week teaching duties and10–12k/month versus mirror8–10kfixedplusincentives remain historical/conflicting and must be reconfirmed. All numerical stipend fields remain null."
+        },
+        {
+          "url": "https://sindhura.org/careers/openings",
+          "label": "Dated exact advert/deadline check",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Fresh employer inventory extraction still gives absolute Last Date Dec 10, 2026 for UI/UX Design Instructor Intern. Its Closes today label conflicts with that passed date on 11 December; no independently renewed cohort or later absolute deadline verified. Exact detail remains a loading shell and old Wellfound is HTTP410. Archived under research-deadline policy, not a claim the employer or all hiring closed. Historical pay conflict and null numerical stipend preserved."
         }
       ],
       "contact": {
@@ -32154,17 +32210,221 @@
         "kind": "Published careers/application route only;no message sent",
         "sourceUrl": "https://job-boards.greenhouse.io/oliverseapac"
       }
+    },
+    {
+      "id": "sarvam-ai",
+      "name": "Sarvam AI",
+      "company": "Sarvam AI",
+      "companyType": "Product company",
+      "sector": "Indian-language AI models and enterprise AI products",
+      "focus": "AI product interfaces, interaction and design systems; Bengaluru product team.",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Product-first future employer awareness with exact current source-backed design requirements. Editable fit suggestion only, not hiring probability or a current early-career recommendation.",
+      "careersUrl": "https://www.sarvam.ai/careers",
+      "locationNote": "Current exact designer role is Bengaluru on-site full-time. No India-remote or student exception established.",
+      "openingStatus": "Current employer inventory lists Bengaluru on-site full-time Product Designer; exact Ashby original explicitly requires 4+ years end-to-end digital product design at a product-driven company. Prior Product User Research Intern mirror is historical and is not present in the current 48-position inventory. No eligible current internship/junior vacancy or intern stipend inferred. Public exact author X post explicitly8April2026 at15:09:45UTC links this design microsite for Product Design Intern and Visual Design Intern. The microsite remains readable and publishes role descriptions/application email, but has no original dates, internship location, stipend, term or student cohort; no independently renewed intake verified. Current official48-position careers inventory shows the experienced designer, not these internships. Historical awareness only; not daily active recommendations or a received offer.",
+      "currentOpeningVerified": true,
+      "payNote": "Current exact Product Designer salary undisclosed. No intern or junior pay inferred from brand, funding or experienced roles.",
+      "payConfidence": "Unknown; no current role-specific early-career pay evidence.",
+      "caveats": "Current designer requires 4+ professional years. Former research-intern mirror does not establish renewed intake; no applicant fit score or job offer implied. Public exact author X post explicitly8April2026 at15:09:45UTC links this design microsite for Product Design Intern and Visual Design Intern. The microsite remains readable and publishes role descriptions/application email, but has no original dates, internship location, stipend, term or student cohort; no independently renewed intake verified. Current official48-position careers inventory shows the experienced designer, not these internships. Historical awareness only; not daily active recommendations or a received offer.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Researcher"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional current vacancies or a recurring student programme.",
+      "researchedAt": "2026-12-11",
+      "nextAction": "Watch official careers for a separately current internship or genuinely junior designer/research role with student, geography, pay and joining terms.",
+      "roles": [
+        {
+          "id": "sarvam-product-designer-79bb725b",
+          "title": "Product Designer",
+          "seniority": "Experienced — four or more years",
+          "url": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Current exact original; experienced role outside fresher recommendations.",
+          "requirements": [
+            {
+              "id": "sarvam-product-four-years",
+              "text": "At least four years designing digital products end to end at a product-driven company.",
+              "sourceUrl": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68"
+            },
+            {
+              "id": "sarvam-product-craft-systems",
+              "text": "Portfolio with typography, hierarchy, motion, interaction and UX; experience building or maintaining a design system.",
+              "sourceUrl": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68"
+            },
+            {
+              "id": "sarvam-product-ai-data-plus",
+              "text": "AI-native design work with Claude Code/Cursor and data fluency with Mixpanel/PostHog/SQL are strong pluses, not stated baseline years substitutions.",
+              "sourceUrl": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68"
+            }
+          ]
+        },
+        {
+          "id": "sarvam-historical-product-intern",
+          "title": "Product Design Intern",
+          "seniority": "Historical internship hiring; current cohort unverified",
+          "url": "https://design.sarvam.dev",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Public exact author X post explicitly8April2026 at15:09:45UTC links this design microsite for Product Design Intern and Visual Design Intern. The microsite remains readable and publishes role descriptions/application email, but has no original dates, internship location, stipend, term or student cohort; no independently renewed intake verified. Current official48-position careers inventory shows the experienced designer, not these internships. Historical awareness only; not daily active recommendations or a received offer.",
+          "requirements": [
+            {
+              "id": "sarvam-product-intern-0",
+              "text": "Work across real product flows, features, states, systems, prototypes and design decisions.",
+              "sourceUrl": "https://design.sarvam.dev"
+            },
+            {
+              "id": "sarvam-product-intern-1",
+              "text": "Simplify complex problems with ownership, attention to edge cases, AI-assisted exploration and independent judgment.",
+              "sourceUrl": "https://design.sarvam.dev"
+            }
+          ]
+        },
+        {
+          "id": "sarvam-historical-visual-intern",
+          "title": "Visual Design Intern",
+          "seniority": "Historical internship hiring; current cohort unverified",
+          "url": "https://design.sarvam.dev",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Public exact author X post explicitly8April2026 at15:09:45UTC links this design microsite for Product Design Intern and Visual Design Intern. The microsite remains readable and publishes role descriptions/application email, but has no original dates, internship location, stipend, term or student cohort; no independently renewed intake verified. Current official48-position careers inventory shows the experienced designer, not these internships. Historical awareness only; not daily active recommendations or a received offer.",
+          "requirements": [
+            {
+              "id": "sarvam-visual-intern-0",
+              "text": "Create brand, campaign, launch, web, social and motion surfaces with proportion, clarity and visual restraint.",
+              "sourceUrl": "https://design.sarvam.dev"
+            },
+            {
+              "id": "sarvam-visual-intern-1",
+              "text": "Use AI to explore visual directions while maintaining craft and deliberate visual decisions.",
+              "sourceUrl": "https://design.sarvam.dev"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sarvam.ai/careers",
+          "label": "Current official careers inventory",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Current employer inventory lists Bengaluru on-site full-time Product Designer; exact Ashby original explicitly requires 4+ years end-to-end digital product design at a product-driven company. Prior Product User Research Intern mirror is historical and is not present in the current 48-position inventory. No eligible current internship/junior vacancy or intern stipend inferred."
+        },
+        {
+          "url": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68",
+          "label": "Exact current experienced role",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Public rendered employer ATS; explicit 4+ years and Bengaluru on-site."
+        },
+        {
+          "url": "https://design.sarvam.dev",
+          "label": "Undated design microsite linked from old hiring post",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Public exact author X post explicitly8April2026 at15:09:45UTC links this design microsite for Product Design Intern and Visual Design Intern. The microsite remains readable and publishes role descriptions/application email, but has no original dates, internship location, stipend, term or student cohort; no independently renewed intake verified. Current official48-position careers inventory shows the experienced designer, not these internships. Historical awareness only; not daily active recommendations or a received offer."
+        },
+        {
+          "url": "https://x.com/AdyashaPadhy/status/2041896285465419936",
+          "label": "Exact historical hiring-author post",
+          "checkedAt": "2026-12-11",
+          "publishedAt": "2026-04-08T15:09:45.000Z",
+          "evidenceStatus": "Public exact author X post explicitly8April2026 at15:09:45UTC links this design microsite for Product Design Intern and Visual Design Intern. The microsite remains readable and publishes role descriptions/application email, but has no original dates, internship location, stipend, term or student cohort; no independently renewed intake verified. Current official48-position careers inventory shows the experienced designer, not these internships. Historical awareness only; not daily active recommendations or a received offer."
+        }
+      ],
+      "contact": {
+        "url": "https://www.sarvam.ai/careers",
+        "kind": "Published careers/application route; no message sent",
+        "sourceUrl": "https://www.sarvam.ai/careers"
+      }
+    },
+    {
+      "id": "navchetna-technologies",
+      "name": "Navchetna Technologies",
+      "company": "Navchetna Technologies",
+      "companyType": "Product company / technology services",
+      "sector": "AI, education, developer platforms and digital product services",
+      "focus": "Published Osmium AI, Natraj, Aegis and other product/service presence; UI/UX and graphic design hiring awareness.",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Source-backed Ahmedabad product/design employer awareness. Editable preference suggestion, not hiring probability or verified current vacancy.",
+      "careersUrl": "https://navchetna.tech/career",
+      "locationNote": "Official careers says Jodhpur & Ahmedabad; public company page lists both. Specific internship location/attendance and current-student route unconfirmed; community name is not job geography.",
+      "openingStatus": "Public community post has original publication metadata 2 December 2026 04:24:20UTC and names two paid UI/UX & Graphic Design Interns for three months. Employer public Updates corroborate that wording and show earlier hybrid-cohort closure notices. Current exact careers page explicitly says No open positions currently / not actively hiring right now. Employer website and public company page establish Jodhpur plus Ahmedabad presence, not this internship’s exact work location. Current accepting intake remains conflicting; no active card, stipend amount, remote India or student eligibility invented.",
+      "currentOpeningVerified": false,
+      "payNote": "Dated hiring post says paid stipend for three months, amount undisclosed. No numerical internship pay or PPO guarantee established.",
+      "payConfidence": "Paid wording corroborated; amount and accepting intake unknown.",
+      "caveats": "Current careers explicitly says no open positions, conflicting with dated hiring post. Earlier hybrid cohort closed; no renewed eligible acceptance inferred. Office/team sizes from different sources are not independently audited.",
+      "likelyRoles": [
+        "Product / UI/UX Designer",
+        "Visual / Graphic Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies or ongoing programmes.",
+      "researchedAt": "2026-12-11",
+      "nextAction": "Recheck exact employer careers and renewed dated role post on12December. Resolve current intake, Ahmedabad versus Jodhpur/remote location, student cohort, fixed monthly stipend at least10k for Gujarat/India remote, no fees and joining before active recommendation.",
+      "roles": [
+        {
+          "id": "navchetna-uiux-graphics-post-7533747860471803904",
+          "title": "UI/UX & Graphic Design Intern",
+          "seniority": "Internship — current accepting intake conflicts with employer careers",
+          "url": "https://www.linkedin.com/posts/uiux-hyderabad_uiux-graphicdesign-designinternship-activity-7533747860471803904-Y9SU",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Public community post has original publication metadata 2 December 2026 04:24:20UTC and names two paid UI/UX & Graphic Design Interns for three months. Employer public Updates corroborate that wording and show earlier hybrid-cohort closure notices. Current exact careers page explicitly says No open positions currently / not actively hiring right now. Employer website and public company page establish Jodhpur plus Ahmedabad presence, not this internship’s exact work location. Current accepting intake remains conflicting; no active card, stipend amount, remote India or student eligibility invented.",
+          "requirements": [
+            {
+              "id": "navchetna-uiux-product-graphics",
+              "text": "Create UI, wireframes, prototypes and scalable components for web/mobile products, plus brand and visual communication assets.",
+              "sourceUrl": "https://www.linkedin.com/posts/uiux-hyderabad_uiux-graphicdesign-designinternship-activity-7533747860471803904-Y9SU"
+            },
+            {
+              "id": "navchetna-uiux-portfolio",
+              "text": "Strong portfolio of UI/UX case studies and/or graphic design; typography, layout, colour and user-centred design fundamentals.",
+              "sourceUrl": "https://www.linkedin.com/posts/uiux-hyderabad_uiux-graphicdesign-designinternship-activity-7533747860471803904-Y9SU"
+            },
+            {
+              "id": "navchetna-uiux-term",
+              "text": "Three-month internship; paid stipend amount unstated and performance-based PPO is conditional. Current intake conflicts with careers page.",
+              "sourceUrl": "https://www.linkedin.com/posts/uiux-hyderabad_uiux-graphicdesign-designinternship-activity-7533747860471803904-Y9SU"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://navchetna.tech/career",
+          "label": "Current official careers status",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Public community post has original publication metadata 2 December 2026 04:24:20UTC and names two paid UI/UX & Graphic Design Interns for three months. Employer public Updates corroborate that wording and show earlier hybrid-cohort closure notices. Current exact careers page explicitly says No open positions currently / not actively hiring right now. Employer website and public company page establish Jodhpur plus Ahmedabad presence, not this internship’s exact work location. Current accepting intake remains conflicting; no active card, stipend amount, remote India or student eligibility invented."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/uiux-hyderabad_uiux-graphicdesign-designinternship-activity-7533747860471803904-Y9SU",
+          "label": "Exact dated community hiring post",
+          "checkedAt": "2026-12-11",
+          "publishedAt": "2026-12-02T04:24:20.201Z",
+          "evidenceStatus": "Rendered original publication metadata; community author, not employer endorsement."
+        },
+        {
+          "url": "https://in.linkedin.com/company/navchetna",
+          "label": "Public employer Updates and locations",
+          "checkedAt": "2026-12-11",
+          "evidenceStatus": "Matching paid three-month role plus older cohort-closure updates. Company-page last published timestamp is not the date of every update."
+        }
+      ],
+      "contact": {
+        "url": "https://navchetna.tech/career",
+        "kind": "Published careers/talent-interest route; current page says no active positions. No message sent.",
+        "sourceUrl": "https://navchetna.tech/career"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-10",
+    "researchedAt": "2026-12-11",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 388,
+    "directoryCount": 399,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-10"
+    "lastResearchRefresh": "2026-12-11"
   }
 }

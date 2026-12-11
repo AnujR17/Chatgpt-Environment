@@ -1,3 +1,13 @@
+## 11 December — research prepared for exact-commit publication
+
+No new distinct eligible card. Sindhura retained absolute10December deadline now passed; archived for research deadline without employer-closure claim. SRV InfoTech exact Indeed advert explicitly expired; archived stable record. HumanX current Mumbai internship and Mid designer inventory/ATS clarified, with historical requirements preserved and current pay/cohort/student eligibility held.
+
+New Possible company awareness: Sarvam AI current designer requires4+years; oldApril intern microsite not renewed. Navchetna Ahmedabad presence and dated paid three-month design post conflict with current careers no-open-positions status; unresolved awareness, no active card. Figr closed visual-intern40–60k/month retained as historical role-specific evidence. Tcules FIL still separate supported fellowship, amount/duration unknown. Astro original KualaLumpur overrides misleading India-remote mirror.
+
+207stable /157active-held /50archived;124internships /33junior;399companies.137actual queries,546due URL retries before fixed targets,158retained public-primary attempts. Accounting PASS463supplied matches/259unresolved including noise;ledger1122/554unresolved,next12December. Eleven old source dispositions resolved, not eleven active retirements. Regional186dated events,all148prior preserved.37of57coverage rows checked. Actual receipts/HTML/audit outsideGit:/workspace/job-refresh-dec11/. Best-effort research, not exhaustive recall.
+
+No UI/code,private state,application/message,task/schedule orenvironment-setting changes. Excel/CSV regenerated. Six JavaScript test files,22Python tests, production build, deadline audit, regional schema, discovery accounting and preservation checks pass. Exact production proof follows READY/live verification. [Research report](public/data/collection-report.md).
+
 ## 10 December — published
 
 Production is READY on final data commit `84c70133f47bb963548e95802f38abe2aee64680`, deployment `dpl_3mdAHQQPvJNogaNhKKzZYp8HsMSn`, verified10December2026 on the existing project/account/topic branch andproduction alias. All11live feed/export files returnHTTP200 andmatch exactcommit bytes;defaultjobs andsources URLs withoutquery also match. Project/account/framework/Node24/protection unchanged;default authenticatedscope,no teamId.
