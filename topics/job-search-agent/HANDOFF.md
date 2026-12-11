@@ -1,4 +1,12 @@
-## 11 December — research prepared for exact-commit publication
+## 11 December — published and live-verified
+
+Production is READY on exact data commit `0cf4774478faa2283f2fe8a49a98eba610cbad14`, deployment `dpl_BXLEfDd5Bfubr5GpiehGrBRvHynR`, existing project/account/topic branch and production alias. All11live feed/export files returnHTTP200 and match exact commit bytes; default jobs and sources URLs without query parameters also match. Compared project/account/framework/Node24/password/SSO/IP protection before and after: unchanged. Used existing default authenticated scope, no teamId. One explicit production deployment for changed research data; this documentation-only proof needs no redeployment.
+
+Live role tracks pass at1440/390/320, including original annual salary units, archives, filters and isolated synthetic applied/blacklist/notes preservation. Regional186event checks pass at1440/1024/850/390/320, including deep link, dates, region/track/programme/status filters, drawers, timezone-safe labels and synthetic ID/name blacklist/history. No runtime errors or submissions. Sources desktop1440fits; existing narrow content width545px remains at390/320. No actual private profile, state or sessions accessed; no UI/code, task/schedule orenvironment-setting changes.
+
+Six JavaScript test files,22Python tests, production build, deadline audit, regional schema, discovery accounting and preservation checks pass. Excel/CSV regenerated;207stable roles,157active-held,50archived;124internships,33junior;399companies,1198source-backed directory requirements,186dated regional events. Two specific advert retirements and two HumanX clarifications; no new distinct eligible card or reopening.137actual query receipts and all546due retries saved outsideGit:/workspace/job-refresh-dec11/, with original HTML, decisions, audit and live proofs. Accounting is limited to the supplied corpus, not vacancy truth or exhaustive recall. No applications or messages.
+
+## 11 December — research details
 
 No new distinct eligible card. Sindhura retained absolute10December deadline now passed; archived for research deadline without employer-closure claim. SRV InfoTech exact Indeed advert explicitly expired; archived stable record. HumanX current Mumbai internship and Mid designer inventory/ATS clarified, with historical requirements preserved and current pay/cohort/student eligibility held.
 
