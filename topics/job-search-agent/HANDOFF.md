@@ -1,3 +1,13 @@
+## 12 December — research prepared for exact-commit publication
+
+Three new held internships: RSquare remote three months fixedINR30–35k/month plus conditional1–5k incentives,apply-by2January2027,brand identity AND UI/product portfolio required; PadosiAgent Ahmedabad six months10–20k/month,Ahmedabad applicants only,apply-by26December; Vardaan Hyderabad five office days3–6months,stipend amount unknown,prior internship OR two real UI/UX projects. Original Vardaan post2December; platform datesPadosi26November/RSquare3December are not employer-original verification or firstSeen. Student/residency/joining/no-fee/process checks explicit; no submission or messages.
+
+Independent junior track produced no new eligible card. Wingskyline12November post outside14days,not renewed by generic careers; new product-company awareness only. Xerago associate2–4years and Bask title-only shell remain excluded/unresolved,not fresher guarantees. Ungrammary remote-floor reconsideration retains current undisclosed pay,graduates-only/not-academic wording and historical monthly/annual conflict. Known unpaid/low-paid/archived originals excluded honestly.
+
+210stable /160active-held /50archived;127internships /33junior;403companies,with new PadosiAgent,Vardaan,Wingskyline,RSquare Possible suggestions.229regional events,all186prior preserved.135actual query receipts;554due retries before fixed targets;154unique public-primary URLs for156records. Accounting PASS490supplied matches/233unresolved including noise;ledger1298/703unresolved,next13December. Seven old source expiries resolved,not active-card retirements.37of57coverage rows checked. Actual receipts/HTML/decisions outsideGit:/workspace/job-refresh-dec12/. Best-effort targeted research,not exhaustive recall.
+
+No UI/code,actual private state,task/schedule,environment settings,applications ormessages changed. Excel/CSV regenerated. Six JavaScript test files,22Python tests, production build, deadline/schema/discovery/preservation checks pass. Exact production and live proof follows publication. [Research report](app/public/data/collection-report.md).
+
 ## 11 December — published and live-verified
 
 Production is READY on exact data commit `0cf4774478faa2283f2fe8a49a98eba610cbad14`, deployment `dpl_BXLEfDd5Bfubr5GpiehGrBRvHynR`, existing project/account/topic branch and production alias. All11live feed/export files returnHTTP200 and match exact commit bytes; default jobs and sources URLs without query parameters also match. Compared project/account/framework/Node24/password/SSO/IP protection before and after: unchanged. Used existing default authenticated scope, no teamId. One explicit production deployment for changed research data; this documentation-only proof needs no redeployment.
