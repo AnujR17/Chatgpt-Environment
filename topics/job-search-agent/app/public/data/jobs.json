@@ -1174,7 +1174,7 @@
       "latestPass": "IndeednewWebsarfresherandproject44dedupe;Naukrirobots/Keyideasemptyshell;X403;Instahyre520;Wellfoundunpaid/410;remoteUSA/oldFoodHunt;HN219IDs/187posts/43broadmatches.25coveragefamiliesrefreshed;unsampleddatespreserved."
     },
     "companyWatchlistAt": "2026-11-21",
-    "companyDirectoryCount": 403,
+    "companyDirectoryCount": 405,
     "coverageNote": "Expanded public research across YC, Wellfound, remote boards, Who is hiring, startup maps and India job boards. Newly discovered is not newly posted; older listings and access limits are labelled.",
     "lastResearchRefresh": "2026-12-12",
     "researchRuns": [
@@ -1965,7 +1965,7 @@
         "note": "Qurious employment salary stays annual. Vytron optional fee training excluded from paid/no-fee recommendations. No UI/private-state/schedule/applications/messages changed."
       }
     ],
-    "refreshSummary": "Three new held internships: Vardaan Hyderabad stipend unknown; PadosiAgent Ahmedabad10–20k/month with Ahmedabad-only constraint; RSquare remote fixed30–35k/month plus conditional incentives. No new junior role; unknown eligibility remains explicit.",
+    "refreshSummary": "Focused omission correction: Vymo Bengaluru internship added onhold,pay/date/contract/student terms unknown. Paytm exact Noida internships documented outside geography; prior generic unresolved reasons repaired.",
     "stipendPolicy": {
       "effectiveAt": "2026-11-05",
       "currency": "INR",
@@ -2081,11 +2081,98 @@
         ],
         "retiredRoleIds": [],
         "note": "New discovery date12December differs from original2December publication. No pay invention, old social renewal or private-state/application change."
+      },
+      {
+        "checkedAt": "2026-12-12",
+        "scope": "User-reported Vymo/Paytm focused correction,not repeated full daily sweep",
+        "newRoleIds": [
+          "linkedin-vymo-product-design-intern-4500684350"
+        ],
+        "retiredRoleIds": [],
+        "note": "Vymo was absent in prior supplied search corpus; Paytm had been encountered without specific disposition. Original dates/pay/experience limits preserved."
       }
     ],
     "regionalResearchUpdatedAt": "2026-12-12"
   },
   "jobs": [
+    {
+      "id": "linkedin-vymo-product-design-intern-4500684350",
+      "companyId": "vymo",
+      "company": "Vymo",
+      "title": "Product Design Intern — freshers welcome, minimum six months",
+      "roleType": "Internship",
+      "sourceType": "LinkedIn Jobs",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350",
+      "applicationUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350",
+      "location": "Bengaluru, Karnataka, India; attendance unconfirmed",
+      "workMode": "Unconfirmed",
+      "region": "Southern India",
+      "payMin": null,
+      "payMax": null,
+      "payVerified": false,
+      "status": "on_hold",
+      "firstSeen": "2026-12-12",
+      "feedAddedAt": "2026-12-12",
+      "checkedAt": "2026-12-12",
+      "postedAt": null,
+      "postedLabel": "Publication conflict: extraction22September2026 versus visible2daysago; Foundit11December is mirror metadata,not verified renewed original date.",
+      "postingDateEvidence": {
+        "date": "2026-09-22",
+        "kind": "Public extraction publication metadata conflicts with relative label; original publication unverified",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350"
+      },
+      "summary": "Missed Bengaluru internship corrected: minimum six months,freshers welcome. Pay,student cohort,current intake and date conflict held.",
+      "evidence": "Focused follow-through after missed employer discovery: exact public LinkedIn Jobs4500684350 advertises Bengaluru Product Design Intern,minimum six months,freshers welcome;1–2years is a bonus,not mandatory. Figma,UI/visual craft,design systems,portfolio,wireframes/prototypes and developer handoff required. No stipend,paid/no-fee contract,current-student cohort,joining or attendance stated. Extraction publication metadata22September2026 conflicts with visible2daysago; original/renewed publication unverified and not called fresh. Normal LinkedIn robots/policy read restricted; separate public rendered detail readable. Normal exact Foundit70243665 independently matches full employer/title/body/minimum six months/freshers wording,with NotDisclosed pay. Its11December metadata/relative label is mirror refresh,not original employer publication; Permanent/full-time metadata conflicts with internship body. Rendered Foundit provider bot-blocked while normal permitted exact read succeeded; no bypass. Official careers URL redirects to generic US product homepage,not an exact employer vacancy. No application or accepting submitted intake tested.",
+      "nextAction": "Confirm current accepting six-month cohort despite publication-date conflict, current-student/full-time eligibility, actual internship contract versus mirror Permanent metadata, joining, attendance and guaranteed paid/no-fee terms. For Bengaluru office verify at leastINR15,000/month; do not infer remote permission or stipend from reputation. User reviews/submits manually.",
+      "requirements": "Minimum six months; freshers welcome. One to two years relevant design experience is an added advantage, not a mandatory minimum.; Strong UI/visual design, typography, colour, spacing and hierarchy; Figma wireframes, high-fidelity prototypes and reusable components.; Design systems/component libraries, user journeys, developer handoff/documentation and cross-functional collaboration.; Online portfolio demonstrating design craft, visual/UI capability, problem-solving process and communication. SaaS/fintech, AI tools and research/testing are bonuses.",
+      "requirementItems": [
+        {
+          "id": "vymo-intern-six-months",
+          "text": "Minimum six months; freshers welcome. One to two years relevant design experience is an added advantage, not a mandatory minimum.",
+          "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350"
+        },
+        {
+          "id": "vymo-intern-ui-figma",
+          "text": "Strong UI/visual design, typography, colour, spacing and hierarchy; Figma wireframes, high-fidelity prototypes and reusable components.",
+          "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350"
+        },
+        {
+          "id": "vymo-intern-systems-handoff",
+          "text": "Design systems/component libraries, user journeys, developer handoff/documentation and cross-functional collaboration.",
+          "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350"
+        },
+        {
+          "id": "vymo-intern-portfolio",
+          "text": "Online portfolio demonstrating design craft, visual/UI capability, problem-solving process and communication. SaaS/fintech, AI tools and research/testing are bonuses.",
+          "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350"
+        }
+      ],
+      "tags": [
+        "Pay to confirm",
+        "Minimum six months",
+        "Freshers welcome",
+        "Publication conflict"
+      ],
+      "listingVerification": "older-listing",
+      "sourceJobId": "4500684350",
+      "additionalSources": [
+        {
+          "platform": "Foundit",
+          "url": "https://www.foundit.in/job/product-design-intern-vymo-bengaluru-bangalore-70243665",
+          "sourceJobId": "70243665",
+          "checkedAt": "2026-12-12",
+          "note": "Normal exact matching mirror readable;11December platform/mirror date not verified renewed employer publication. Internship body conflicts with Permanent metadata. No extra card or pay transfer."
+        }
+      ],
+      "applicationMethod": "Published LinkedIn job application route; sign-in/submission manual only",
+      "automationNotes": "Read-only public research; no application,message or authenticated session used.",
+      "lastSourceCheck": {
+        "checkedAt": "2026-12-12",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350",
+        "status": "public-rendered-job-detail",
+        "note": "Focused follow-through after missed employer discovery: exact public LinkedIn Jobs4500684350 advertises Bengaluru Product Design Intern,minimum six months,freshers welcome;1–2years is a bonus,not mandatory. Figma,UI/visual craft,design systems,portfolio,wireframes/prototypes and developer handoff required. No stipend,paid/no-fee contract,current-student cohort,joining or attendance stated. Extraction publication metadata22September2026 conflicts with visible2daysago; original/renewed publication unverified and not called fresh. Normal LinkedIn robots/policy read restricted; separate public rendered detail readable. Normal exact Foundit70243665 independently matches full employer/title/body/minimum six months/freshers wording,with NotDisclosed pay. Its11December metadata/relative label is mirror refresh,not original employer publication; Permanent/full-time metadata conflicts with internship body. Rendered Foundit provider bot-blocked while normal permitted exact read succeeded; no bypass. Official careers URL redirects to generic US product homepage,not an exact employer vacancy. No application or accepting submitted intake tested."
+      }
+    },
     {
       "id": "internshala-rsquare-uiux-1796272964",
       "companyId": "rsquare-web-studio",

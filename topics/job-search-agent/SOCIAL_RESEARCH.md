@@ -234,3 +234,7 @@ and1October–31December cohort wording;do not borrow these dates or the older
 six-month FIL duration into the current programme. Company careers lists full-time
 roles separately;senior annual salary is not internship pay. The historical
 residency short link was inaccessible,not proven closed by that access failure.
+
+## Research priority from Tuesday15December2026
+
+The existing task prioritises Junior / fresher employment from15December,with internships as a separately researched secondary track. Spend most new discovery and verification on new employers,different openings and remote work explicitly open to India. Verify actual early-career requirements,including whether internships/projects count,and completed-degree/current-student/joining constraints; do not infer professional years from tool lists or projects. Rank stronger advertised pay in original annual/monthly/currency units. No new numerical junior salary floor is confirmed; unknown pay remains held with next actions. Existing geography,internship floors,social age/privacy/source/publication rules remain. Lead the digest with Junior / fresher,then Internships. The same existing7amAsia/Kolkata schedule and environment remain; no new task or assistant.

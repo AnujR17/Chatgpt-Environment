@@ -56352,10 +56352,9 @@
       "sourceUrl": "https://jobs.lever.co/paytm/?workplacetype=remote",
       "title": "Paytm",
       "checkedAt": "2026-12-12",
-      "disposition": "unresolved",
-      "reason": "Prior sourced disposition retained; no independent renewal inferred from this search. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
-      "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
-      "recheckAfter": "2026-12-13",
+      "disposition": "not_role",
+      "reason": "Generic filtered employer inventory URL,not an exact remote vacancy. Current exact design roles are Noida on-site.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
       "evidenceStatus": "Public research disposition;not a received offer or verified eligibility",
       "history": [
         {
@@ -56384,6 +56383,49 @@
               "checkedAt": "2026-12-06",
               "status": "fetched",
               "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            }
+          ]
+        },
+        {
+          "id": "discovery-003ce2ad26f98d",
+          "sourceUrl": "https://jobs.lever.co/paytm/?workplacetype=remote",
+          "title": "Paytm",
+          "checkedAt": "2026-12-12",
+          "disposition": "unresolved",
+          "reason": "Prior sourced disposition retained; no independent renewal inferred from this search. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
+          "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
+          "recheckAfter": "2026-12-13",
+          "evidenceStatus": "Public research disposition;not a received offer or verified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-12-06",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-07",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-08",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-10",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-11",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-12",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
             }
           ]
         }
@@ -56419,7 +56461,8 @@
           "status": "fetched",
           "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
         }
-      ]
+      ],
+      "companyId": "paytm"
     },
     {
       "id": "discovery-8bbe9a03058662",
@@ -59188,10 +59231,9 @@
       "sourceUrl": "https://jobs.lever.co/paytm/?location=Noida%2C+Uttar+Pradesh&workplacetype=remote",
       "title": "Paytm",
       "checkedAt": "2026-12-12",
-      "disposition": "unresolved",
-      "reason": "Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
-      "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
-      "recheckAfter": "2026-12-13",
+      "disposition": "not_role",
+      "reason": "Generic filtered employer inventory URL,not an exact remote vacancy. Current exact design roles are Noida on-site.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
       "evidenceStatus": "Public research disposition;not a received offer or verified eligibility",
       "history": [
         {
@@ -59204,6 +59246,44 @@
           "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
           "recheckAfter": "2026-12-07",
           "evidenceStatus": "Public research disposition;not a received offer or verified eligibility"
+        },
+        {
+          "id": "discovery-cc1a71f5203b60",
+          "sourceUrl": "https://jobs.lever.co/paytm/?location=Noida%2C+Uttar+Pradesh&workplacetype=remote",
+          "title": "Paytm",
+          "checkedAt": "2026-12-12",
+          "disposition": "unresolved",
+          "reason": "Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
+          "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
+          "recheckAfter": "2026-12-13",
+          "evidenceStatus": "Public research disposition;not a received offer or verified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-12-07",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-08",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-10",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-11",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-12",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
+            }
+          ]
         }
       ],
       "researchChecks": [
@@ -59232,7 +59312,8 @@
           "status": "fetched",
           "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
         }
-      ]
+      ],
+      "companyId": "paytm"
     },
     {
       "id": "discovery-88e5e493dad898",
@@ -63801,10 +63882,9 @@
       "sourceUrl": "https://myinternships.in/internships/paytm-is-hiring-ux-research-intern-noida-zoxoc",
       "title": "UX Research Intern at Paytm at Paytm in Noida",
       "checkedAt": "2026-12-12",
-      "disposition": "unresolved",
-      "reason": "Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
-      "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
-      "recheckAfter": "2026-12-13",
+      "disposition": "excluded",
+      "reason": "Mirror describes Noida UXResearch,not eligible geography; no matching current original research role,stipend or duration independently verified. Do not merge a different research title into product-design roles.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
       "evidenceStatus": "Public research disposition;not a received offer or verified eligibility",
       "history": [
         {
@@ -63835,6 +63915,34 @@
               "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
             }
           ]
+        },
+        {
+          "id": "discovery-8c8e2a491e8b90",
+          "sourceUrl": "https://myinternships.in/internships/paytm-is-hiring-ux-research-intern-noida-zoxoc",
+          "title": "UX Research Intern at Paytm at Paytm in Noida",
+          "checkedAt": "2026-12-12",
+          "disposition": "unresolved",
+          "reason": "Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
+          "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
+          "recheckAfter": "2026-12-13",
+          "evidenceStatus": "Public research disposition;not a received offer or verified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-12-10",
+              "status": "HTTP 403",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-11",
+              "status": "HTTP 403",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-12",
+              "status": "HTTP 403",
+              "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
+            }
+          ]
         }
       ],
       "researchChecks": [
@@ -63853,7 +63961,8 @@
           "status": "HTTP 403",
           "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
         }
-      ]
+      ],
+      "companyId": "paytm"
     },
     {
       "id": "discovery-565e7818dd45eb",
@@ -66389,10 +66498,9 @@
       "sourceUrl": "https://jobs.lever.co/paytm/3876b70d-85d2-4128-b3b1-91f078c10eb0",
       "title": "Paytm - Product Design Intern- Paytm",
       "checkedAt": "2026-12-12",
-      "disposition": "unresolved",
-      "reason": "Prior sourced disposition retained; today’s search/access alone does not reconfirm or renew intake. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
-      "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
-      "recheckAfter": "2026-12-13",
+      "disposition": "excluded",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
       "evidenceStatus": "Public research disposition, not a received offer or certified eligibility",
       "history": [
         {
@@ -66446,6 +66554,34 @@
               "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
             }
           ]
+        },
+        {
+          "id": "discovery-14791a673ab4a4",
+          "sourceUrl": "https://jobs.lever.co/paytm/3876b70d-85d2-4128-b3b1-91f078c10eb0",
+          "title": "Paytm - Product Design Intern- Paytm",
+          "checkedAt": "2026-12-12",
+          "disposition": "unresolved",
+          "reason": "Prior sourced disposition retained; today’s search/access alone does not reconfirm or renew intake. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
+          "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
+          "recheckAfter": "2026-12-13",
+          "evidenceStatus": "Public research disposition, not a received offer or certified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-12-10",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-11",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-12",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
+            }
+          ]
         }
       ],
       "researchChecks": [
@@ -66464,7 +66600,8 @@
           "status": "fetched",
           "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
         }
-      ]
+      ],
+      "companyId": "paytm"
     },
     {
       "id": "discovery-01dd3e64067319",
@@ -66707,11 +66844,10 @@
       "sourceUrl": "https://jobs.lever.co/paytm/3876b70d-85d2-4128-b3b1-91f078c10eb0/apply",
       "title": "Paytm - Product Design Intern - Paytm",
       "checkedAt": "2026-12-12",
-      "disposition": "unresolved",
-      "reason": "Prior sourced disposition retained; today’s search/access alone does not reconfirm or renew intake. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
-      "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
-      "recheckAfter": "2026-12-13",
-      "evidenceStatus": "Public research disposition, not a received offer or certified eligibility",
+      "disposition": "excluded",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
       "history": [
         {
           "id": "discovery-24bd07bdb3497b",
@@ -66764,6 +66900,63 @@
               "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
             }
           ]
+        },
+        {
+          "id": "discovery-24bd07bdb3497b",
+          "sourceUrl": "https://jobs.lever.co/paytm/3876b70d-85d2-4128-b3b1-91f078c10eb0/apply",
+          "title": "Paytm - Product Design Intern - Paytm",
+          "checkedAt": "2026-12-12",
+          "disposition": "unresolved",
+          "reason": "Prior sourced disposition retained; today’s search/access alone does not reconfirm or renew intake. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
+          "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
+          "recheckAfter": "2026-12-13",
+          "evidenceStatus": "Public research disposition, not a received offer or certified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-12-10",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-11",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-12",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
+            }
+          ]
+        },
+        {
+          "id": "discovery-24bd07bdb3497b",
+          "sourceUrl": "https://jobs.lever.co/paytm/3876b70d-85d2-4128-b3b1-91f078c10eb0/apply",
+          "title": "Paytm - Product Design Intern - Paytm",
+          "checkedAt": "2026-12-12",
+          "disposition": "excluded",
+          "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+          "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+          "recheckAfter": "2026-12-13",
+          "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-12-10",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-11",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-12",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
+            }
+          ],
+          "companyId": "paytm"
         }
       ],
       "researchChecks": [
@@ -66782,7 +66975,8 @@
           "status": "fetched",
           "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
         }
-      ]
+      ],
+      "companyId": "paytm"
     },
     {
       "id": "discovery-dbc445751e9771",
@@ -71899,10 +72093,9 @@
       "sourceUrl": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
       "title": "Paytm - Product Design Intern - Growth & Communication",
       "checkedAt": "2026-12-12",
-      "disposition": "unresolved",
-      "reason": "Prior sourced disposition retained; today’s search/access alone does not reconfirm or renew intake. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
-      "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
-      "recheckAfter": "2026-12-13",
+      "disposition": "excluded",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
       "evidenceStatus": "Public research disposition, not a received offer or certified eligibility",
       "history": [
         {
@@ -71933,6 +72126,29 @@
               "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
             }
           ]
+        },
+        {
+          "id": "discovery-56381d239d1984",
+          "sourceUrl": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+          "title": "Paytm - Product Design Intern - Growth & Communication",
+          "checkedAt": "2026-12-12",
+          "disposition": "unresolved",
+          "reason": "Prior sourced disposition retained; today’s search/access alone does not reconfirm or renew intake. Plausible public keyword match; bounded discovery did not establish complete current employer-original intake,publication,geography,experience,pay and student eligibility. Not an active recommendation.",
+          "nextAction": "Follow exact employer role/post and published application destination; verify current intake,location,experience,paid/no-fee terms,current-student cohort,duration and joining.",
+          "recheckAfter": "2026-12-13",
+          "evidenceStatus": "Public research disposition, not a received offer or certified eligibility",
+          "researchChecks": [
+            {
+              "checkedAt": "2026-12-11",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets. Response/shell/access failure alone neither verifies eligible intake nor proves closure."
+            },
+            {
+              "checkedAt": "2026-12-12",
+              "status": "fetched",
+              "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
+            }
+          ]
         }
       ],
       "researchChecks": [
@@ -71946,7 +72162,8 @@
           "status": "fetched",
           "note": "Normal exact URL retried before fixed targets; response or access failure alone does not establish renewed intake or employer closure."
         }
-      ]
+      ],
+      "companyId": "paytm"
     },
     {
       "id": "discovery-dbc93bcabf6f57",
@@ -75965,6 +76182,256 @@
       "nextAction": "Follow exact employer role/post and application destination; verify accepting cohort, eligible location, experience, paid/no-fee terms, student eligibility, duration and joining.",
       "recheckAfter": "2026-12-13",
       "evidenceStatus": "Public research disposition, not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-b50beff6d17224",
+      "sourceUrl": "https://internshala.com/internship/detail/brand-and-marketing-design-internship-in-bangalore-at-vymo1779737191",
+      "title": "Brand And Marketing Design Internship in Bangalore at Vymo",
+      "checkedAt": "2026-12-12",
+      "disposition": "unresolved",
+      "companyId": "vymo",
+      "reason": "Potential separate Vymo role/mirror; exact identity,intake,pay and original date not independently verified. Do not transfer terms across product versus brand/marketing roles.",
+      "nextAction": "Verify exact current original and distinguish role identity,student/geography/stipend/duration terms.",
+      "recheckAfter": "2026-12-13",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-002c04720cd88d",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-vymo-4500684350",
+      "title": "Product Design Intern at Vymo — Bengaluru, Karnataka, India",
+      "checkedAt": "2026-12-12",
+      "disposition": "feed",
+      "jobId": "linkedin-vymo-product-design-intern-4500684350",
+      "companyId": "vymo",
+      "reason": "Focused follow-through after missed employer discovery: exact public LinkedIn Jobs4500684350 advertises Bengaluru Product Design Intern,minimum six months,freshers welcome;1–2years is a bonus,not mandatory. Figma,UI/visual craft,design systems,portfolio,wireframes/prototypes and developer handoff required. No stipend,paid/no-fee contract,current-student cohort,joining or attendance stated. Extraction publication metadata22September2026 conflicts with visible2daysago; original/renewed publication unverified and not called fresh. Normal LinkedIn robots/policy read restricted; separate public rendered detail readable. Normal exact Foundit70243665 independently matches full employer/title/body/minimum six months/freshers wording,with NotDisclosed pay. Its11December metadata/relative label is mirror refresh,not original employer publication; Permanent/full-time metadata conflicts with internship body. Rendered Foundit provider bot-blocked while normal permitted exact read succeeded; no bypass. Official careers URL redirects to generic US product homepage,not an exact employer vacancy. No application or accepting submitted intake tested.",
+      "nextAction": "Confirm current accepting six-month cohort despite publication-date conflict, current-student/full-time eligibility, actual internship contract versus mirror Permanent metadata, joining, attendance and guaranteed paid/no-fee terms. For Bengaluru office verify at leastINR15,000/month; do not infer remote permission or stipend from reputation. User reviews/submits manually.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-2f48a22ea9918b",
+      "sourceUrl": "https://nextleap.app/jobs/ui-ux-design/product-design-intern-vymo/eqvc7o93",
+      "title": "NextLeap | Product Design Intern - Vymo",
+      "checkedAt": "2026-12-12",
+      "disposition": "unresolved",
+      "companyId": "vymo",
+      "reason": "Potential separate Vymo role/mirror; exact identity,intake,pay and original date not independently verified. Do not transfer terms across product versus brand/marketing roles.",
+      "nextAction": "Verify exact current original and distinguish role identity,student/geography/stipend/duration terms.",
+      "recheckAfter": "2026-12-13",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-0f6919047d1b8f",
+      "sourceUrl": "https://freshersnow.com/vymo-internship",
+      "title": "Vymo Internship for 2027, 2026 batch freshers",
+      "checkedAt": "2026-12-12",
+      "disposition": "historical",
+      "companyId": "vymo",
+      "reason": "Older2025 article/mirror evidence; current indexed year headings do not renew original intake or establish pay.",
+      "nextAction": "Use separately current exact employer role and dates; do not call this a fresh vacancy.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-e0bfacf4a08dd0",
+      "sourceUrl": "https://studentinternships.org/internship/vymo-ui-ux-design-intern-8fbe349cecdf",
+      "title": "UI/UX Design Intern at Vymo, Bengaluru 2026",
+      "checkedAt": "2026-12-12",
+      "disposition": "unresolved",
+      "companyId": "vymo",
+      "reason": "Potential separate Vymo role/mirror; exact identity,intake,pay and original date not independently verified. Do not transfer terms across product versus brand/marketing roles.",
+      "nextAction": "Verify exact current original and distinguish role identity,student/geography/stipend/duration terms.",
+      "recheckAfter": "2026-12-13",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-d8447d16844561",
+      "sourceUrl": "https://fresheroffcampus.com/vymo-off-campus",
+      "title": "Vymo Off Campus Hiring Fresher For Product Design Intern | Bengaluru - Fresheroffcampus",
+      "checkedAt": "2026-12-12",
+      "disposition": "historical",
+      "companyId": "vymo",
+      "reason": "Older2025 article/mirror evidence; current indexed year headings do not renew original intake or establish pay.",
+      "nextAction": "Use separately current exact employer role and dates; do not call this a fresh vacancy.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-0ad0e58cae85f5",
+      "sourceUrl": "https://www.foundit.in/job/product-design-intern-vymo-bengaluru-bangalore-70243665",
+      "title": "Product Design Intern with 0 - 2 Years of Experience at Vymo in Bengaluru ...",
+      "checkedAt": "2026-12-12",
+      "disposition": "duplicate",
+      "jobId": "linkedin-vymo-product-design-intern-4500684350",
+      "companyId": "vymo",
+      "reason": "Focused follow-through after missed employer discovery: exact public LinkedIn Jobs4500684350 advertises Bengaluru Product Design Intern,minimum six months,freshers welcome;1–2years is a bonus,not mandatory. Figma,UI/visual craft,design systems,portfolio,wireframes/prototypes and developer handoff required. No stipend,paid/no-fee contract,current-student cohort,joining or attendance stated. Extraction publication metadata22September2026 conflicts with visible2daysago; original/renewed publication unverified and not called fresh. Normal LinkedIn robots/policy read restricted; separate public rendered detail readable. Normal exact Foundit70243665 independently matches full employer/title/body/minimum six months/freshers wording,with NotDisclosed pay. Its11December metadata/relative label is mirror refresh,not original employer publication; Permanent/full-time metadata conflicts with internship body. Rendered Foundit provider bot-blocked while normal permitted exact read succeeded; no bypass. Official careers URL redirects to generic US product homepage,not an exact employer vacancy. No application or accepting submitted intake tested.",
+      "nextAction": "Confirm current accepting six-month cohort despite publication-date conflict, current-student/full-time eligibility, actual internship contract versus mirror Permanent metadata, joining, attendance and guaranteed paid/no-fee terms. For Bengaluru office verify at leastINR15,000/month; do not infer remote permission or stipend from reputation. User reviews/submits manually.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-cbd1b85a93b5c6",
+      "sourceUrl": "https://tal.club/jobs/product-design-intern-vymo-bengaluru-YHl38RYmXt",
+      "title": "Product Design Intern at Vymo",
+      "checkedAt": "2026-12-12",
+      "disposition": "unresolved",
+      "companyId": "vymo",
+      "reason": "Potential separate Vymo role/mirror; exact identity,intake,pay and original date not independently verified. Do not transfer terms across product versus brand/marketing roles.",
+      "nextAction": "Verify exact current original and distinguish role identity,student/geography/stipend/duration terms.",
+      "recheckAfter": "2026-12-13",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-4e2ba07fb0e2e2",
+      "sourceUrl": "https://myinternships.in/internships/paytm-is-hiring-product-design-intern-noida-1rgo0k",
+      "title": "Paytm Is Hiring Product Design Noida 1rgo0k Internships in India 2026",
+      "checkedAt": "2026-12-12",
+      "disposition": "excluded",
+      "companyId": "paytm",
+      "reason": "Mirror describes Noida UXResearch,not eligible geography; no matching current original research role,stipend or duration independently verified. Do not merge a different research title into product-design roles.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
+      "history": [
+        {
+          "id": "discovery-4e2ba07fb0e2e2",
+          "sourceUrl": "https://myinternships.in/internships/paytm-is-hiring-product-design-intern-noida-1rgo0k",
+          "title": "Paytm Is Hiring Product Design Noida 1rgo0k Internships in India 2026",
+          "checkedAt": "2026-12-12",
+          "disposition": "excluded",
+          "companyId": "paytm",
+          "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+          "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+          "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+        }
+      ]
+    },
+    {
+      "id": "discovery-eeef3bf8d7b731",
+      "sourceUrl": "https://unstop.com/internships/product-design-intern-paytm-1756992",
+      "title": "Product Design Intern in Noida at Paytm | Unstop",
+      "checkedAt": "2026-12-12",
+      "disposition": "excluded",
+      "companyId": "paytm",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
+      "history": [
+        {
+          "id": "discovery-eeef3bf8d7b731",
+          "sourceUrl": "https://unstop.com/internships/product-design-intern-paytm-1756992",
+          "title": "Product Design Intern in Noida at Paytm | Unstop",
+          "checkedAt": "2026-12-12",
+          "disposition": "excluded",
+          "companyId": "paytm",
+          "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+          "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+          "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0e97dee0bf43be",
+      "sourceUrl": "https://hiredoor.in/blog/new-internships-added-today-10-dec-2026",
+      "title": "45 New Internships Added – 10 Dec 2026",
+      "checkedAt": "2026-12-12",
+      "disposition": "unresolved",
+      "companyId": "vymo",
+      "reason": "Potential separate Vymo role/mirror; exact identity,intake,pay and original date not independently verified. Do not transfer terms across product versus brand/marketing roles.",
+      "nextAction": "Verify exact current original and distinguish role identity,student/geography/stipend/duration terms.",
+      "recheckAfter": "2026-12-13",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+    },
+    {
+      "id": "discovery-7dfbc71d87c835",
+      "sourceUrl": "https://opendoorscareers.com/jobs/product-design-intern-mpuwwivy",
+      "title": "Product Design Intern at Paytm - Open Doors Careers",
+      "checkedAt": "2026-12-12",
+      "disposition": "excluded",
+      "companyId": "paytm",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
+      "history": [
+        {
+          "id": "discovery-7dfbc71d87c835",
+          "sourceUrl": "https://opendoorscareers.com/jobs/product-design-intern-mpuwwivy",
+          "title": "Product Design Intern at Paytm - Open Doors Careers",
+          "checkedAt": "2026-12-12",
+          "disposition": "excluded",
+          "companyId": "paytm",
+          "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+          "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+          "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+        }
+      ]
+    },
+    {
+      "id": "discovery-9c81522b78f470",
+      "sourceUrl": "https://uiuxjobsboard.com/job/1489426-product-design-intern-noida-india",
+      "title": "Product Design Intern at Paytm in Noida India",
+      "checkedAt": "2026-12-12",
+      "disposition": "excluded",
+      "companyId": "paytm",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
+      "history": [
+        {
+          "id": "discovery-9c81522b78f470",
+          "sourceUrl": "https://uiuxjobsboard.com/job/1489426-product-design-intern-noida-india",
+          "title": "Product Design Intern at Paytm in Noida India",
+          "checkedAt": "2026-12-12",
+          "disposition": "excluded",
+          "companyId": "paytm",
+          "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+          "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+          "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+        }
+      ]
+    },
+    {
+      "id": "discovery-eda3db64c44d6a",
+      "sourceUrl": "https://startup.jobs/product-design-intern-paytm-paytmlabs-10089527",
+      "title": "Product Design Intern- Paytm at Paytm Labs",
+      "checkedAt": "2026-12-12",
+      "disposition": "excluded",
+      "companyId": "paytm",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
+      "history": [
+        {
+          "id": "discovery-eda3db64c44d6a",
+          "sourceUrl": "https://startup.jobs/product-design-intern-paytm-paytmlabs-10089527",
+          "title": "Product Design Intern- Paytm at Paytm Labs",
+          "checkedAt": "2026-12-12",
+          "disposition": "excluded",
+          "companyId": "paytm",
+          "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+          "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+          "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5d9a264def514a",
+      "sourceUrl": "https://ixdf.org/jobs/product-design-intern-paytm-noida",
+      "title": "Product Design Intern – Paytm (Noida, India)",
+      "checkedAt": "2026-12-12",
+      "disposition": "excluded",
+      "companyId": "paytm",
+      "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+      "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+      "evidenceStatus": "Focused public research;not a received offer or certified eligibility",
+      "history": [
+        {
+          "id": "discovery-5d9a264def514a",
+          "sourceUrl": "https://ixdf.org/jobs/product-design-intern-paytm-noida",
+          "title": "Product Design Intern – Paytm (Noida, India)",
+          "checkedAt": "2026-12-12",
+          "disposition": "excluded",
+          "companyId": "paytm",
+          "reason": "Normal exact employer Lever originals confirm two distinct internships in Noida,UttarPradesh,on-site. ProductDesign3876 requires final-year Design/HCI/Interaction/VisualCommunication or related degree and portfolio/Figma/AI-tool familiarity. Growth&Communicationc808 accepts final-year/recent design graduates0–1year,UI/visual portfolio,Figma,typography and microcopy; motion/consumer-fintech/AI iteration are bonuses. Current bodies do not state stipend or duration. Earlier cached January–May wording is not transferred into changed current body. Platform datePosted16September2026 for3876 and9December2026 forc808 is not independently verified original employer publication. Noida is outside current eligible geography; the specific Onething Gurgaon exception does not extend to Paytm. These are current advertised employer roles,not closed,not active eligible recommendations or received offers. Prior generic unresolved labels lacked this concrete disposition. Mirror roundup dates,unverified pay/duration and other-role recommendations do not grant India-remote eligibility.",
+          "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
+          "evidenceStatus": "Focused public research;not a received offer or certified eligibility"
+        }
+      ]
     }
   ],
   "history": [
@@ -76213,6 +76680,34 @@
       "omittedCandidates": 0,
       "sampleOnly": false,
       "limits": "Only supplied receipt text and the declared sample are audited. A pass is accounting, not vacancy verification, full source coverage or a no-missed-jobs guarantee."
+    },
+    {
+      "scope": "Vymo/Paytm user-reported omission review,not a full daily pass",
+      "checkedAt": "2026-12-12",
+      "passed": true,
+      "candidateCount": 17,
+      "accountedCount": 17,
+      "unresolvedCount": 5,
+      "missing": [],
+      "invalid": [],
+      "receiptErrors": [],
+      "omittedCandidates": 0,
+      "sampleOnly": false,
+      "limits": "Only supplied receipt text and the declared sample are audited. A pass is accounting, not vacancy verification, full source coverage or a no-missed-jobs guarantee."
     }
-  ]
+  ],
+  "latestSupplementalAudit": {
+    "scope": "Vymo/Paytm user-reported omission review,not a full daily pass",
+    "checkedAt": "2026-12-12",
+    "passed": true,
+    "candidateCount": 17,
+    "accountedCount": 17,
+    "unresolvedCount": 5,
+    "missing": [],
+    "invalid": [],
+    "receiptErrors": [],
+    "omittedCandidates": 0,
+    "sampleOnly": false,
+    "limits": "Only supplied receipt text and the declared sample are audited. A pass is accounting, not vacancy verification, full source coverage or a no-missed-jobs guarantee."
+  }
 }

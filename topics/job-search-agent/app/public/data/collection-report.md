@@ -1,3 +1,15 @@
+# Focused Vymo/Paytm correction —12December2026
+
+Vymo was absent from the saved135-query corpus,so the earlier search missed this employer. Exact LinkedIn4500684350 plus genuine normal-readable Foundit70243665 now support one stable held Bengaluru ProductDesignIntern card: minimum six months,freshers welcome,1–2years optional bonus,stipend/student/cohort/attendance unknown. Public extraction22September metadata conflicts with2daysago label; mirror11December metadata is not renewed original publication. No fresh-post or guaranteed paid-intake claim. Original normal LinkedIn access restricted; rendered public detail readable; Foundit rendered provider blocked but normal permitted exact read succeeded. Official careers route redirects generic US homepage.
+
+Paytm had been encountered but retained generic unresolved notes. Current exact employer Lever3876b70d andc8082bf7 both Noida on-site,outside current geography; no active eligible card. Two distinct company-directory roles preserve final-year/recent0–1year requirements and unknown stipend/duration; older cached cohort wording not transferred into changed body. Generic remote-filter inventory URLs are not roles; separate UXResearch mirror is unverified. This is a concrete eligibility disposition,not employer closure or an NCR-wide exception.
+
+211stable roles /161active-held /50archived;405companies,1223directory requirements,231dated regional events with all229prior preserved. Two focused queries,17supplied matches accounted,5unresolved,next13December. Earlier daily135-query/490match snapshot remains history,not retroactively exhaustive. Receipts/HTML/decisions outsideGit:/workspace/job-correction-vymo-paytm-dec12/. No applications/messages/private-state orUI changes.
+
+Existing automation prompt updated successfully: from Tuesday15December2026,Junior/fresher employment is the primary independent track,remoteIndia first,new employers/different openings and stronger advertised pay prioritised; internships secondary. Actual early-career/student/experience eligibility and original salary units required. No new numerical junior salary floor invented. Existing daily07:00Asia/Kolkata schedule,environment and task preserved. Updated SOCIAL_RESEARCH.md records this date-gated priority; no new task or assistant.
+
+## Earlier daily refresh snapshot
+
 # 12 December 2026 research snapshot
 
 Three newly discovered internship cards prepared for exact topic-branch production publication. Their original/platform dates remain separate from today's discovery. READY, exact commit and live-byte proof follow in the handoff; a branch push alone is not publication.
