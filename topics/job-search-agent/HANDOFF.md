@@ -1,4 +1,12 @@
-## 12 December — Vymo/Paytm focused correction, publication pending
+## 12 December — Vymo/Paytm correction published and verified
+
+Production READY on exact data commit `1b573803124060cf38b7f82f566190c8a4387ef0`, deployment `dpl_5uCa2JBjtTnQvPhc6C1yWyCMKAhg`, existing project/account/topic branch and production alias. All 11 live feed/export files and default jobs/sources URLs match exact commit bytes. Project/account/framework/Node24/password/SSO/IP settings compared before/after and unchanged; default authenticated scope, no teamId. Documentation-only proof below needs no redeployment.
+
+Validation passed: six JavaScript test files, 22 Python tests, Vite build, structured deadline audit, 231 regional checks, preservation of all 210 earlier role objects/403 companies/229 regional checks and all 9,727 earlier source records. Focused discovery accounting passed 17/17 supplied matches with five unresolved actions; this is accounting, not exhaustive discovery. Live fresh-browser checks at 1440/390/320 confirm Vymo appears once with unknown pay and six-month term, Paytm is absent from active recommendations, and the 12 December feed date displays. Discover layouts fit; existing Sources narrow-screen width remains 545px and was not changed. No submissions or real private browser state used. Proof/receipts outside Git: `/workspace/job-correction-vymo-paytm-dec12/`.
+
+Existing automation successfully retains its daily 07:00 Asia/Kolkata schedule and switches to Junior / fresher as primary, Internships as secondary from Tuesday, 15 December 2026. Wider new-employer and India-eligible remote discovery, stronger advertised employment pay in original units, and actual early-career/student requirements remain explicit. No numerical junior salary floor was invented.
+
+## 12 December — Vymo/Paytm focused correction research snapshot
 
 Vymo was absent from the saved135-query corpus,so the earlier search missed this employer. Exact LinkedIn4500684350 plus genuine normal-readable Foundit70243665 now support one stable held Bengaluru ProductDesignIntern card: minimum six months,freshers welcome,1–2years optional bonus,stipend/student/cohort/attendance unknown. Public extraction22September metadata conflicts with2daysago label; mirror11December metadata is not renewed original publication. No fresh-post or guaranteed paid-intake claim. Original normal LinkedIn access restricted; rendered public detail readable; Foundit rendered provider blocked but normal permitted exact read succeeded. Official careers route redirects generic US homepage.
 
