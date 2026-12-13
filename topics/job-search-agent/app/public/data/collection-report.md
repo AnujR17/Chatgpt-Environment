@@ -1,3 +1,36 @@
+# 13 December 2026 public research refresh
+
+Two independent tracks were researched. Before 15 December the existing priorities remain; the saved junior-first policy begins Tuesday 15 December with the same daily schedule.
+
+## Internships
+
+New Creadefy exact employer UI/UX internship: remote anywhere in India, three months, part-time 10–15 hours/week. College/personal case studies accepted. Employer FAQ confirms monthly stipend, but numerical amount is undisclosed, so payMin/payMax stay null and role stays on hold. Confirm INR10,000 minimum, no fees, task scope, student/cohort/joining and part-time suitability. No full-time equivalence or guaranteed matching pay inferred.
+
+OPSAI stable advert retired because the exact employer ZohoRecruit body explicitly says posting no longer available. Requirements/pay/source history retained; no employer-wide closure or private-stage change. Sarvam Product User Research internship: exact Startup.jobs mirror explicitly unavailable, current employer inventory lacks matching internship; historical six-month/final-year terms and modeled pay not current offer. Siellium exact Indeed remote advert INR2–5k/month excluded below floor. AppsBrain indexed7–8k/month is below floor; current404/server-shell is not a live offer or employer-wide closure.
+
+## Junior / fresher
+
+New conditional ExcelGens EX120 recruiter ATS role: Bengaluru hybrid two office days, full-time12:00–20:30IST with timezone flexibility, INR450,000–500,000/year directly advertised. Annual employment salary stays in original units, not a monthly stipend. Header considers internships, bootcamp projects or portfolio work, but required qualifications repeat2+years and expert Figma. Confirm actual experience acceptance, current-student employment, degree/equivalent route, Figma/tokens/WCAG evidence, attendance, contract, pay breakdown and joining. Unnamed financial client not guessed. ZipRecruiter matching crosspost deduplicated; mirror4December and original relative one-week label do not establish verified original publication.
+
+Remote junior follow-through: STERRY and Skyrocket Working Nomads exact mirrors expired and list USA/Philippines. Taskade exact current Product Designer original requires4+years and no explicit India permission. No new confirmed eligible India-remote junior card verified in this bounded sample.
+
+## Coverage and accounting
+
+135 unique executed queries:111 versioned date-gated plan plus24 supplemental. Separate simple title, UX Research, trainee, referral roundup, public forms, junior/ATS/boards and dated Posts/Updates/X discovery. All702 due unresolved public URLs retried before fixed-target source rechecks. 158 active primary URLs observed for160 in-scope records; access or shell alone does not reconfirm terms. Fourteen old source/mirror expiry dispositions resolved, distinct from the one active OPSAI retirement. Original date/pay/requirements and prior source history retained.
+
+Accounting PASS458 supplied plausible matches,458 accounted,222 unresolved including noise; not vacancy verification, exhaustive recall or a no-missed-jobs claim. Public ledger unresolved791 next14December, plus explicit original/source next actions. Irrelevant CVs/profiles/contact aggregates kept out of public data. Raw receipts, HTML, source decisions and tests outside Git: /workspace/job-refresh-dec13/.
+
+Indeed, Naukri, X, LinkedIn Jobs and Posts/Updates, original careers/ATS, YC/Work at a Startup, Wellfound, HN, Himalayas, WWR, RemoteOK, Remotive, Remote.co, Working Nomads, Cutshort, Unstop, Internshala, Instahyre, Prosple, Hirist, Foundit, Apna, Shine, Peerlist, Freshersworld, AICTE and combined startup-map discovery searched as targeted public/index samples. Naukri category empty normal body and X endpoint restricted; no authenticated access or no-openings claim. Some search attempts temporarily rate-limited then succeeded; raw failed/successful attempts retained. HN current monthly extracted page sample has three product-designer phrase matches, not three jobs; Taskade senior original followed, personal job-seeking material not published. No whole-thread/API completeness claim.
+
+## Public board changes
+
+213 stable roles /162 active-held /51 archived;128 internships /34 junior. 407 companies, two new editable Possible suggestions Creadefy and ExcelGens, not hiring probabilities. Sarvam historical research evidence added separately. 278 regional dated events retain all231 prior checks;45 due source observations and two new role checks. Source observations are dated research, not newly verified vacancies. Company/role/export IDs preserved; Excel and company-directory CSV regenerated with supported workflow.
+
+No UI/code, actual browser-private state, profile, applications/messages, task/schedule or environment settings changed. Existing production exact-commit verification required before claiming live refresh.
+
+
+---
+
 # Focused Vymo/Paytm correction —12December2026
 
 Vymo was absent from the saved135-query corpus,so the earlier search missed this employer. Exact LinkedIn4500684350 plus genuine normal-readable Foundit70243665 now support one stable held Bengaluru ProductDesignIntern card: minimum six months,freshers welcome,1–2years optional bonus,stipend/student/cohort/attendance unknown. Public extraction22September metadata conflicts with2daysago label; mirror11December metadata is not renewed original publication. No fresh-post or guaranteed paid-intake claim. Original normal LinkedIn access restricted; rendered public detail readable; Foundit rendered provider blocked but normal permitted exact read succeeded. Official careers route redirects generic US homepage.

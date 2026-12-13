@@ -1,3 +1,11 @@
+## 13 December — research prepared, publication pending
+
+Two new held leads: Creadefy exact employer remote India internship, paid monthly amount unknown, three months part-time10–15hours/week; ExcelGens EX120 Bengaluru hybrid junior employment, INR450,000–500,000/year,2+years repeated but internships/bootcamp/projects considered. Advanced Figma/WCAG/student/attendance/pay breakdown checks explicit; no invented experience or unnamed client. OPSAI exact employer advert explicitly unavailable, retired stable record. Sarvam research-intern mirror unavailable and current inventory no matching internship; historical awareness only.
+
+213stable roles /162active-held /51archived;128internships /34junior;407companies. Creadefy/ExcelGens new Possible suggestions, not probabilities; Sarvam historical evidence updated. 278regional events preserve all231 prior events. 135actual unique queries,702due retries,158active primary URLs observed. Accounting PASS458 supplied matches/222unresolved including noise, not exhaustive recall or vacancy truth. Fourteen old source expiries resolved, separate from one active retirement. Public ledger791unresolved with next14December actions. Receipts/HTML/decisions outside Git:/workspace/job-refresh-dec13/.
+
+Before15December retain existing priorities; junior-first date-gated policy and existing07:00Asia/Kolkata schedule unchanged. No UI/code/private-state/application/message/task/environment setting changes. Supported Excel/CSV regenerated. Six JavaScript test files,22Python tests, build, deadline/schema/accounting and preservation checks pass; exact production/live proof follows READY.
+
 ## 12 December — Vymo/Paytm correction published and verified
 
 Production READY on exact data commit `1b573803124060cf38b7f82f566190c8a4387ef0`, deployment `dpl_5uCa2JBjtTnQvPhc6C1yWyCMKAhg`, existing project/account/topic branch and production alias. All 11 live feed/export files and default jobs/sources URLs match exact commit bytes. Project/account/framework/Node24/password/SSO/IP settings compared before/after and unchanged; default authenticated scope, no teamId. Documentation-only proof below needs no redeployment.
