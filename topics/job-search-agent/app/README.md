@@ -1,4 +1,14 @@
-## 13 December — research prepared, publication pending
+## 13 December — published and live-verified
+
+Production READY on exact data commit `ad5208828b4c48f806ba903392e85a3e7c03fff7`, deployment `dpl_GUv46h7Ez9aChbkaBvNPYSYjUgC8`, existing project/account/topic branch and production alias. All11 live feed/export files and default jobs/sources URLs returnHTTP200 and match exact commit bytes. Project/account/framework/Node24/password/SSO/IP settings compared before/after and unchanged; default connection scope, no teamId. One explicit deployment for changed public data; this documentation-only proof needs no redeployment.
+
+Live new-card checks pass1440/390/320: Creadefy and ExcelGens each once,13December date, unknown stipend and annual employment salary separate, OPSAI absent active. Role tracks pass1440/390/320 with filters, archives, annual units and synthetic applied/blacklist/notes preservation. Regional278 events pass1440/1024/850/390/320 with dates, regions, role/programme/status filters, drawers, timezone-safe labels and synthetic ID/name blacklist/history. No runtime errors or submissions. Discover/regional layouts fit; existing Sources narrow content width545px remains at390/320 while desktop1440fits. No UI/code changes or real private-state access.
+
+Six JavaScript test files,22Python tests, build, deadline audit, regional schema, discovery accounting and preservation checks pass. Excel/CSV regenerated:213roles,407companies,1234directory requirements,10105sources,57coverage rows (38 checked today). All211 prior role IDs and231 prior regional events preserved; only OPSAI explicit employer-advert retirement changes old role status. Two new held roles, no reopenings. New Possible suggestions Creadefy/ExcelGens; Sarvam historical research and OPSAI directory disposition updated. Accounting458 supplied matches/222unresolved,135unique actual queries,702due retries and158active primary URL observations are bounded evidence, not exhaustive vacancy recall. Public ledger791unresolved with next14December actions. Receipts/HTML/decisions/live proofs outside Git:/workspace/job-refresh-dec13/.
+
+Existing daily07:00Asia/Kolkata schedule and15December junior-first policy unchanged; current two-track priorities retained today. No applications, messages, main merge, task or environment-setting changes.
+
+## 13 December — research details
 
 Two new held leads: Creadefy exact employer remote India internship, paid monthly amount unknown, three months part-time10–15hours/week; ExcelGens EX120 Bengaluru hybrid junior employment, INR450,000–500,000/year,2+years repeated but internships/bootcamp/projects considered. Advanced Figma/WCAG/student/attendance/pay breakdown checks explicit; no invented experience or unnamed client. OPSAI exact employer advert explicitly unavailable, retired stable record. Sarvam research-intern mirror unavailable and current inventory no matching internship; historical awareness only.
 
