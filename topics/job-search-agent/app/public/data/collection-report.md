@@ -1,3 +1,38 @@
+# 14 December 2026 public research refresh
+
+Before15December retain the current two-track priorities. The existing saved junior-first policy begins tomorrow,Tuesday15December,with the same task/schedule/environment. No new scheduler,assistant or UI change.
+
+## Internships
+
+Newly discovered Yathi Solutions exact Peerlist UI/UX Designer Intern: six months,Hyderabad office mandatory,English AND Telugu spoken/written,portfolio,Figma/Canva/Photoshop/Illustrator and AI tools. Pay,paid guarantee,no-fee/student/joining terms unstated. Company profile says5moago,so older-listing/on_hold until current accepting cohort confirmed; discovery14December is not fresh publication. Employer-linked yathisolutions.com rendered request unreachable; normal read title-only,not independent current role/pay corroboration. Confirm current cohort,language requirement,student eligibility,office attendance and guaranteed INR15,000/month minimum,no fees.
+
+No newly confirmed monthly stipend match. Omnipresence exact employer internship explicitly filled; Zorvyn Peerlist25k/month remote advert explicitly archived,conditional PPO up-to12lakh/year historical not received offer. TensorGo historical intern URL redirects generic careers; hussh exact page410,neither renewed intake nor employer-wide closure inferred. Bluepixel Ahmedabad original still welcomes freshers/pursuing-or-completed degree with current numerical stipend unknown; stable card retained.
+
+Updated Priberry retained remote India six-month full-time internship: exact public insiderOne body still advertises INR40,000–60,000/month and students/recent graduates,with portfolio/strongFigma and three-hour work sample. Absolute Apply by14December conflicts with1dayleft relative label. Deadline today remains visible until exact cutoff/timezone or early closure established; no date reset or application submitted. Retained original pay/source caveats preserved.
+
+## Junior / fresher
+
+New held Yakbos exact employer blended UI/UX Design Intern / Associate advert:0–2years explicitly accepts internships,freelance,academic projects and personal portfolios. Body Bengaluru hybrid/remote and Full-Time / Internship-to-Full-Time; taxonomy also lists Shillong/multiple types,so final contract and work mode unconfirmed. Remote India keyword footer does not establish country-contract permission. Salary/stipend,paid guarantee,duration,student/joining/no-fee terms unknown; no numeric compensation inferred. One stable Junior / fresher card,not separate intern and associate headcount. Confirm Bengaluru or explicitly India-eligible remote engagement,paid contract/current-student eligibility and original salary period.
+
+New MaytrixTech Possible directory awareness: exact employer fresher full-time UI/UX role,India Hybrid,portfolio/Figma/research/flows/prototypes/handoff. Role office city and current-student/salary terms unverified; homepage Bengaluru AI-lab reference is not proof of this role location. Confirm eligible worksite before adding active feed card. Ken Research junior original mirror Gurugram office outside geography; no NCR-wide exception. Existing ExcelGens original annual compensation/history preserved.
+
+## Coverage and accountability
+
+135 unique executed queries:111 dated versioned plan plus24 supplemental. Independent simple-title,UXResearch,trainee,referral-roundup,public-form,ATS,job-board,social and regional discovery. Due791 unresolved public URLs retried before fixed-target source rechecks;159 active primary URLs observed for161in-scope records. A page or shell response is not full term/current-intake verification. Three old source advert expiries resolved,not active role retirements. No active retirement or reopening verified today.
+
+Supported accounting PASS462 supplied plausible matches,all462 accounted,219unresolved including noise; public ledger1531entries/851unresolved with15December next actions. Passing is accounting only,not vacancy verification,exhaustive internet recall or no-missed-post guarantee. Raw failed/successful tool receipts,HTML,adapter,decisions and audit outside Git:/workspace/job-refresh-dec14/. Personal CVs/profiles/contact aggregates kept out of public data.
+
+Actual targeted public/index searches include Indeed,Naukri,X,LinkedIn Jobs/Posts/Updates,employer ATS,YC/WorkatStartup,Wellfound,HN,Himalayas,WWR,RemoteOK,Remotive,Remote.co,WorkingNomads,Cutshort,Unstop,Internshala,Instahyre,Prosple,Hirist,Foundit,Apna,Shine,Peerlist,Freshersworld,AICTE and combined startup-map discovery. Naukri category empty visible body and X endpoint restricted; no authenticated original/feed or no-openings claim. Ten studio/author queries hit temporary rate limits then succeeded;raw attempts retained. Every-pass Onething,HireDesigners,Devoq,Brahmaverse/Brahmaa.ai/Fastor7/Abhinav,Snapdeal/Navya/Prateek and rotating public author targets searched. HN monthly extracted page312,468characters/three product-designer phrase matches is a bounded page sample,not three suitable jobs or full API traversal; prior Taskade4+years evidence retains13December date.
+
+## Board and company watchlist
+
+215stable roles /164active-held /51archived;129internships /35junior.410companies,three new editable Possible suggestions Yakbos,YathiSolutions,MaytrixTech,not hiring probabilities or received offers. TensorGo/hussh observations preserve historical sources.328dated regional events retain all278prior events:47due observations plus three new role/employer checks.1246directory requirements and10482source records;57coverage rows,38checked today. All old stable IDs,requirements,pay units,source prefixes and private browser-state compatibility preserved. Excel/CSV regenerated with supported workflow.
+
+No actual private profile,notes,stages,blacklist,assessments or sessions read/updated. No application,message,UI/code,main merge,task/schedule orenvironment-setting changes. Exact production/live verification required before claiming refresh.
+
+
+---
+
 # 13 December 2026 public research refresh
 
 Two independent tracks were researched. Before 15 December the existing priorities remain; the saved junior-first policy begins Tuesday 15 December with the same daily schedule.

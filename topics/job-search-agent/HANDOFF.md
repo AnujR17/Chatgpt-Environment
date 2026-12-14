@@ -1,3 +1,11 @@
+## 14 December — research prepared, publication pending
+
+Two new held records: Yakbos blended associate/internship0–2years explicitly accepts projects/internships,but pay/contract/student/mode unresolved; Yathi older Peerlist six-month Hyderabad office internship,English/Telugu required,pay/cohort/student terms unknown and company profile5moago. MaytrixTech fresher India Hybrid role retained directory-only until exact office geography verified. No new confirmed monthly stipend match. No active retirements/reopenings verified. Priberry absolute14December deadline today versus1dayleft relative label preserved; current40–60k/month remote advert retained,exact cutoff unknown,no submission.
+
+215stable roles /164active-held /51archived;129internships /35junior;410companies,1246directory requirements,10482sources. New Possible suggestions Yakbos,YathiSolutions,MaytrixTech;TensorGo/hussh source observations retain historical/redirect/missing-page limits.328regional events preserve all278prior events.135unique actual queries,791due retries,159active primary URLs observed. Accounting PASS462supplied matches/219unresolved including noise;public ledger1531/851unresolved,next15December.Three old source expiries resolved,not active retirements. Receipts/HTML/decisions outside Git:/workspace/job-refresh-dec14/.
+
+Before15December current independent tracks retained; saved junior-first policy begins tomorrow with existing07:00Asia/Kolkata schedule. No UI/code/private-state/application/message/task/environment-setting changes. Supported Excel/CSV regenerated. Six JavaScript test files,22Python tests,build,deadline/schema/accounting and preservation checks pass; exact production/live proof follows READY.
+
 ## 13 December — published and live-verified
 
 Production READY on exact data commit `ad5208828b4c48f806ba903392e85a3e7c03fff7`, deployment `dpl_GUv46h7Ez9aChbkaBvNPYSYjUgC8`, existing project/account/topic branch and production alias. All11 live feed/export files and default jobs/sources URLs returnHTTP200 and match exact commit bytes. Project/account/framework/Node24/password/SSO/IP settings compared before/after and unchanged; default connection scope, no teamId. One explicit deployment for changed public data; this documentation-only proof needs no redeployment.

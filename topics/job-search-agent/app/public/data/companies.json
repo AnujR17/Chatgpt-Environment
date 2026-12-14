@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-13",
+  "researchedAt": "2026-12-14",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -13113,7 +13113,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
-      "researchedAt": "2026-12-06",
+      "researchedAt": "2026-12-14",
       "sources": [
         {
           "url": "https://in.indeed.com/viewjob?jk=5e25dd89f059fecc",
@@ -13206,6 +13206,13 @@
         {
           "checkedAt": "2026-12-06",
           "previousOpeningStatus": "Historical Indeed advert conflicts with410 original; renewed intake unverified"
+        }
+      ],
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-14",
+          "sourceUrl": "https://tensorgo.com/jobs/job-product-design-intern",
+          "note": "Normal exact historical internship URL redirects to generic careers. No exact current intern detail or renewed cohort established; prior removed-role history retained, no vacancy inferred from careers inventory."
         }
       ]
     },
@@ -16612,7 +16619,7 @@
         "UX Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-11-11",
+      "researchedAt": "2026-12-14",
       "sources": [
         {
           "url": "https://careers.hussh.ai/open-roles/ui-ux-product-design-intern-pune",
@@ -16654,7 +16661,14 @@
         "email": "talent@hushh.ai",
         "kind": "Talent contact exactly as printed on careers footer;spelling retained",
         "sourceUrl": "https://careers.hussh.ai/open-roles"
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-14",
+          "sourceUrl": "https://careers.hussh.ai/open-roles/ui-ux-product-design-intern-pune",
+          "note": "Exact internship page returns410; index snippet is not renewed accepting intake and missing page alone is not employer-wide closure. Existing unverified directory awareness retained."
+        }
+      ]
     },
     {
       "id": "brandshark",
@@ -33117,17 +33131,257 @@
         "kind": "Public recruiter application form; no application or message sent",
         "sourceUrl": "https://careerspage.io/excelgens-consulting-sverige-ab/junior-ux-designer-researcher-ex120"
       }
+    },
+    {
+      "id": "yakbos",
+      "name": "Yakbos",
+      "company": "Yakbos",
+      "companyType": "Product company / technology services",
+      "sector": "AI enterprise software / procurement",
+      "focus": "Self-described AI products, enterprise workflows and technology consulting.",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Relevant source-backed early-career design evidence; pay, intake and eligibility caveats explicit. Editable preference suggestion, not hiring probability.",
+      "careersUrl": "https://yakbos.com/job-openings/",
+      "locationNote": "Bengaluru in body; hybrid/remote mentioned, final engagement to confirm",
+      "openingStatus": "Exact normal employer role and public extraction advertise UI/UX Design Intern / Associate, body0–2years explicitly including internships, freelance work, academic projects or personal portfolios. Body says Bengaluru, hybrid/remote and Full-Time / Internship-to-Full-Time; taxonomy additionally lists Shillong and multiple engagement types, so contract/attendance is unresolved. Remote India wording appears in keyword footer, not independent country-contract approval; no India-wide remote guarantee inferred. Bachelor degree/diploma Design/HCI/VisualCommunication/ComputerScience or related, portfolio, user-centred design and Figma/XD/Sketch required. No numerical salary/stipend, paid guarantee, no-fee terms, student joining/cohort or duration stated. About page describes AI procurement/enterprise products and consulting; self-reported product/ownership/cohort claims are not independently audited. Absolute original publication unverified. No application/message or backend acceptance tested.",
+      "currentOpeningVerified": true,
+      "payNote": "No current numerical salary or stipend stated. No employment salary converted into internship stipend.",
+      "payConfidence": "Unknown; no sourced current numerical offer/benchmark.",
+      "caveats": "Public advertised evidence, not tested accepting a submitted application, independently audited ownership/team quality or applicant-received offer.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-14",
+      "nextAction": "Confirm paid employment versus internship-to-full-time contract, guaranteed compensation in original period/currency, no fees, current-student/full-time eligibility, degree/diploma route, duration and joining. Confirm Bengaluru attendance or explicitly India-eligible remote engagement; do not substitute Shillong/outside geography or keyword-footer remote wording. Portfolio/project experience is explicitly accepted, not proof of applicant proficiency.",
+      "roles": [
+        {
+          "id": "careers-yakbos-uiux-intern-associate-0-2",
+          "jobId": "careers-yakbos-uiux-intern-associate-0-2",
+          "title": "UI/UX Design Intern / Associate — 0–2 years, projects accepted",
+          "seniority": "Early-career associate / internship-to-full-time; contract unresolved",
+          "url": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Exact normal employer role and public extraction advertise UI/UX Design Intern / Associate, body0–2years explicitly including internships, freelance work, academic projects or personal portfolios. Body says Bengaluru, hybrid/remote and Full-Time / Internship-to-Full-Time; taxonomy additionally lists Shillong and multiple engagement types, so contract/attendance is unresolved. Remote India wording appears in keyword footer, not independent country-contract approval; no India-wide remote guarantee inferred. Bachelor degree/diploma Design/HCI/VisualCommunication/ComputerScience or related, portfolio, user-centred design and Figma/XD/Sketch required. No numerical salary/stipend, paid guarantee, no-fee terms, student joining/cohort or duration stated. About page describes AI procurement/enterprise products and consulting; self-reported product/ownership/cohort claims are not independently audited. Absolute original publication unverified. No application/message or backend acceptance tested.",
+          "requirements": [
+            {
+              "id": "yakbos-uiux-experience",
+              "text": "0–2 years, explicitly including internships, freelance work, academic projects or personal portfolios; recent graduates/self-taught designers welcomed.",
+              "sourceUrl": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/"
+            },
+            {
+              "id": "yakbos-uiux-education",
+              "text": "Bachelor degree or diploma in Design/HCI/Visual Communication/Computer Science or related; current-student full-time eligibility not stated.",
+              "sourceUrl": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/"
+            },
+            {
+              "id": "yakbos-uiux-design",
+              "text": "User-centred design, Figma/AdobeXD/Sketch or similar, wireframing/prototyping, information architecture, responsive design and visual hierarchy.",
+              "sourceUrl": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/"
+            },
+            {
+              "id": "yakbos-uiux-portfolio",
+              "text": "Portfolio showing design projects/case studies/prototypes and clear communication/collaboration.",
+              "sourceUrl": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/"
+            },
+            {
+              "id": "yakbos-uiux-contract",
+              "text": "Body: Bengaluru hybrid/remote; Full-Time / Internship-to-Full-Time. Contract, remote country permission, pay and duration require confirmation.",
+              "sourceUrl": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/",
+          "label": "Exact public role",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Exact normal employer role and public extraction advertise UI/UX Design Intern / Associate, body0–2years explicitly including internships, freelance work, academic projects or personal portfolios. Body says Bengaluru, hybrid/remote and Full-Time / Internship-to-Full-Time; taxonomy additionally lists Shillong and multiple engagement types, so contract/attendance is unresolved. Remote India wording appears in keyword footer, not independent country-contract approval; no India-wide remote guarantee inferred. Bachelor degree/diploma Design/HCI/VisualCommunication/ComputerScience or related, portfolio, user-centred design and Figma/XD/Sketch required. No numerical salary/stipend, paid guarantee, no-fee terms, student joining/cohort or duration stated. About page describes AI procurement/enterprise products and consulting; self-reported product/ownership/cohort claims are not independently audited. Absolute original publication unverified. No application/message or backend acceptance tested."
+        },
+        {
+          "url": "https://yakbos.com/about-us/",
+          "label": "Employer product/company context",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Self-described products/consulting and public careers context, not independently audited ownership or employee practices."
+        }
+      ],
+      "contact": {
+        "url": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/",
+        "kind": "Published role/application route only; no guessed recruitment email or message sent",
+        "sourceUrl": "https://yakbos.com/jobs/ui-ux-design-intern-associate-0-2-years-bengaluru-hybrid-remote/"
+      }
+    },
+    {
+      "id": "yathi-solutions",
+      "name": "Yathi Solutions",
+      "company": "Yathi Solutions",
+      "companyType": "Technology services",
+      "sector": "Digital products / UI and technology services",
+      "focus": "Advertised design work across web,mobile and AI-powered applications; no proprietary product or legal-ownership claim.",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Relevant source-backed early-career design evidence; pay, intake and eligibility caveats explicit. Editable preference suggestion, not hiring probability.",
+      "careersUrl": "https://peerlist.io/company/yathisolutio",
+      "locationNote": "Hyderabad, India — work from office mandatory",
+      "openingStatus": "Exact public Peerlist Jobs at Yathi Solutions internship detail is readable and not labelled archived in reviewed body. Hyderabad work-from-office mandatory, six months, freshers/early-career welcomed; portfolio required and English AND Telugu spoken/written required. Figma,Canva,Photoshop,Illustrator,UI/UX fundamentals and AI-assisted image/basic video asset skills stated; HTML/CSS/JS/video editing bonuses. No stipend, paid guarantee, no-fee/current-student/joining terms stated. Public company page links yathisolutions.com and labels role5moago: older-listing, absolute original publication and current accepting cohort unverified; not called freshly posted. Linked employer website unreachable in public extraction, no bypass. No application or accepting backend tested.",
+      "currentOpeningVerified": true,
+      "payNote": "No numerical stipend or paid guarantee in reviewed role. Do not infer pay from other roles or company reputation.",
+      "payConfidence": "Unknown pay; older listing and current cohort checks outstanding.",
+      "caveats": "Public advertised evidence, not tested accepting a submitted application, independently audited ownership/team quality or applicant-received offer.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-14",
+      "nextAction": "First confirm this older5moago listing still accepts a six-month cohort. Verify English and Telugu spoken/written requirement without assuming applicant language ability, current-student/full-time eligibility, joining and Hyderabad office attendance. Confirm guaranteed paid/no-fee terms and stipend at leastINR15,000/month; payMin/payMax remain null until advertised amount established.",
+      "roles": [
+        {
+          "id": "peerlist-yathi-uiux-intern-jobhbar8dlo8pbem8cb6meblknlljr",
+          "jobId": "peerlist-yathi-uiux-intern-jobhbar8dlo8pbem8cb6meblknlljr",
+          "title": "UI/UX Designer Intern — Hyderabad, English and Telugu required",
+          "seniority": "Older internship — freshers/early-career; cohort unverified",
+          "url": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Exact public Peerlist Jobs at Yathi Solutions internship detail is readable and not labelled archived in reviewed body. Hyderabad work-from-office mandatory, six months, freshers/early-career welcomed; portfolio required and English AND Telugu spoken/written required. Figma,Canva,Photoshop,Illustrator,UI/UX fundamentals and AI-assisted image/basic video asset skills stated; HTML/CSS/JS/video editing bonuses. No stipend, paid guarantee, no-fee/current-student/joining terms stated. Public company page links yathisolutions.com and labels role5moago: older-listing, absolute original publication and current accepting cohort unverified; not called freshly posted. Linked employer website unreachable in public extraction, no bypass. No application or accepting backend tested.",
+          "requirements": [
+            {
+              "id": "yathi-uiux-language",
+              "text": "Good communication in English and Telugu, spoken and written; no applicant language proficiency assumed.",
+              "sourceUrl": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr"
+            },
+            {
+              "id": "yathi-uiux-portfolio",
+              "text": "Freshers/early-career welcomed; mandatory portfolio of design projects, link included with resume.",
+              "sourceUrl": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr"
+            },
+            {
+              "id": "yathi-uiux-tools",
+              "text": "Figma,Canva,Photoshop,Illustrator; design fundamentals,UI/UX principles and AI tools for images/basic videos.",
+              "sourceUrl": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr"
+            },
+            {
+              "id": "yathi-uiux-term",
+              "text": "Hyderabad work from office mandatory for six months. Stipend, current-student eligibility, joining and no-fee terms unstated.",
+              "sourceUrl": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr",
+          "label": "Exact public role",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Exact public Peerlist Jobs at Yathi Solutions internship detail is readable and not labelled archived in reviewed body. Hyderabad work-from-office mandatory, six months, freshers/early-career welcomed; portfolio required and English AND Telugu spoken/written required. Figma,Canva,Photoshop,Illustrator,UI/UX fundamentals and AI-assisted image/basic video asset skills stated; HTML/CSS/JS/video editing bonuses. No stipend, paid guarantee, no-fee/current-student/joining terms stated. Public company page links yathisolutions.com and labels role5moago: older-listing, absolute original publication and current accepting cohort unverified; not called freshly posted. Linked employer website unreachable in public extraction, no bypass. No application or accepting backend tested."
+        },
+        {
+          "url": "https://peerlist.io/company/yathisolutio",
+          "label": "Public employer profile and role age label",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Profile lists matching job5moago and links yathisolutions.com; website unreachable in extraction. Not independently verified corporate ownership."
+        }
+      ],
+      "contact": {
+        "url": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr",
+        "kind": "Published role/application route only; no guessed recruitment email or message sent",
+        "sourceUrl": "https://peerlist.io/company/yathisolutio/careers/uiux-designer-intern/jobhbar8dlo8pbem8cb6meblknlljr"
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-14",
+          "sourceUrl": "https://yathisolutions.com/",
+          "note": "Employer domain linked by Peerlist: rendered extraction unreachable; normal read returns only a website title, not substantive careers/role corroboration. No official-site stipend or renewed intake inferred."
+        }
+      ]
+    },
+    {
+      "id": "maytrixtech",
+      "name": "MaytrixTech",
+      "company": "MaytrixTech",
+      "companyType": "Technology services",
+      "sector": "Enterprise technology / design services",
+      "focus": "Public enterprise engineering/design context; scale,client and outcome claims self-reported.",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Relevant source-backed early-career design evidence; pay, intake and eligibility caveats explicit. Editable preference suggestion, not hiring probability.",
+      "careersUrl": "https://www.maytrixtech.com/careers",
+      "locationNote": "India Hybrid; exact role office city unresolved.",
+      "openingStatus": "Exact normal employer UI/UX Designer page says Fresher, full-time Design, India Hybrid. Portfolio demonstrating UX thinking/UI craft, Figma or similar, communication/collaboration required; research/flows/wireframes, high-fidelity prototypes and engineering handoff duties. No numerical salary, current-student employment or exact hybrid office location stated. Homepage mentions Bengaluru AI lab as company context, not proof this role is based there. Contact path404 does not establish closure. Role kept as unresolved directory awareness until eligible worksite/current contract verified; not discarded solely for unknown pay and not called India-remote.",
+      "currentOpeningVerified": false,
+      "payNote": "Current role salary unstated. Generic market pay and company marketing are not a current offer.",
+      "payConfidence": "Unknown.",
+      "caveats": "Public advertised evidence, not tested accepting a submitted application, independently audited ownership/team quality or applicant-received offer.",
+      "likelyRoles": [
+        "UI/UX Designer",
+        "Product Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-14",
+      "nextAction": "Confirm exact hybrid office city within eligible geography, required attendance, current-student full-time employment eligibility, salary in original units, joining and current accepting application route. Add held feed card after eligible worksite/contract verified; do not infer India-remote from India Hybrid or Bengaluru company marketing.",
+      "roles": [
+        {
+          "id": "maytrix-uiux-fresher",
+          "title": "UI/UX Designer — fresher, hybrid city unresolved",
+          "seniority": "Fresher employment — worksite/student terms unverified",
+          "url": "https://www.maytrixtech.com/careers/uiux",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Exact normal employer UI/UX Designer page says Fresher, full-time Design, India Hybrid. Portfolio demonstrating UX thinking/UI craft, Figma or similar, communication/collaboration required; research/flows/wireframes, high-fidelity prototypes and engineering handoff duties. No numerical salary, current-student employment or exact hybrid office location stated. Homepage mentions Bengaluru AI lab as company context, not proof this role is based there. Contact path404 does not establish closure. Role kept as unresolved directory awareness until eligible worksite/current contract verified; not discarded solely for unknown pay and not called India-remote.",
+          "requirements": [
+            {
+              "id": "maytrix-uiux-level",
+              "text": "Fresher, full-time UI/UX design role; current-student employment and exact hybrid office city not stated.",
+              "sourceUrl": "https://www.maytrixtech.com/careers/uiux"
+            },
+            {
+              "id": "maytrix-uiux-portfolio",
+              "text": "Portfolio showing UX thinking and UI craft; Figma or similar proficiency, clear communication and collaborative mindset.",
+              "sourceUrl": "https://www.maytrixtech.com/careers/uiux"
+            },
+            {
+              "id": "maytrix-uiux-work",
+              "text": "Research, user flows and wireframes; high-fidelity UI/interactive prototypes and clean engineering handoff.",
+              "sourceUrl": "https://www.maytrixtech.com/careers/uiux"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maytrixtech.com/careers/uiux",
+          "label": "Exact public role",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Exact normal employer UI/UX Designer page says Fresher, full-time Design, India Hybrid. Portfolio demonstrating UX thinking/UI craft, Figma or similar, communication/collaboration required; research/flows/wireframes, high-fidelity prototypes and engineering handoff duties. No numerical salary, current-student employment or exact hybrid office location stated. Homepage mentions Bengaluru AI lab as company context, not proof this role is based there. Contact path404 does not establish closure. Role kept as unresolved directory awareness until eligible worksite/current contract verified; not discarded solely for unknown pay and not called India-remote."
+        },
+        {
+          "url": "https://www.maytrixtech.com",
+          "label": "Employer company context",
+          "checkedAt": "2026-12-14",
+          "evidenceStatus": "Bengaluru AI lab reference is company context only, not the advertised role office. No scale/client/outcome audit."
+        }
+      ],
+      "contact": {
+        "url": "https://www.maytrixtech.com/careers/uiux",
+        "kind": "Published role/application route only; no guessed recruitment email or message sent",
+        "sourceUrl": "https://www.maytrixtech.com/careers/uiux"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-13",
+    "researchedAt": "2026-12-14",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 407,
+    "directoryCount": 410,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-13"
+    "lastResearchRefresh": "2026-12-14"
   }
 }
