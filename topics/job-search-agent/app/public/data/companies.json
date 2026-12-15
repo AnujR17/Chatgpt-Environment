@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-14",
+  "researchedAt": "2026-12-15",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -18843,7 +18843,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-12-05",
+      "researchedAt": "2026-12-15",
       "sources": [
         {
           "url": "https://www.insiderone.in/jobs/ui-ux-design-intern-expert-tools-at-priberry-remote-85c6c419-b3c7-4122-8f52-5d230dff7f9a",
@@ -18900,8 +18900,8 @@
               "sourceUrl": "https://www.insiderone.in/jobs/ui-ux-design-intern-expert-tools-at-priberry-remote-85c6c419-b3c7-4122-8f52-5d230dff7f9a"
             }
           ],
-          "evidenceStatus": "Fresh normal exact insiderOne detail and JobPosting metadata explicitly state INR40,000–60,000/month,paid full-time six-month internship,students/recent graduates,0–1year entry level. Remote,from anywhere in India. Platform date5November2026 is separate from first discovery/check date. The platform identifies the employer as posting directly; its verified label is self-reported by the platform,not an independent audit. Priberry official careers links to insiderOne for hiring and names AURIST Private Limited as operator; insiderOne names the same operator. These brands share an operating group. No received offer or confirmed joining/cohort acceptance is implied. Hiring includes a skill check/work evidence and potentially a work sample;none was started.",
-          "checkedAt": "2026-11-08",
+          "evidenceStatus": "15December research-deadline archive: exact public role still states absolute Apply by14Dec, now past, while relative banner says Lastdaytoday. Exact cutoff/timezone/backend acceptance unverified; no independently renewed eligible intake established by employer careers (generic insiderOne route) or fresh targeted query. Relative banner/crawl does not reset absolute deadline. This archives the dated advert from recommendations, not employer-wide closure or a private application-stage decision. Retained40–60kINR/month,requirements,stable ID and source history unchanged.",
+          "checkedAt": "2026-12-15",
           "payEvidence": {
             "role": "UI/UX Design Intern — Expert Tools",
             "min": 40000,
@@ -18912,7 +18912,13 @@
             "checkedAt": "2026-11-08",
             "confidence": "High for explicit advertised amount/unit;not a received offer",
             "note": "Role-body and structured units agree;current cohort and written terms to confirm."
-          }
+          },
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-08",
+              "evidenceStatus": "Fresh normal exact insiderOne detail and JobPosting metadata explicitly state INR40,000–60,000/month,paid full-time six-month internship,students/recent graduates,0–1year entry level. Remote,from anywhere in India. Platform date5November2026 is separate from first discovery/check date. The platform identifies the employer as posting directly; its verified label is self-reported by the platform,not an independent audit. Priberry official careers links to insiderOne for hiring and names AURIST Private Limited as operator; insiderOne names the same operator. These brands share an operating group. No received offer or confirmed joining/cohort acceptance is implied. Hiring includes a skill check/work evidence and potentially a work sample;none was started."
+            }
+          ]
         },
         {
           "id": "insiderone-priberry-uiux-dashboards-9ec82483",
@@ -19000,6 +19006,13 @@
         {
           "checkedAt": "2026-12-05",
           "previousOpeningStatus": "Three specific six-month design internship adverts:Expert Tools India-wide,Customer Dashboardsnear Bengaluru,Review Flowsnear Pune. Current joining/written terms to confirm."
+        }
+      ],
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-15",
+          "sourceUrl": "https://www.insiderone.in/jobs/ui-ux-design-intern-expert-tools-at-priberry-remote-85c6c419-b3c7-4122-8f52-5d230dff7f9a",
+          "note": "15December research-deadline archive: exact public role still states absolute Apply by14Dec, now past, while relative banner says Lastdaytoday. Exact cutoff/timezone/backend acceptance unverified; no independently renewed eligible intake established by employer careers (generic insiderOne route) or fresh targeted query. Relative banner/crawl does not reset absolute deadline. This archives the dated advert from recommendations, not employer-wide closure or a private application-stage decision. Retained40–60kINR/month,requirements,stable ID and source history unchanged."
         }
       ]
     },
@@ -24439,7 +24452,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-19",
+      "researchedAt": "2026-12-15",
       "sources": [
         {
           "url": "https://cutshort.io/job/Associate-Product-Designer-Pune-Stratziai-57Ue5JWF",
@@ -24486,7 +24499,14 @@
         "url": "https://cutshort.io/job/Associate-Product-Designer-Pune-Stratziai-57Ue5JWF",
         "kind": "Exact public platform role; current hiring must be confirmed",
         "sourceUrl": "https://cutshort.io/job/Associate-Product-Designer-Pune-Stratziai-57Ue5JWF"
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-15",
+          "sourceUrl": "https://cutshort.io/job/Associate-Product-Designer-Pune-Stratziai-57Ue5JWF",
+          "note": "15December exact public detail still lists remote/Pune,1–2years,INR4–6lakh/year,advanced SaaS systems/tokens/components;platform original13October2026,not freshly posted. Earlier19November inactive-review warning retained in source history. No verified renewed accepting/student cohort or internship-credit route;directory-only stretch evidence,not new fresher card."
+        }
+      ]
     },
     {
       "id": "variabl",
@@ -33371,17 +33391,188 @@
         "kind": "Published role/application route only; no guessed recruitment email or message sent",
         "sourceUrl": "https://www.maytrixtech.com/careers/uiux"
       }
+    },
+    {
+      "id": "designcoz",
+      "name": "DesignCoz",
+      "company": "DesignCoz",
+      "companyType": "UX / product design studio",
+      "sector": "Digital product design / UI UX / CRO",
+      "focus": "Client product research,interaction design,UI and conversion-focused digital experiences.",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable fit preference: eligible Mumbai hybrid junior role explicitly accepts internships/academic projects and publishes annual pay. Student/permanent-employment,attendance and actual skill evidence still need checking; not hiring probability or workplace-quality endorsement.",
+      "careersUrl": "https://www.designcoz.com/careers",
+      "locationNote": "Mumbai full-time; flexible hybrid mentioned,office days unconfirmed. No India-wide remote permission inferred.",
+      "openingStatus": "Exact normal employer Product Designer role describes Junior Product Designer,Mumbai full-time,flexible hybrid arrangements,0–1.5years with internships counting,and portfolio process demonstrated through academic/personal projects. Original role explicitly advertises INR4–6lakh per annum depending on experience/portfolio; annual employment salary,not internship stipend or received offer. UX fundamentals,Figma,clear rationale/communication required; design systems,HTML/CSS,ProtoPie/Framer,accessibility/agile are bonuses. Source hiring process includes design-task completion window2–3days (not stated effort/payment),three interview rounds and total3–4week timeline. Embedded employer Zoho Candidate Registration Form was read publicly: required current-salary/experience/resume/portfolio fields and CAPTCHA; nothing entered/submitted or bypassed. Current-student permanent full-time eligibility,actual office days,joining and pay breakdown need confirmation. Original publication unknown;15December discovery is not posting date. Indexed LinkedIn company context says0–2years,while primary employer body says0–1.5; primary body retained,no exact dated social permalink verified.",
+      "currentOpeningVerified": true,
+      "payNote": "Original Product Designer employment advert INR400,000–600,000/year. No stipend conversion or received offer; fixed/variable breakdown unknown.",
+      "payConfidence": "Range and annual unit directly established in employer role; individual offer/current-student eligibility unconfirmed.",
+      "caveats": "Current public advert/form,not backend acceptance or employer-culture audit. Company marketing/client outcomes self-reported. Generic registration has mandatory salary/experience fields and CAPTCHA; applicant data never entered.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX/UI Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families,not extra vacancies.",
+      "researchedAt": "2026-12-15",
+      "nextAction": "Confirm current-student full-time/permanent employment eligibility,0–1.5year internship/project route,required Mumbai office attendance,joining and annual fixed/variable pay breakdown. Review design-task effort,scope/IP and payment/no-fee terms;2–3days is a completion window,not proven work hours. Complete generic registration salary/experience fields truthfully and CAPTCHA manually if proceeding; current accepting requisition/backend not tested.",
+      "roles": [
+        {
+          "id": "careers-designcoz-product-designer",
+          "jobId": "careers-designcoz-product-designer",
+          "title": "Product Designer — junior, internships and academic projects accepted",
+          "seniority": "Junior employment —0–1.5years,internships count",
+          "url": "https://www.designcoz.com/careers/product-designer",
+          "checkedAt": "2026-12-15",
+          "evidenceStatus": "Exact normal employer Product Designer role describes Junior Product Designer,Mumbai full-time,flexible hybrid arrangements,0–1.5years with internships counting,and portfolio process demonstrated through academic/personal projects. Original role explicitly advertises INR4–6lakh per annum depending on experience/portfolio; annual employment salary,not internship stipend or received offer. UX fundamentals,Figma,clear rationale/communication required; design systems,HTML/CSS,ProtoPie/Framer,accessibility/agile are bonuses. Source hiring process includes design-task completion window2–3days (not stated effort/payment),three interview rounds and total3–4week timeline. Embedded employer Zoho Candidate Registration Form was read publicly: required current-salary/experience/resume/portfolio fields and CAPTCHA; nothing entered/submitted or bypassed. Current-student permanent full-time eligibility,actual office days,joining and pay breakdown need confirmation. Original publication unknown;15December discovery is not posting date. Indexed LinkedIn company context says0–2years,while primary employer body says0–1.5; primary body retained,no exact dated social permalink verified.",
+          "requirements": [
+            {
+              "id": "designcoz-product-experience",
+              "text": "0–1.5 years of experience; internships count. No invented professional UX years.",
+              "sourceUrl": "https://www.designcoz.com/careers/product-designer"
+            },
+            {
+              "id": "designcoz-product-portfolio",
+              "text": "Portfolio demonstrating design process; academic or personal projects accepted, not only final visuals.",
+              "sourceUrl": "https://www.designcoz.com/careers/product-designer"
+            },
+            {
+              "id": "designcoz-product-ux",
+              "text": "UX fundamentals: user research,information architecture and interaction design; assist research,flows,wireframes,UI and developer collaboration.",
+              "sourceUrl": "https://www.designcoz.com/careers/product-designer"
+            },
+            {
+              "id": "designcoz-product-tools",
+              "text": "Figma proficiency and clear design rationale/communication required. Design systems,HTML/CSS,ProtoPie/Framer,accessibility and agile are nice-to-have.",
+              "sourceUrl": "https://www.designcoz.com/careers/product-designer"
+            },
+            {
+              "id": "designcoz-product-location",
+              "text": "Mumbai full-time employment; flexible hybrid arrangements mentioned. Exact office days,current-student eligibility and joining unstated.",
+              "sourceUrl": "https://www.designcoz.com/careers/product-designer"
+            },
+            {
+              "id": "designcoz-product-process",
+              "text": "Published process includes2–3day design-task completion window,portfolio/task discussion,manager/founder interviews and approximately3–4weeks total. Task effort/payment unspecified.",
+              "sourceUrl": "https://www.designcoz.com/careers/product-designer"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.designcoz.com/careers/product-designer",
+          "label": "Exact original employer role and annual salary",
+          "checkedAt": "2026-12-15",
+          "evidenceStatus": "Exact normal employer Product Designer role describes Junior Product Designer,Mumbai full-time,flexible hybrid arrangements,0–1.5years with internships counting,and portfolio process demonstrated through academic/personal projects. Original role explicitly advertises INR4–6lakh per annum depending on experience/portfolio; annual employment salary,not internship stipend or received offer. UX fundamentals,Figma,clear rationale/communication required; design systems,HTML/CSS,ProtoPie/Framer,accessibility/agile are bonuses. Source hiring process includes design-task completion window2–3days (not stated effort/payment),three interview rounds and total3–4week timeline. Embedded employer Zoho Candidate Registration Form was read publicly: required current-salary/experience/resume/portfolio fields and CAPTCHA; nothing entered/submitted or bypassed. Current-student permanent full-time eligibility,actual office days,joining and pay breakdown need confirmation. Original publication unknown;15December discovery is not posting date. Indexed LinkedIn company context says0–2years,while primary employer body says0–1.5; primary body retained,no exact dated social permalink verified."
+        },
+        {
+          "url": "https://designcoz.zohorecruit.com/forms/b41bbb4b19028d34a8faf3100238b6398ea5ed800e853d41addcbdcb328266d6",
+          "label": "Employer-embedded public registration form",
+          "checkedAt": "2026-12-15",
+          "evidenceStatus": "Public generic form readable;manual CAPTCHA,required salary/experience/portfolio/resume. No data entered/submitted or accepting backend tested."
+        },
+        {
+          "url": "https://www.designcoz.com/careers",
+          "label": "Official careers context",
+          "checkedAt": "2026-12-15",
+          "evidenceStatus": "Employer careers inventory,not a separate vacancy or original-date proof."
+        },
+        {
+          "url": "https://www.linkedin.com/company/designcoz",
+          "label": "Indexed company hiring context only",
+          "checkedAt": "2026-12-15",
+          "evidenceStatus": "Indexed ProductDesigner0–2years,internships count,Mumbai Hybrid. Exact dated post/original publication not verified; primary employer0–1.5body takes precedence."
+        }
+      ],
+      "contact": {
+        "url": "https://designcoz.zohorecruit.com/forms/b41bbb4b19028d34a8faf3100238b6398ea5ed800e853d41addcbdcb328266d6",
+        "kind": "Employer-embedded application/registration form,not general contact/accommodation/sales email;manual only",
+        "sourceUrl": "https://www.designcoz.com/careers/product-designer"
+      }
+    },
+    {
+      "id": "project-tech4dev",
+      "name": "Project Tech4Dev",
+      "company": "Project Tech4Dev",
+      "companyType": "Product / social-sector technology team",
+      "sector": "Open-source social-sector software",
+      "focus": "Self-described nonprofit platforms including Glific,Dalgo/DevelopmentDataPlatform and Avni.",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Product-first India-remote awareness target with historical advertised annual pay; found role explicitly closed and requires2+years. Preference suggestion,not active vacancy or hiring probability.",
+      "careersUrl": "https://erp.projecttech4dev.org/jobs",
+      "locationNote": "Historical India-only remote plus travel/meetups;no current location/engagement guarantee.",
+      "openingStatus": "Exact employer ERP Associate Product Designer original explicitly says Openingclosed,ClosedOn25March2026,relative1yearago. Historical INR10–12lakh/year full-time;2+years digital design/preferably shipped web apps,strong portfolio/research/Figma. Historical India-only remote permission includes monthly local team meeting,quarterly weeklong team travel and NGO visits. No renewed current intake verified; not an active fresher recommendation or current offer. Product context includes open-source platforms for nonprofits; self-published employer/legal/impact claims not independently audited.",
+      "currentOpeningVerified": false,
+      "payNote": "Historical closed Associate Product Designer:INR1,000,000–1,200,000/year,employer-listed. Closed25March2026;not current pay offer or design-intern stipend.",
+      "payConfidence": "Historical range/unit directly stated in original;no current offer/cohort.",
+      "caveats": "Only closed exact role verified. Do not infer a graduate opening from product/company presence or apply annual salary as monthly internship match.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future families,not current vacancies.",
+      "researchedAt": "2026-12-15",
+      "nextAction": "Watch for a separately current India-eligible junior/graduate original accepting relevant internships/projects. Recheck experience,travel,current-student employment and salary in original units before recommendation.",
+      "roles": [
+        {
+          "id": "tech4dev-associate-product-designer-historical",
+          "title": "Associate Product Designer — closed25March2026",
+          "seniority": "Historical employment —2+years,closed",
+          "url": "https://erp.projecttech4dev.org/jobs/tech4dev_project_pvt_ltd/associate-product-designer",
+          "checkedAt": "2026-12-15",
+          "evidenceStatus": "Exact employer ERP Associate Product Designer original explicitly says Openingclosed,ClosedOn25March2026,relative1yearago. Historical INR10–12lakh/year full-time;2+years digital design/preferably shipped web apps,strong portfolio/research/Figma. Historical India-only remote permission includes monthly local team meeting,quarterly weeklong team travel and NGO visits. No renewed current intake verified; not an active fresher recommendation or current offer. Product context includes open-source platforms for nonprofits; self-published employer/legal/impact claims not independently audited.",
+          "requirements": [
+            {
+              "id": "tech4dev-historical-experience",
+              "text": "Historical closed advert:2+years digital design,preferably shipping web apps;education preferred,not mandatory;equivalent portfolio/practical experience valued.",
+              "sourceUrl": "https://erp.projecttech4dev.org/jobs/tech4dev_project_pvt_ltd/associate-product-designer"
+            },
+            {
+              "id": "tech4dev-historical-portfolio",
+              "text": "Historical closed advert:strong end-to-end portfolio,product flows to polished UI,problem solving and research synthesis.",
+              "sourceUrl": "https://erp.projecttech4dev.org/jobs/tech4dev_project_pvt_ltd/associate-product-designer"
+            },
+            {
+              "id": "tech4dev-historical-tools",
+              "text": "Historical closed advert:Figma or similar,clear written/spoken collaboration and user research.",
+              "sourceUrl": "https://erp.projecttech4dev.org/jobs/tech4dev_project_pvt_ltd/associate-product-designer"
+            },
+            {
+              "id": "tech4dev-historical-location",
+              "text": "Historical closed advert:India applicants only,remote anywhere in India,monthly local meeting,quarterly weeklong team travel and NGO visits. Future arrangements unverified.",
+              "sourceUrl": "https://erp.projecttech4dev.org/jobs/tech4dev_project_pvt_ltd/associate-product-designer"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://erp.projecttech4dev.org/jobs/tech4dev_project_pvt_ltd/associate-product-designer",
+          "label": "Explicitly closed employer original",
+          "checkedAt": "2026-12-15",
+          "evidenceStatus": "Exact employer ERP Associate Product Designer original explicitly says Openingclosed,ClosedOn25March2026,relative1yearago. Historical INR10–12lakh/year full-time;2+years digital design/preferably shipped web apps,strong portfolio/research/Figma. Historical India-only remote permission includes monthly local team meeting,quarterly weeklong team travel and NGO visits. No renewed current intake verified; not an active fresher recommendation or current offer. Product context includes open-source platforms for nonprofits; self-published employer/legal/impact claims not independently audited."
+        }
+      ],
+      "contact": {
+        "url": "https://erp.projecttech4dev.org/jobs",
+        "kind": "Published employer job inventory;no message/application sent",
+        "sourceUrl": "https://erp.projecttech4dev.org/jobs/tech4dev_project_pvt_ltd/associate-product-designer"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-14",
+    "researchedAt": "2026-12-15",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 410,
+    "directoryCount": 412,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-14"
+    "lastResearchRefresh": "2026-12-15"
   }
 }

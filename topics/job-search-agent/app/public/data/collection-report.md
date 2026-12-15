@@ -1,3 +1,40 @@
+# 15 December 2026 — junior/fresher primary research
+
+The saved date-gated policy is effective today: Junior / fresher is the primary discovery,original-verification and digest track; internships remain independent and secondary. New-employer/India-remote discovery took priority over fixed targets. No schedule,task,environment,UI or numerical junior salary-floor change.
+
+## Junior / fresher
+
+New held DesignCoz Product Designer from exact employer original: Mumbai full-time,flexible hybrid,INR400,000–600,000/year depending on experience/portfolio.0–1.5years and internships count;academic/personal portfolio process accepted. Figma,UX fundamentals and clear rationale/communication required;design systems,HTML/CSS,ProtoPie/Framer,accessibility/agile bonuses. Annual salary is original employment compensation,not monthly internship stipend or received offer. Confirm current-student permanent/full-time employment,office days,joining,fixed/variable breakdown and skill evidence. Original posting date unknown,not called freshly posted15December.
+
+Employer page embeds a public Zoho candidate registration form. Form read only:salary/experience/portfolio/resume fields and CAPTCHA;no data entered/submitted/bypass. Generic registration is not tested accepting role backend. Published process has2–3day design-task completion window,three interview rounds,total3–4weeks;actual task effort/payment/scope/IP and no-fee terms remain checks. LinkedIn company index says0–2years;primary employer0–1.5body takes precedence,no exact dated social permalink verified. DesignCoz new editable Workable company suggestion reflects evidence/fit preference,not hiring probability or workplace-quality judgment.
+
+New Possible product-company target Project Tech4Dev is historical only: exact ERP Associate Product Designer explicitly Openingclosed,ClosedOn25March2026. Historical INR1,000,000–1,200,000/year,2+years shipping web apps,India-only remote plus local meetings/quarterly team and NGO travel. No current role or pay offer inferred from product presence;no active feed card. Stratziai existing1–2year remote/Pune4–6lakh/year stretch/inactive-review source history retained,not assumed student/fresher intake.
+
+Other primary follow-through: BlogVault,Koru,HeadSpin exact Peerlist roles archived;Seneca404 unverified,not employer closure. EduRankAI associate explicitly on-site Kolkata outside geography. Astro mirror India header conflicts with KualaLumpur body,so no India recommendation. APPIT short role/application context does not establish0–1eligibility from generic dropdown. AfraTech2023monthly5–20k employment range remains historical,not internship-floor exclusion. Wityliti2025annual2–6lakh range/bodyFresher versus1–5header unresolved. Jobgether exact India-junior Lever reads bot-blocked;no client guessed,reqs merged or original access claimed. No newly verified qualifying India-remote junior original in this sample;DesignCoz eligible-city role is held for remaining employment terms.
+
+## Internships
+
+Independent simple-title,UXResearch,trainee,referral,public forms,ATS,board and dated social discovery executed. No new eligible internship card or newly confirmed monthly stipend. New exact STEMpedia Ahmedabad10–15k/month and ConceptTutors Bangalore15–16k/month details explicitly Applicationsclosed,with30October/20September2026 deadlines. Historical pay could meet revised regional floors,not current accepting intake;index/relative dates do not renew cohorts. Three newly encountered Indeed details returned401;pay/intake/student terms unresolved,not verified original access.
+
+Priberry Expert Tools stable advert archived from recommendations by passed absolute14December research deadline. Exact source on15December still absolute14Dec while relative banner Lastdaytoday;cutoff/timezone/backend acceptance unknown. Employer careers route and targeted search did not establish independently renewed eligible intake. This is research-deadline retirement,not employer-wide closure or private application-stage change. Original40–60k/month,requirements,ID and history retained;other Priberry roles are separate.
+
+## Coverage and accountability
+
+111 unique actual queries:57 selected links from the versioned111-link dated plan,plus54supplemental. Of supplemental,48independent junior queries plus junior DesignCoz follow-through;generated junior title/ATS/social queries also executed. Most new discovery and original follow-through on employment (12junior detail URLs plus employer/app route follow-through versus five independent internship details).54unselected rotating links remain explicitly not_searched;generation/query count is not coverage completeness. Fixed targets bounded to mandatory company/author/context searches and broad dated sources. All851 due unresolved public URLs retried before fixed-target source checks;161 active primary URLs observed for163in-scope records. Readable page/redirect/shell is not full-term/intake verification.
+
+Accounting PASS565 supplied plausible matches,all565 accounted,246unresolved including noise.75generic salary/career/category references explicitly not_role;57new noisy records withheld from public ledger while all prior IDs retained. Public ledger1652entries/936unresolved,next16December actions. Two old source expiry dispositions resolved,distinct from the one Priberry active-advert deadline retirement. Raw MCP receipts,HTML,lossless adapter,decisions,audit and proofs outside Git:/workspace/job-refresh-dec15/. Audit is accounting only,not vacancy verification,exhaustive recall or no-missed-post guarantee. Irrelevant CVs/profiles/contact aggregates stay out of public data.
+
+Actual public/index source families include Indeed,Naukri,X,LinkedIn Posts/Updates and retained Jobs URLs,employer/ATS,YC/WorkatStartup,Wellfound,HN,Himalayas,WWR,RemoteOK,Remotive,Remote.co,WorkingNomads,Cutshort,Unstop,Internshala,Instahyre,Prosple,Hirist,Foundit,Apna,Shine,Peerlist,Freshersworld,AICTE and combined startup-map discovery. Naukri and X restrictions and newIndeed401 kept explicit;no authenticated feed/session,bypass or no-openings claim. HN public query today;earlier page extraction/Taskade original retains14/13December dates,not falsely reread today. No full-thread/API traversal claim.
+
+## Public board and company changes
+
+216stable roles /164active-held /52archived;128internships /36junior.412companies:DesignCoz Workable suggestion,Tech4Dev Possible historical target;Priberry/Stratziai source observations updated.380regional dated events retain all328prior:50due observations plus two new role/target checks.1256directory requirements,10886sources,57coverage rows (38checked today). All old IDs,pay periods,source-prefix objects and requirement IDs preserved;Excel and company CSV regenerated with supported scripts.
+
+No actual private profile,notes,stages,blacklist,assessments or sessions read/updated. No application,employer message,UI/code,main merge,new task/assistant,schedule/frequency orenvironment-setting change. Exact production/live verification precedes any refresh claim.
+
+
+---
+
 # 14 December 2026 public research refresh
 
 Before15December retain the current two-track priorities. The existing saved junior-first policy begins tomorrow,Tuesday15December,with the same task/schedule/environment. No new scheduler,assistant or UI change.
