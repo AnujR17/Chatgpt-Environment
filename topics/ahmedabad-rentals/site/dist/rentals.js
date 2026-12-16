@@ -9,6 +9,9 @@ const radians = Math.PI / 180;
 const verificationWindow = 7 * 24 * 60 * 60 * 1000;
 const validFurnishing = ["furnished", "semi-furnished", "unfurnished", "unknown"];
 
+export const targetRent = 10000;
+export const maximumRent = 12000;
+
 export const rupees = new Intl.NumberFormat("en-IN", {
   style: "currency", currency: "INR", maximumFractionDigits: 0
 });
@@ -48,7 +51,7 @@ export function verifiedListings(entries, now = Date.now()) {
       !["independent", "attached"].includes(entry.category) ||
       !validFurnishing.includes(entry.furnishing) ||
       !["owner", "broker"].includes(entry.contactType) ||
-      !Number.isFinite(entry.rent) || entry.rent <= 0 || entry.rent > 10000 ||
+      !Number.isFinite(entry.rent) || entry.rent <= 0 || entry.rent > maximumRent ||
       !Number.isFinite(entry.lat) || !Number.isFinite(entry.lon) || !entry.locationEvidence ||
       entry.maleBachelorAllowed !== true || entry.available !== true ||
       entry.privateKitchen !== true || entry.privateBathroom !== true ||
@@ -86,8 +89,8 @@ export function sortListings(entries, sort) {
   return [...entries].sort(comparisons[sort] ?? byDistance);
 }
 
-export function inquiry(entry) {
+export function inquiry(entry, budget = targetRent) {
   const property = entry ? `I'm asking about your ${entry.type} listing in ${entry.area} at ${rupees.format(entry.rent)} per month.` :
-    "I'm looking for a 1 RK or 1 BHK near Science City Road, up to ₹10,000 per month.";
+    `I'm looking for a 1 RK or 1 BHK near Science City Road, up to ${rupees.format(budget)} per month.`;
   return `Hi, ${property} Is it still available for a single male bachelor? Does it have a private kitchen, bathroom and entrance, and is it part of an occupied house? Could you share the exact map pin, furniture included, monthly maintenance, deposit, any brokerage and a time to visit? Thanks!`;
 }

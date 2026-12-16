@@ -152,6 +152,7 @@ summary { cursor: pointer; }
 .listing-meta, .listing-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
 .listing-meta { color: var(--muted); font-size: .84rem; }
 .listing-meta span { background: #f3eef9; padding: 3px 7px; border-radius: 6px; }
+.listing-meta .stretch-badge { color: #754313; background: #fff0d9; }
 .listing-card details { color: var(--muted); font-size: .85rem; }
 .listing-card details p { margin-top: 4px; }
 .listing-card details a { color: var(--purple-dark); text-decoration: underline; }

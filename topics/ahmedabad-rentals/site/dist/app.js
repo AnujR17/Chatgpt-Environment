@@ -1,6 +1,6 @@
 import { areas } from "./areas.js";
 import { initMap } from "./map.js";
-import { formatDate, inquiry, matchesFilters, rupees, safeUrl, sortListings, verifiedListings } from "./rentals.js";
+import { formatDate, inquiry, matchesFilters, maximumRent, rupees, safeUrl, sortListings, targetRent, verifiedListings } from "./rentals.js";
 
 const get = id => document.getElementById(id);
 const icon = name => `<svg aria-hidden="true"><use href="#i-${name}"/></svg>`;
@@ -9,7 +9,7 @@ const escape = value => String(value ?? "").replace(/[&<>"']/g, char => ({
 })[char]);
 
 const remoteFeed = "https://raw.githubusercontent.com/AnujR17/Chatgpt-Environment/topic/ahmedabad-rentals/topics/ahmedabad-rentals/site/dist/listings.json";
-const preferences = { type: "all", budget: "10000", radius: "5", furnishing: "all", area: "all", sort: "nearest" };
+const preferences = { type: "all", budget: String(targetRent), radius: "5", furnishing: "all", area: "all", sort: "nearest" };
 const furnishings = { furnished: "Fully furnished", "semi-furnished": "Semi-furnished", unfurnished: "Unfurnished", unknown: "Furnishing unconfirmed" };
 let selectedTab = "independent";
 let feed = null;
@@ -87,6 +87,7 @@ function listingMarkup(entry) {
   return `<article class="listing-card">
       <div class="listing-heading"><h3>${escape(entry.title)}</h3><span class="price">${rupees.format(entry.rent)} <small>/mo</small></span></div>
       <div class="listing-meta"><span>${entry.type}</span><span>${entry.km.toFixed(1)} km</span><span>${furnishings[entry.furnishing]}</span><span>Male bachelors allowed</span>
+      ${entry.rent > targetRent ? '<span class="stretch-badge">Stretch rent</span>' : ""}
       ${selectedTab === "saved" ? `<span>${entry.category === "attached" ? "Attached unit" : "Independent"}</span>` : ""}</div>
       ${costs.length ? `<p class="listing-meta">${costs.map(cost => `<span>${escape(cost)}</span>`).join("")}</p>` : ""}
       <div class="listing-actions">
@@ -111,14 +112,16 @@ function emptyMarkup(filters, total) {
   const format = attached ? "attached units" : "independent homes";
   const place = filters.area === "all" ? `within ${filters.radius} km` : `in ${escape(filters.area)}`;
   const addRange = filters.radius < 6;
+  const addBudget = filters.budget >= targetRent && filters.budget < maximumRent;
   return `<div class="empty">
     <div class="empty-icon">${icon(attached ? "building" : "search")}</div>
     <h3>No verified ${format} ${place}</h3>
-    <p>${total ? "Try a different area or furnishing filter to see more matches." :
+    <p>${total ? "Try a different budget, area or furnishing filter to see more matches." :
       "The latest sweep hasn’t found a listing with enough evidence to meet your criteria."}</p>
     <div class="empty-actions">
       ${addRange ? '<button type="button" class="button primary" id="expand-radius">Search within 6 km</button>' : ""}
-      <a class="button ${addRange ? "" : "primary"}" href="#sources">View sweep sources</a>
+      ${addBudget ? `<button type="button" class="button ${addRange ? "" : "primary"}" id="expand-budget">Search up to ${rupees.format(maximumRent)}</button>` : ""}
+      <a class="button ${addRange || addBudget ? "" : "primary"}" href="#sources">View sweep sources</a>
     </div>
   </div>`;
 }
@@ -187,13 +190,14 @@ async function loadFeed() {
 
 async function copyInquiry(button) {
   const entry = verifiedListings(feed?.listings ?? []).find(listing => listing.id === button.dataset.copy);
+  const message = inquiry(entry, Number(get("budget").value));
   const feedback = button.closest(".listing-card")?.querySelector(".listing-feedback") ?? get("copy-feedback");
   try {
-    await navigator.clipboard.writeText(inquiry(entry));
+    await navigator.clipboard.writeText(message);
     feedback.textContent = "Inquiry copied.";
   } catch {
     const field = document.createElement("textarea");
-    field.value = inquiry(entry);
+    field.value = message;
     field.setAttribute("aria-label", "Inquiry to copy");
     feedback.replaceChildren(field);
     field.focus();
@@ -223,6 +227,11 @@ document.addEventListener("click", event => {
     get("radius").value = "6";
     render();
     get("radius").focus();
+  }
+  if (button.id === "expand-budget") {
+    get("budget").value = String(maximumRent);
+    render();
+    get("budget").focus();
   }
   if (button.id === "reload") loadFeed();
   if (button.dataset.copy) copyInquiry(button);
