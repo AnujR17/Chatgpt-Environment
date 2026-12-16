@@ -1,0 +1,12 @@
+# Near Tcules
+
+A rental shortlist for a male bachelor looking for a 1 RK or 1 BHK around ₹10,000 per month near Tcules in Ahmedabad. The 5 km view prioritizes nearby homes. The search stops at 6 km by straight-line distance from the property pin.
+
+The site is a static Vercel project at `topics/ahmedabad-rentals/site` on `topic/ahmedabad-rentals`. Vercel serves its `dist` directory. The browser loads the latest public branch snapshot, with the deployment snapshot as a fallback. Saved rentals use device-local storage. Search evidence and contact links come from the original source.
+
+- [Daily sweep and data format](SWEEP.md)
+- [Decisions and evidence](DECISIONS.md)
+- [Task tracker](TASKS.md)
+- [Handoff](HANDOFF.md)
+
+To try it locally, serve `site/dist` with any static HTTP server.

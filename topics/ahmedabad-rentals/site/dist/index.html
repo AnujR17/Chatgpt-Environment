@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A verified rental shortlist for 1 RK and 1 BHK homes near Tcules in Ahmedabad.">
+  <meta name="theme-color" content="#f8f7fb">
+  <title>Near Tcules · Ahmedabad rentals</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 10.5-8 10.5S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 21v-8h6v8"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01M9 15h.01M15 15h.01M10 21v-2h4v2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h8m4 0h4M4 17h4m4 0h8"/><circle cx="14" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16l-6-4-6 4V5Z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2C10 20 4 14 4 5a2 2 0 0 1 2-2Z"/></symbol>
+  </svg>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="Near Tcules home"><span class="brand-mark"><svg><use href="#i-home"/></svg></span><span>Near Tcules</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#listings">Listings</a><a href="#areas">Areas</a><a href="#sources">Sources</a>
+      </nav>
+      <button class="save-nav button" id="saved-nav" type="button"><svg><use href="#i-bookmark"/></svg><span>Saved</span><span id="saved-count" class="saved-count">0</span></button>
+    </div>
+  </header>
+  <main class="shell" id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="location-line"><svg><use href="#i-pin"/></svg> AHMEDABAD, GUJARAT</p>
+        <h1 id="hero-title">Find a home<br> <span>near Tcules.</span></h1>
+        <p class="intro">Verified 1 RK and 1 BHK rentals around <strong>₹10,000/month</strong>, open to male bachelors.</p>
+        <div class="office"><svg><use href="#i-building"/></svg><div><span>Tcules office</span><a href="https://www.tcules.com/contact" target="_blank" rel="noopener noreferrer">Silver Radiance 2, Science City Road, Sola</a></div></div>
+      </div>
+      <div class="hero-map">
+        <div class="map" id="map" aria-label="Rental search map centred on the Tcules office">
+          <div class="map-tiles" id="map-tiles" aria-hidden="true"></div>
+          <div class="map-grid" aria-hidden="true"></div>
+          <div class="map-overlay" id="map-overlay"></div>
+          <div class="map-title"><span class="map-title-icon"><svg><use href="#i-layers"/></svg></span><span><strong>Search radius</strong><small>Straight-line distance</small></span></div>
+          <div class="map-key"><span class="key-primary"></span> 5 km preferred <span class="key-outer"></span> 6 km maximum</div>
+          <div class="map-credit">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> · © <a href="https://carto.com/attributions" target="_blank" rel="noopener noreferrer">CARTO</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filter-bar" aria-label="Search filters">
+      <div class="filter-title"><svg><use href="#i-sliders"/></svg><span>Filters</span></div>
+      <label class="filter-field"><span>Home type</span><select id="type"><option value="all">1 RK &amp; 1 BHK</option><option value="1 RK">1 RK only</option><option value="1 BHK">1 BHK only</option></select></label>
+      <label class="filter-field"><span>Monthly rent</span><select id="budget"><option value="10000">Up to ₹10,000</option><option value="9000">Up to ₹9,000</option><option value="8000">Up to ₹8,000</option></select></label>
+      <label class="filter-field"><span>Distance</span><select id="radius"><option value="5">Within 5 km</option><option value="6">Within 6 km</option><option value="3">Within 3 km</option><option value="1">Within 1 km</option></select></label>
+      <label class="filter-field furnishing-filter"><span>Furnishing</span><select id="furnishing"><option value="all">Any furnishing</option><option value="furnished">Fully furnished</option><option value="semi-furnished">Semi-furnished</option><option value="unfurnished">Unfurnished</option></select></label>
+      <button id="reset" class="reset button" type="button">Reset</button>
+    </section>
+
+    <div class="content-grid">
+      <section class="results" id="listings" aria-labelledby="results-title">
+        <div class="section-top">
+          <div><h2 id="results-title">Rental shortlist</h2><p id="result-summary" aria-live="polite">Checking the latest sweep…</p></div>
+          <span class="verified-badge"><svg><use href="#i-shield"/></svg> Verified only</span>
+        </div>
+        <div class="tabs" aria-label="Listing categories">
+          <button type="button" data-tab="independent" class="selected" aria-pressed="true"><svg><use href="#i-home"/></svg> Independent <span id="count-independent">0</span></button>
+          <button type="button" data-tab="attached" aria-pressed="false"><svg><use href="#i-building"/></svg> Attached units <span id="count-attached">0</span></button>
+          <button type="button" data-tab="saved" id="saved-tab" hidden aria-pressed="false"><svg><use href="#i-bookmark"/></svg> Saved <span id="count-saved">0</span></button>
+        </div>
+        <div class="result-tools">
+          <label class="inline-select"><span>Area</span><select id="area"><option value="all">All areas</option></select></label>
+          <label class="inline-select"><span>Sort</span><select id="sort"><option value="nearest">Nearest first</option><option value="furnished">Furnished first</option><option value="rent">Lowest rent</option><option value="recent">Recently verified</option></select></label>
+        </div>
+        <div id="listing-content" class="listing-content"></div>
+      </section>
+
+      <aside class="side-column" aria-label="Neighborhoods and contact">
+        <section class="panel area-panel" id="areas">
+          <div class="panel-heading"><span class="panel-icon"><svg><use href="#i-pin"/></svg></span><div><h2>Areas to look</h2><p>Closest to the office first</p></div></div>
+          <label class="inline-select area-zone"><span>Explore</span><select id="zone"><option value="all">All directions</option><option>Near the office</option><option>SG Highway</option><option>Northwest</option><option>South and east</option></select></label><div id="area-list" class="area-list"></div>
+          <details class="outer-areas"><summary>More areas up to 6 km</summary><div id="outer-area-list" class="area-list"></div></details>
+          <p class="area-note">Distances use neighborhood centers. Each rental needs its own map pin.</p>
+        </section>
+        <section class="panel contact-panel">
+          <div class="panel-heading"><span class="panel-icon"><svg><use href="#i-message"/></svg></span><div><h2>Ask before visiting</h2><p>One message for owners or brokers</p></div></div>
+          <button type="button" class="button copy-button" data-copy="general"><svg><use href="#i-copy"/></svg> Copy inquiry message</button>
+          <p id="copy-feedback" role="status"></p>
+        </section>
+      </aside>
+    </div>
+
+    <section id="sources" class="sources-section" aria-labelledby="sources-title">
+      <div class="section-top">
+        <div><h2 id="sources-title">Daily sweep</h2><p id="sweep-summary">Checking source coverage…</p></div>
+        <span class="sweep-badge"><svg><use href="#i-clock"/></svg><span id="last-checked">Loading</span></span>
+      </div>
+      <div class="source-list" id="source-list"></div>
+      <details class="verification">
+        <summary><svg><use href="#i-shield"/></svg> What counts as verified?</summary>
+        <p>A live, individual listing must confirm rent at or below ₹10,000, a 1 RK or 1 BHK layout, current availability, and eligibility for a male bachelor. An exact property location must fall within 6 km of Tcules. Verification requires a dated portal availability check or a dated confirmation from the owner or broker.</p>
+        <p>Independent homes have a private entrance, kitchen and bathroom in a separate apartment, house or floor. Private units inside an occupied house appear under Attached units. Shared rooms and PG beds are outside the shortlist. Verification expires after seven days without a new dated check.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><a class="brand footer-brand" href="#top"><span class="brand-mark"><svg><use href="#i-home"/></svg></span><span>Near Tcules</span></a><span>Ahmedabad rental search</span></div></footer>
+</body>
+</html>

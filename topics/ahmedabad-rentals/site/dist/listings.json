@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-16T17:50:00Z",
+  "summary": "Magicbricks and Housing.com surfaced leads, but none had enough evidence to meet all the shortlist criteria. Some portal pages required extra access.",
+  "listings": [],
+  "sources": [
+    {
+      "name": "Magicbricks",
+      "initials": "MB",
+      "status": "Public pages",
+      "note": "Public browse for Sola Road, Ghatlodia, Memnagar and Thaltej. Sign in if the owner or broker contact is hidden.",
+      "url": "https://www.magicbricks.com/1-bhk-flats-for-rent-in-ahmedabad-price-5000-to-10000-pppfr"
+    },
+    {
+      "name": "Housing.com",
+      "initials": "H",
+      "status": "Public pages",
+      "note": "Public listings around Science City and Gota. Some individual pages are restricted, and contact details can require phone verification.",
+      "url": "https://housing.com/rent/1rk-flats-for-rent-in-science-city-ahmedabad-C1P1x93dihvdn0tl9tc"
+    },
+    {
+      "name": "99acres",
+      "initials": "99",
+      "status": "Browser access needed",
+      "note": "Gota and Chandlodiya results appeared in search. The live pages returned a CAPTCHA. Open them in your browser and use your account if needed.",
+      "url": "https://www.99acres.com/rooms-for-rent-in-gota-ahmedabad-north-5-thousand-to-10-thousand-ffid"
+    },
+    {
+      "name": "Facebook groups",
+      "initials": "FB",
+      "status": "Membership needed",
+      "note": "Useful for recent Flat and Flatmates leads. Sign in and join the group to read restricted posts or message an owner.",
+      "url": "https://www.facebook.com/groups/658561818123997/"
+    },
+    {
+      "name": "Local brokers",
+      "initials": "LB",
+      "status": "Direct confirmation",
+      "note": "Check brokers around Sola Overbridge, Sattadhar, Gota Bridge and Thaltej Cross Road. Confirm the exact location, tenant policy and fees.",
+      "url": "https://www.google.com/maps/search/?api=1&query=Rental+property+brokers+Sola+Science+City+Road+Ahmedabad"
+    },
+    {
+      "name": "NoBroker",
+      "initials": "NB",
+      "status": "Coverage unconfirmed",
+      "note": "The tested Ahmedabad route redirected to the homepage. Check city coverage in the app before relying on it for this search.",
+      "url": "https://www.nobroker.in/"
+    }
+  ]
+}
