@@ -86,7 +86,7 @@ export function initMap(areas, onSelect) {
           image.decoding = "async";
           image.hidden = true;
           image.addEventListener("load", () => { image.hidden = false; }, { once: true });
-          image.src = `https://basemaps.cartocdn.com/light_nolabels/${zoom}/${key}.png`;
+          image.src = `https://tile.openstreetmap.org/${zoom}/${key}.png`;
           tiles.append(image);
           visibleTiles.set(key, image);
         }

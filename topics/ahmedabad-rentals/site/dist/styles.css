@@ -54,7 +54,7 @@ h1 span { color: var(--purple); }
 .hero-map { min-width: 0; position: relative; }
 .map { position: absolute; inset: 0; overflow: hidden; background: #e9e7eb; isolation: isolate; }
 .map-tiles, .map-overlay, .map-grid { position: absolute; inset: 0; }
-.map-tiles { opacity: .92; filter: saturate(.37) hue-rotate(7deg); }
+.map-tiles { opacity: .68; filter: saturate(.3); }
 .map-tiles img { position: absolute; width: 256px; height: 256px; }
 .map-grid { pointer-events: none; background: linear-gradient(135deg,#d5d0e338, #faf8fd12 60%, #e1d9f531); }
 .map-title { position: absolute; top: 15px; left: 16px; display: flex; align-items: center; gap: 9px; line-height: 1.2; padding: 8px 12px 8px 8px; border-radius: 10px; background: #fffc; box-shadow: 0 3px 12px #30245616; backdrop-filter: blur(8px); }
