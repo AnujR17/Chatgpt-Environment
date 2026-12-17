@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T18:10:12Z",
-  "summary": "The stretch-budget check found a ₹12,000 lead in Gota on Housing.com, but its individual page was restricted. No new rentals met every verification requirement.",
+  "checkedAt": "2026-12-17T02:41:57Z",
+  "summary": "The latest check found no fully verified rentals at either budget. Magicbricks ads in range still need confirmation. Housing.com restricted several detail pages, and 99acres returned a CAPTCHA.",
   "listings": [],
   "sources": [
     {
       "name": "Magicbricks",
       "initials": "MB",
       "status": "Public pages",
-      "note": "Public browse for Sola Road, Ghatlodia, Memnagar and Thaltej. Sign in if the owner or broker contact is hidden.",
+      "note": "Public ads checked around Sola Road, Ghatlodia, Sattadhar, Memnagar, Thaltej, Bodakdev, Vastrapur and Chandlodiya Road. Some ads needed a dated availability check, exact pin or tenant confirmation.",
       "url": "https://www.magicbricks.com/1-bhk-flats-for-rent-in-ahmedabad-price-5000-to-10000-pppfr"
     },
     {
       "name": "Housing.com",
       "initials": "H",
-      "status": "Public pages",
-      "note": "Public listings around Science City and Gota. Some individual pages are restricted, and contact details can require phone verification.",
+      "status": "Some pages restricted",
+      "note": "Science City, Thaltej, Shilaj and Gota results surfaced in search. Sampled individual pages restricted access, including the ₹12,000 Gota builder floor.",
       "url": "https://housing.com/rent/1rk-flats-for-rent-in-science-city-ahmedabad-C1P1x93dihvdn0tl9tc"
     },
     {
       "name": "99acres",
       "initials": "99",
       "status": "Browser access needed",
-      "note": "Gota and Chandlodiya results appeared in search. The live pages returned a CAPTCHA. Open them in your browser and use your account if needed.",
+      "note": "Live pages for Gota, Chandlodiya, Ghatlodia and Thaltej returned a CAPTCHA.",
       "url": "https://www.99acres.com/rooms-for-rent-in-gota-ahmedabad-north-5-thousand-to-10-thousand-ffid"
     },
     {
