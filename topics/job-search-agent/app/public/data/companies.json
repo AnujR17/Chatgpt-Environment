@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-17",
+  "researchedAt": "2026-12-18",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -15253,7 +15253,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not unadvertised vacancies.",
-      "researchedAt": "2026-12-16",
+      "researchedAt": "2026-12-18",
       "sources": [
         {
           "url": "https://peerlist.io/company/brightmoney/careers/associate-product-designer/jobhbar9dg6a77bma1kangdlebd77q",
@@ -15310,6 +15310,11 @@
           "checkedAt": "2026-12-16",
           "sourceUrl": "https://careers.kula.ai/brightmoney/53976",
           "note": "Exact indexed Associate Product Designer Kula53976 returns404 in normal and rendered reads. Current employer Kula inventory lists motion/graphic design roles, not associate product design; readable older Peerlist0–1year advert says five Bangalore office days and undisclosed salary. Missing ATS page is not employer closure; keep directory-only unresolved, no active card."
+        },
+        {
+          "checkedAt": "2026-12-18",
+          "sourceUrl": "https://careers.kula.ai/brightmoney/53976",
+          "note": "18 December exact associate ATS53976 again404; prior removed/missing-original history retained. Old Peerlist and current search snippet do not establish accepting original intake. No employer-wide closure inferred."
         }
       ]
     },
@@ -16088,7 +16093,7 @@
         "UX Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-11-05",
+      "researchedAt": "2026-12-18",
       "sources": [
         {
           "url": "https://ogalai.com/careers",
@@ -16137,7 +16142,14 @@
         "url": "https://ogalai.com/careers",
         "kind": "General support address also published on careers page;not a dedicated recruiting inbox",
         "sourceUrl": "https://ogalai.com/careers"
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-18",
+          "sourceUrl": "https://ogalai.com/careers",
+          "note": "18 December redesigned exact employer careers page still explicitly lists one Product Design Intern,paid,remote3–6months,part/full-time and short paid selection exercise. Footer still says built in Nepal; no explicit India applicant permission or numerical stipend. Readable original role is not a new card or verified India intake. No application/backend acceptance tested."
+        }
+      ]
     },
     {
       "id": "falcon-reality",
@@ -16472,7 +16484,7 @@
         "UX Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-11-16",
+      "researchedAt": "2026-12-18",
       "sources": [
         {
           "url": "https://www.cehpoint.co.in/careers/uiux-design-intern",
@@ -16547,10 +16559,21 @@
               "id": "105ae093708f",
               "text": "Five-day pre-offer practical project;payment/use/ownership terms unverified",
               "sourceUrl": "https://www.cehpoint.co.in/careers/ui-ux-product-designer-intern"
+            },
+            {
+              "id": "cehpoint-product-screening-payment-dec18",
+              "text": "Current employer explicitly states five working days of applicant screening is unpaid; internship months after joining paid7th–10th next month. Scope/use/ownership and duration/student terms require confirmation.",
+              "sourceUrl": "https://cehpoint.co.in/careers/ui-ux-product-designer-intern"
             }
           ],
-          "checkedAt": "2026-11-16",
-          "evidenceStatus": "Normal exact employer original and current careers index list UI/UX Product Designer (AI & Dark-mode SaaS Interfaces),Internship,RemoteIndia,INR10,000–20,000/month. Separate from older UIUXDesignIntern8–15k/month,whose minimum remains below remote10k floor. New role asks Figma auto-layout/components/variants,design tokens,typography,prototypes,responsiveSaaS and portfolio. Duration,student cohort and joining unstated. Employer requires written integrity check and five working days of real practical project before an offer;payment,commercial use and ownership for that evaluation are not established. Monthly internship paid wording does not prove pre-offer project pay. FullPPO heading conflicts with potential/conditional selection language;conversion is not guaranteed. No skill-fit upload,account,answers,test,application or exercise performed."
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "18 December exact original still states Remote India internship INR10,000–20,000/month after joining. Selection now explicitly says five working days of applicant project work is unpaid; employees/interns paid, each month paid7th–10th next month. Pre-offer work is not paid internship employment or received offer; duration/student cohort, scope/use/ownership of screening and guaranteed joining compensation need review. No application or message sent.",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-16",
+              "evidenceStatus": "Normal exact employer original and current careers index list UI/UX Product Designer (AI & Dark-mode SaaS Interfaces),Internship,RemoteIndia,INR10,000–20,000/month. Separate from older UIUXDesignIntern8–15k/month,whose minimum remains below remote10k floor. New role asks Figma auto-layout/components/variants,design tokens,typography,prototypes,responsiveSaaS and portfolio. Duration,student cohort and joining unstated. Employer requires written integrity check and five working days of real practical project before an offer;payment,commercial use and ownership for that evaluation are not established. Monthly internship paid wording does not prove pre-offer project pay. FullPPO heading conflicts with potential/conditional selection language;conversion is not guaranteed. No skill-fit upload,account,answers,test,application or exercise performed."
+            }
+          ]
         }
       ],
       "contact": {
@@ -16568,6 +16591,13 @@
         {
           "checkedAt": "2026-11-04",
           "payNote": "Original paid internship8,000–15,000INR/month;below target."
+        }
+      ],
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-18",
+          "sourceUrl": "https://cehpoint.co.in/careers/ui-ux-product-designer-intern",
+          "note": "18 December exact original still states Remote India internship INR10,000–20,000/month after joining. Selection now explicitly says five working days of applicant project work is unpaid; employees/interns paid, each month paid7th–10th next month. Pre-offer work is not paid internship employment or received offer; duration/student cohort, scope/use/ownership of screening and guaranteed joining compensation need review. No application or message sent."
         }
       ]
     },
@@ -18771,7 +18801,7 @@
       "rationale": "Relevant early-career design evidence; current pay/intake/employer identity or contact requires verification. Editable qualitative preference,not hiring probability.",
       "careersUrl": "https://www.carrerlift.in/jobs/glory-quick-it-solutions-ui-ux-design-intern-pune-e4bda746",
       "locationNote": "Pune; office/hybrid arrangement not established",
-      "openingStatus": "Conditional mirrored internship; reported INR15–25k/month is not employer-verified. Verify the current UI/UX requisition, legal employer and recruitment contact through an independent official route. Confirm fixed monthly stipend of at least INR15,000, no fees, Pune work arrangement, duration, student eligibility and joining window; do not send documents to an unverified mirror-only contact.",
+      "openingStatus": "18 December source-advert retirement: exact Carrerlift detail explicitly says listing expired, posted more than45days ago; platform age-based expiry is not proof the employer filled or closed all intake. Renewal query finds same mirror and unrelated profiles, no independently current eligible employer-original design intake verified. Archive this mirror-only recommendation; retain original stipend report, dates, requirements and browser-local application compatibility.",
       "currentOpeningVerified": false,
       "payNote": "Mirror reports15–25kINR/month; current employer pay not verified. No stipend-match or offer inferred.",
       "payConfidence": "Limited; inspect exact role evidence",
@@ -18780,7 +18810,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-07",
+      "researchedAt": "2026-12-18",
       "sources": [
         {
           "url": "https://www.carrerlift.in/jobs/glory-quick-it-solutions-ui-ux-design-intern-pune-e4bda746",
@@ -18824,8 +18854,14 @@
               "sourceUrl": "https://www.carrerlift.in/jobs/glory-quick-it-solutions-ui-ux-design-intern-pune-e4bda746"
             }
           ],
-          "evidenceStatus": "Fresh normal Carrerlift detail names Glory Quick IT Solutions, Pune, current students/batches2024–2027, Figma/Adobe/prototyping and INR15,000–25,000/month. Structured posting2November2026 is the platform/mirror date, not verified original publication. The only advertised application route is a WhatsApp number supplied by the mirror. Employer domain gloryquick.in appears in public company hiring context, but normal domain read was restricted and a matching current employer-original design advert/contact was not established. Do not count the mirror amount as confirmed stipend or transfer compensation from unrelated developer/sales posts.",
-          "checkedAt": "2026-11-07"
+          "evidenceStatus": "18 December source-advert retirement: exact Carrerlift detail explicitly says listing expired, posted more than45days ago; platform age-based expiry is not proof the employer filled or closed all intake. Renewal query finds same mirror and unrelated profiles, no independently current eligible employer-original design intake verified. Archive this mirror-only recommendation; retain original stipend report, dates, requirements and browser-local application compatibility.",
+          "checkedAt": "2026-12-18",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-07",
+              "evidenceStatus": "Fresh normal Carrerlift detail names Glory Quick IT Solutions, Pune, current students/batches2024–2027, Figma/Adobe/prototyping and INR15,000–25,000/month. Structured posting2November2026 is the platform/mirror date, not verified original publication. The only advertised application route is a WhatsApp number supplied by the mirror. Employer domain gloryquick.in appears in public company hiring context, but normal domain read was restricted and a matching current employer-original design advert/contact was not established. Do not count the mirror amount as confirmed stipend or transfer compensation from unrelated developer/sales posts."
+            }
+          ]
         }
       ],
       "contact": {
@@ -18847,7 +18883,14 @@
         "sample": "One public mirror listing; not a salary survey",
         "confidence": "Low for current employer terms",
         "note": "Platform/mirror date, not employer-original posting. Amount not independently corroborated; not a received offer."
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-18",
+          "sourceUrl": "https://www.carrerlift.in/jobs/glory-quick-it-solutions-ui-ux-design-intern-pune-e4bda746",
+          "note": "18 December source-advert retirement: exact Carrerlift detail explicitly says listing expired, posted more than45days ago; platform age-based expiry is not proof the employer filled or closed all intake. Renewal query finds same mirror and unrelated profiles, no independently current eligible employer-original design intake verified. Archive this mirror-only recommendation; retain original stipend report, dates, requirements and browser-local application compatibility."
+        }
+      ]
     },
     {
       "id": "genz-mastery",
@@ -33107,7 +33150,7 @@
         "Growth / Communication Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-12-12",
+      "researchedAt": "2026-12-18",
       "nextAction": "Recheck for a separately current eligible-city or explicitly India-remote early-career role. Do not extend NCR exception without user instruction; verify paid/student/duration/joining terms if scope changes.",
       "roles": [
         {
@@ -33179,7 +33222,14 @@
         "url": "https://jobs.lever.co/paytm",
         "kind": "Official careers/application route; no recruitment email guessed or message sent",
         "sourceUrl": "https://jobs.lever.co/paytm/3876b70d-85d2-4128-b3b1-91f078c10eb0"
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-18",
+          "sourceUrl": "https://jobs.lever.co/paytm/3876b70d-85d2-4128-b3b1-91f078c10eb0",
+          "note": "18 December exact current ProductDesign internship body re-read: final-year related-design student, portfolio,Figma/design-system/AI familiarity, Noida on-site, pay/duration unstated. Existing stable directory requirements retained. Outside usual geography; no all-NCR exception or old January–May cohort transfer."
+        }
+      ]
     },
     {
       "id": "creadefy",
@@ -34198,7 +34248,7 @@
       "rationale": "Editable Possible preference based on public role/product and location evidence; not hiring probability, workplace endorsement or received offer.",
       "careersUrl": "https://www.koruux.com/careers/",
       "locationNote": "Historical India-remote junior mirror; current role permissions/level require separate verification",
-      "openingStatus": "Old RemoteOtter junior-research mirror currently says94weeksago and INR15–18lakh/year, India remote. This is historical mirror pay, not a current employer offer or internship stipend. Current exact Koru careers page explicitly says entry-level designers are not its fit and seeks more experience; no current junior-research renewal verified. Current senior research adverts stay distinct. No company-wide closure or workplace-quality verdict inferred.",
+      "openingStatus": "18 December exact Peerlist Associate UI/UX advert explicitly says job post archived. It describes remote India,0–1years and academic/personal/freelance portfolios, but is not current intake. Koru official careers still says entry-level designers are not its fit. WorkableF02FE3CB78 rendered empty; no current renewal verified. Search/profile relative labels do not override exact archive. Separate historical junior-research salary and role remain distinct.",
       "currentOpeningVerified": false,
       "payNote": "Historical low-confidence RemoteOtter mirror INR1,500,000–1,800,000/year,94weeksago; original pay not corroborated/current offer unverified.",
       "payConfidence": "Only stated source units are retained; no applicant offer, modeled salary or current stipend inferred.",
@@ -34208,7 +34258,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
-      "researchedAt": "2026-12-16",
+      "researchedAt": "2026-12-18",
       "nextAction": "Verify exact current eligible intake, location, experience, student/full-time terms, compensation and joining before proceeding.",
       "roles": [
         {
@@ -34230,6 +34280,31 @@
               "sourceUrl": "https://remoteotter.com/company/koru-ux-design-llp/jobs/remote-junior-ux-researcher_0342749b-2f42-45fa-a910-cbfa79e6815c"
             }
           ]
+        },
+        {
+          "id": "koru-associate-uiux-jobh7b8ml89l9jjl7hj9p7l6oekegl",
+          "title": "Associate UI/UX Designer — archived Peerlist advert",
+          "url": "https://peerlist.io/company/koruux/careers/associate-uiux-designer/jobh7b8ml89l9jjl7hj9p7l6oekegl",
+          "seniority": "Historical0–1years; not current intake",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "18 December exact Peerlist Associate UI/UX advert explicitly says job post archived. It describes remote India,0–1years and academic/personal/freelance portfolios, but is not current intake. Koru official careers still says entry-level designers are not its fit. WorkableF02FE3CB78 rendered empty; no current renewal verified. Search/profile relative labels do not override exact archive. Separate historical junior-research salary and role remain distinct.",
+          "requirements": [
+            {
+              "id": "koru-associate-uiux-jobh7b8ml89l9jjl7hj9p7l6oekegl-1",
+              "text": "Archived advert: remote India full-time,0–1year; diploma/degree in Product/UX/HCI/VisualCommunication or related.",
+              "sourceUrl": "https://peerlist.io/company/koruux/careers/associate-uiux-designer/jobh7b8ml89l9jjl7hj9p7l6oekegl"
+            },
+            {
+              "id": "koru-associate-uiux-jobh7b8ml89l9jjl7hj9p7l6oekegl-2",
+              "text": "Academic, freelance or personal portfolio projects accepted; Figma, layout, typography, hierarchy and iterative feedback.",
+              "sourceUrl": "https://peerlist.io/company/koruux/careers/associate-uiux-designer/jobh7b8ml89l9jjl7hj9p7l6oekegl"
+            },
+            {
+              "id": "koru-associate-uiux-jobh7b8ml89l9jjl7hj9p7l6oekegl-3",
+              "text": "Enterprise/SaaS workflows, user research/testing, design systems and developer-ready designs; archive prevents active recommendation.",
+              "sourceUrl": "https://peerlist.io/company/koruux/careers/associate-uiux-designer/jobh7b8ml89l9jjl7hj9p7l6oekegl"
+            }
+          ]
         }
       ],
       "sources": [
@@ -34244,7 +34319,19 @@
         "url": "https://www.koruux.com/careers/",
         "kind": "Published public careers route; no application or message sent",
         "sourceUrl": "https://www.koruux.com/careers/"
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-18",
+          "sourceUrl": "https://peerlist.io/company/koruux/careers/associate-uiux-designer/jobh7b8ml89l9jjl7hj9p7l6oekegl",
+          "note": "18 December exact Peerlist Associate UI/UX advert explicitly says job post archived. It describes remote India,0–1years and academic/personal/freelance portfolios, but is not current intake. Koru official careers still says entry-level designers are not its fit. WorkableF02FE3CB78 rendered empty; no current renewal verified. Search/profile relative labels do not override exact archive. Separate historical junior-research salary and role remain distinct."
+        },
+        {
+          "checkedAt": "2026-12-18",
+          "sourceUrl": "https://apply.workable.com/koru/j/F02FE3CB78/",
+          "note": "Normal exact Workable route redirects to koru/?not_found=true. Together with exact Peerlist archive, no renewed associate intake established; not an employer-wide closure."
+        }
+      ]
     },
     {
       "id": "uxteam",
@@ -34622,17 +34709,339 @@
         "kind": "Published careers/role route; no message or submission",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally/jobs/95pw0YY-product-designer-1"
       }
+    },
+    {
+      "id": "bik-ai",
+      "name": "BIK / Bik.ai",
+      "company": "BIK / Bik.ai",
+      "companyType": "Product company",
+      "sector": "AI commerce, conversational storefront assistance and customer engagement",
+      "focus": "AI commerce, conversational storefront assistance and customer engagement",
+      "tier": "Workable",
+      "categorySuggested": "Workable",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable Workable preference for documented product/design scope and location; not hiring probability, applicant fit or workplace endorsement.",
+      "careersUrl": "https://bik.ai/careers",
+      "locationNote": "Bengaluru on-site; no remote India permission",
+      "openingStatus": "Exact Keka employer role body names Bik.ai, Bengaluru on-site and 0–2 years UI/UX or product design, explicitly counting internships and freelance work. Portfolio, Figma components/variables/prototyping, visual principles, UX fundamentals and collaboration required; SaaS/B2B portfolio preferred and motion/AI workflow bonus. Salary, original publication, current-student employment, joining and selection terms are unstated. Public detail is readable; application receiving backend not tested. First discovered 18 December is not a fresh original posting date. Official BIK careers describes BIK and Manifest.ai as two AI-commerce products; BIK master agreement names COMIDA TECHNOLOGIES PRIVATE LIMITED. This supports published brand/ATS context, not independently audited legal ownership.",
+      "currentOpeningVerified": false,
+      "payNote": "Numerical salary undisclosed; no current salary benchmark inferred.",
+      "payConfidence": "Source-specific evidence and limitations only; not a received offer.",
+      "caveats": "Exact Keka employer role body names Bik.ai, Bengaluru on-site and 0–2 years UI/UX or product design, explicitly counting internships and freelance work. Portfolio, Figma components/variables/prototyping, visual principles, UX fundamentals and collaboration required; SaaS/B2B portfolio preferred and motion/AI workflow bonus. Salary, original publication, current-student employment, joining and selection terms are unstated. Public detail is readable; application receiving backend not tested. First discovered 18 December is not a fresh original posting date. Official BIK careers describes BIK and Manifest.ai as two AI-commerce products; BIK master agreement names COMIDA TECHNOLOGIES PRIVATE LIMITED. This supports published brand/ATS context, not independently audited legal ownership.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-18",
+      "nextAction": "Verify exact current eligible intake, experience and student employment, attendance, joining, numerical pay/original units and selection terms.",
+      "roles": [
+        {
+          "id": "careers-bik-junior-product-designer-110198",
+          "title": "Junior Product Designer",
+          "url": "https://comida.keka.com/careers/jobdetails/110198",
+          "seniority": "Junior employment: 0–2 years; internships/freelance count",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Exact Keka employer role body names Bik.ai, Bengaluru on-site and 0–2 years UI/UX or product design, explicitly counting internships and freelance work. Portfolio, Figma components/variables/prototyping, visual principles, UX fundamentals and collaboration required; SaaS/B2B portfolio preferred and motion/AI workflow bonus. Salary, original publication, current-student employment, joining and selection terms are unstated. Public detail is readable; application receiving backend not tested. First discovered 18 December is not a fresh original posting date. Official BIK careers describes BIK and Manifest.ai as two AI-commerce products; BIK master agreement names COMIDA TECHNOLOGIES PRIVATE LIMITED. This supports published brand/ATS context, not independently audited legal ownership.",
+          "requirements": [
+            {
+              "id": "careers-bik-junior-product-designer-110198-1",
+              "text": "0–2 years UI/UX or product design; internships and freelance experience explicitly count.",
+              "sourceUrl": "https://comida.keka.com/careers/jobdetails/110198"
+            },
+            {
+              "id": "careers-bik-junior-product-designer-110198-2",
+              "text": "Strong portfolio of user-centred digital products, ideally B2B/SaaS; explain interaction and visual decisions.",
+              "sourceUrl": "https://comida.keka.com/careers/jobdetails/110198"
+            },
+            {
+              "id": "careers-bik-junior-product-designer-110198-3",
+              "text": "Figma components, variables and prototyping; typography, spacing, colour, hierarchy and UX fundamentals.",
+              "sourceUrl": "https://comida.keka.com/careers/jobdetails/110198"
+            },
+            {
+              "id": "careers-bik-junior-product-designer-110198-4",
+              "text": "Collaborate with designers, product managers and developers; iterate from reviews and contribute to component libraries.",
+              "sourceUrl": "https://comida.keka.com/careers/jobdetails/110198"
+            },
+            {
+              "id": "careers-bik-junior-product-designer-110198-5",
+              "text": "Bengaluru on-site. Current-student employment, joining, numerical salary and original pay period unstated; no general India-remote permission.",
+              "sourceUrl": "https://comida.keka.com/careers/jobdetails/110198"
+            },
+            {
+              "id": "careers-bik-junior-product-designer-110198-6",
+              "text": "Motion/micro-interactions and AI-assisted design workflows are bonuses, not mandatory proven experience.",
+              "sourceUrl": "https://comida.keka.com/careers/jobdetails/110198"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://comida.keka.com/careers/jobdetails/110198",
+          "label": "18 December public role research",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Exact Keka employer role body names Bik.ai, Bengaluru on-site and 0–2 years UI/UX or product design, explicitly counting internships and freelance work. Portfolio, Figma components/variables/prototyping, visual principles, UX fundamentals and collaboration required; SaaS/B2B portfolio preferred and motion/AI workflow bonus. Salary, original publication, current-student employment, joining and selection terms are unstated. Public detail is readable; application receiving backend not tested. First discovered 18 December is not a fresh original posting date. Official BIK careers describes BIK and Manifest.ai as two AI-commerce products; BIK master agreement names COMIDA TECHNOLOGIES PRIVATE LIMITED. This supports published brand/ATS context, not independently audited legal ownership."
+        },
+        {
+          "url": "https://bik.ai/careers",
+          "label": "Official company context",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Official careers: BIK and Manifest.ai product context; published speculative careers email. Landing page alone is not vacancy evidence."
+        },
+        {
+          "url": "https://bik.ai/master-agreement",
+          "label": "Official company context",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Official BIK agreement names COMIDA TECHNOLOGIES PRIVATE LIMITED; published brand context only, not independent legal verification."
+        }
+      ],
+      "contact": {
+        "email": "careers@bik.ai",
+        "url": "https://bik.ai/careers",
+        "kind": "Official speculative careers/resume route; no message sent",
+        "sourceUrl": "https://bik.ai/careers"
+      },
+      "aliases": [
+        "Bik.ai",
+        "BIK",
+        "Comida Technologies Private Limited"
+      ]
+    },
+    {
+      "id": "pramaana-labs",
+      "name": "Pramaana Labs",
+      "company": "Pramaana Labs",
+      "companyType": "Product company",
+      "sector": "AI verification, evidence and information-rich customer/developer tools",
+      "focus": "AI verification, evidence and information-rich customer/developer tools",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable Possible preference for documented product/design scope and location; not hiring probability, applicant fit or workplace endorsement.",
+      "careersUrl": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73",
+      "locationNote": "Palo Alto or Bengaluru on-site; specific allocation/student route to confirm",
+      "openingStatus": "Exact employer Ashby Product Designer body lists Palo Alto and Bengaluru, on-site full-time. No numerical years or pay stated, but requires portfolio of shipped work, experience framing ambiguous problems into usable products and broad discovery-to-launch ownership/design-system foundations. Early-stage company wording is not graduate eligibility. Current-student/fresher route, specific location allocation and salary unresolved; directory awareness only, not an active junior recommendation.",
+      "currentOpeningVerified": false,
+      "payNote": "No numerical salary established.",
+      "payConfidence": "Source-specific evidence and limitations only; not a received offer.",
+      "caveats": "Exact employer Ashby Product Designer body lists Palo Alto and Bengaluru, on-site full-time. No numerical years or pay stated, but requires portfolio of shipped work, experience framing ambiguous problems into usable products and broad discovery-to-launch ownership/design-system foundations. Early-stage company wording is not graduate eligibility. Current-student/fresher route, specific location allocation and salary unresolved; directory awareness only, not an active junior recommendation.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-18",
+      "nextAction": "Verify exact current eligible intake, experience and student employment, attendance, joining, numerical pay/original units and selection terms.",
+      "roles": [
+        {
+          "id": "pramaana-product-designer-0133ba2d",
+          "title": "Product Designer — shipped-work scope, junior route unverified",
+          "url": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73",
+          "seniority": "Years unstated; shipped-work and broad ownership required",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Exact employer Ashby Product Designer body lists Palo Alto and Bengaluru, on-site full-time. No numerical years or pay stated, but requires portfolio of shipped work, experience framing ambiguous problems into usable products and broad discovery-to-launch ownership/design-system foundations. Early-stage company wording is not graduate eligibility. Current-student/fresher route, specific location allocation and salary unresolved; directory awareness only, not an active junior recommendation.",
+          "requirements": [
+            {
+              "id": "pramaana-product-designer-0133ba2d-1",
+              "text": "Portfolio of shipped product work, explaining problem, decisions, trade-offs and outcome.",
+              "sourceUrl": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73"
+            },
+            {
+              "id": "pramaana-product-designer-0133ba2d-2",
+              "text": "Experience turning ambiguous problems into usable products; discovery, research, interaction craft and launch involvement.",
+              "sourceUrl": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73"
+            },
+            {
+              "id": "pramaana-product-designer-0133ba2d-3",
+              "text": "Systems and information architecture, permissions/states/data, design-system foundations and technical collaboration.",
+              "sourceUrl": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73"
+            },
+            {
+              "id": "pramaana-product-designer-0133ba2d-4",
+              "text": "On-site Palo Alto/Bengaluru; pay and student/graduate eligibility unresolved.",
+              "sourceUrl": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73",
+          "label": "18 December public role research",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Exact employer Ashby Product Designer body lists Palo Alto and Bengaluru, on-site full-time. No numerical years or pay stated, but requires portfolio of shipped work, experience framing ambiguous problems into usable products and broad discovery-to-launch ownership/design-system foundations. Early-stage company wording is not graduate eligibility. Current-student/fresher route, specific location allocation and salary unresolved; directory awareness only, not an active junior recommendation."
+        }
+      ],
+      "contact": {
+        "url": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73",
+        "kind": "Published careers/role route; no submission or message",
+        "sourceUrl": "https://jobs.ashbyhq.com/pramaana-labs/0133ba2d-7e00-4448-a649-b46b454e7c73"
+      }
+    },
+    {
+      "id": "cavitak",
+      "name": "CAVITAK",
+      "company": "CAVITAK",
+      "companyType": "Technology / product and services team",
+      "sector": "Human interaction with technology, web/mobile and physical interfaces",
+      "focus": "Human interaction with technology, web/mobile and physical interfaces",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable Possible preference for documented product/design scope and location; not hiring probability, applicant fit or workplace endorsement.",
+      "careersUrl": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724",
+      "locationNote": "Ahmedabad; actual body requires 3–6 years",
+      "openingStatus": "Exact employer LinkedIn Interaction Designer advert in Ahmedabad says 3–6 years Web/UI/UX design, portfolio of website projects, Figma/AdobeXD, research and web/mobile/physical interfaces. Associate tag does not make it fresher eligible. Numerical pay and original publication unverified; card 1 day ago is relative platform wording. Product/interface team awareness only; not an internship or junior recommendation.",
+      "currentOpeningVerified": false,
+      "payNote": "Salary undisclosed; no senior-to-junior inference.",
+      "payConfidence": "Source-specific evidence and limitations only; not a received offer.",
+      "caveats": "Exact employer LinkedIn Interaction Designer advert in Ahmedabad says 3–6 years Web/UI/UX design, portfolio of website projects, Figma/AdobeXD, research and web/mobile/physical interfaces. Associate tag does not make it fresher eligible. Numerical pay and original publication unverified; card 1 day ago is relative platform wording. Product/interface team awareness only; not an internship or junior recommendation.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-18",
+      "nextAction": "Verify exact current eligible intake, experience and student employment, attendance, joining, numerical pay/original units and selection terms.",
+      "roles": [
+        {
+          "id": "cavitak-interaction-designer-4501871724",
+          "title": "Interaction Designer — 3–6 years",
+          "url": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724",
+          "seniority": "Experienced: 3–6 years despite Associate tag",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Exact employer LinkedIn Interaction Designer advert in Ahmedabad says 3–6 years Web/UI/UX design, portfolio of website projects, Figma/AdobeXD, research and web/mobile/physical interfaces. Associate tag does not make it fresher eligible. Numerical pay and original publication unverified; card 1 day ago is relative platform wording. Product/interface team awareness only; not an internship or junior recommendation.",
+          "requirements": [
+            {
+              "id": "cavitak-interaction-designer-4501871724-1",
+              "text": "3–6 years Web/UI/UX design; not established fresher eligibility.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724"
+            },
+            {
+              "id": "cavitak-interaction-designer-4501871724-2",
+              "text": "User research, contextual interaction, website/app user journeys and responsive UI.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724"
+            },
+            {
+              "id": "cavitak-interaction-designer-4501871724-3",
+              "text": "Figma, AdobeXD or similar, and a website portfolio showing design reasoning.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724",
+          "label": "18 December public role research",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Exact employer LinkedIn Interaction Designer advert in Ahmedabad says 3–6 years Web/UI/UX design, portfolio of website projects, Figma/AdobeXD, research and web/mobile/physical interfaces. Associate tag does not make it fresher eligible. Numerical pay and original publication unverified; card 1 day ago is relative platform wording. Product/interface team awareness only; not an internship or junior recommendation."
+        }
+      ],
+      "contact": {
+        "url": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724",
+        "kind": "Published careers/role route; no submission or message",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724"
+      }
+    },
+    {
+      "id": "arklogic",
+      "name": "Arklogic",
+      "company": "Arklogic",
+      "companyType": "Design / technology services team",
+      "sector": "Digital product and interface design recruitment context",
+      "focus": "Digital product and interface design recruitment context",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Editable Possible preference for documented product/design scope and location; not hiring probability, applicant fit or workplace endorsement.",
+      "careersUrl": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246",
+      "locationNote": "Pune on-site; contract and actual experience/student terms unresolved",
+      "openingStatus": "Signed-out Indeed result card on 18 December names Arklogic, Pune, Junior UI/UX Designer, contract and from INR25,000/month. Exact detail returns401; the card alone does not verify requirements or accepting backend. Indexed Glassdoor1010351837707 says 1–4 years and25k/month. Separate official employer social post originally31July2026 says6months–2years and Pune; outside14-day active social rule, not renewed by current card. Indeed click URL cmp PrimaVerse-IDP and historical post recruitment route create published recruitment context, not independent legal ownership or verified same requisition. No active feed card pending original terms.",
+      "currentOpeningVerified": false,
+      "payNote": "Current Indeed card from INR25,000/month; restricted role detail. Indexed Glassdoor reports25k/month, no independent current full-offer verification.",
+      "payConfidence": "Source-specific evidence and limitations only; not a received offer.",
+      "caveats": "Signed-out Indeed result card on 18 December names Arklogic, Pune, Junior UI/UX Designer, contract and from INR25,000/month. Exact detail returns401; the card alone does not verify requirements or accepting backend. Indexed Glassdoor1010351837707 says 1–4 years and25k/month. Separate official employer social post originally31July2026 says6months–2years and Pune; outside14-day active social rule, not renewed by current card. Indeed click URL cmp PrimaVerse-IDP and historical post recruitment route create published recruitment context, not independent legal ownership or verified same requisition. No active feed card pending original terms.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-18",
+      "nextAction": "Verify exact current eligible intake, experience and student employment, attendance, joining, numerical pay/original units and selection terms.",
+      "roles": [
+        {
+          "id": "arklogic-indeed-junior-8c52da38a01e5246",
+          "title": "Junior UI/UX Designer — contract/experience terms unresolved",
+          "url": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246",
+          "seniority": "Card Junior; indexed1–4years versus historical6months–2years",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Signed-out Indeed result card on 18 December names Arklogic, Pune, Junior UI/UX Designer, contract and from INR25,000/month. Exact detail returns401; the card alone does not verify requirements or accepting backend. Indexed Glassdoor1010351837707 says 1–4 years and25k/month. Separate official employer social post originally31July2026 says6months–2years and Pune; outside14-day active social rule, not renewed by current card. Indeed click URL cmp PrimaVerse-IDP and historical post recruitment route create published recruitment context, not independent legal ownership or verified same requisition. No active feed card pending original terms.",
+          "requirements": [
+            {
+              "id": "arklogic-indeed-junior-8c52da38a01e5246-1",
+              "text": "Current public card: Pune on-site, contract, from INR25,000/month; exact detail restricted.",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246"
+            },
+            {
+              "id": "arklogic-indeed-junior-8c52da38a01e5246-2",
+              "text": "Indexed mirror describes1–4years; historical31July employer post describes6months–2years. Do not transfer old eligibility into current advert.",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246"
+            },
+            {
+              "id": "arklogic-indeed-junior-8c52da38a01e5246-3",
+              "text": "Historical employer post describes Figma, web/mobile journeys, prototypes, design systems and usability testing; not current verified requirements.",
+              "sourceUrl": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246"
+            }
+          ],
+          "historicalAdditionalSources": [
+            {
+              "url": "https://www.linkedin.com/posts/arklogic_arklogic-hiring-hiringalert-activity-7488941891472994304-Src_",
+              "platform": "LinkedIn post",
+              "originalPublishedAt": "2026-07-31T13:01:24.705Z",
+              "checkedAt": "2026-12-18",
+              "note": "Historical hiring context only; no renewed eligible intake inferred."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246",
+          "label": "18 December public role research",
+          "checkedAt": "2026-12-18",
+          "evidenceStatus": "Signed-out Indeed result card on 18 December names Arklogic, Pune, Junior UI/UX Designer, contract and from INR25,000/month. Exact detail returns401; the card alone does not verify requirements or accepting backend. Indexed Glassdoor1010351837707 says 1–4 years and25k/month. Separate official employer social post originally31July2026 says6months–2years and Pune; outside14-day active social rule, not renewed by current card. Indeed click URL cmp PrimaVerse-IDP and historical post recruitment route create published recruitment context, not independent legal ownership or verified same requisition. No active feed card pending original terms."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/arklogic_arklogic-hiring-hiringalert-activity-7488941891472994304-Src_",
+          "label": "Historical official employer post",
+          "checkedAt": "2026-12-18",
+          "originalPublishedAt": "2026-07-31T13:01:24.705Z",
+          "evidenceStatus": "Signed-out Indeed result card on 18 December names Arklogic, Pune, Junior UI/UX Designer, contract and from INR25,000/month. Exact detail returns401; the card alone does not verify requirements or accepting backend. Indexed Glassdoor1010351837707 says 1–4 years and25k/month. Separate official employer social post originally31July2026 says6months–2years and Pune; outside14-day active social rule, not renewed by current card. Indeed click URL cmp PrimaVerse-IDP and historical post recruitment route create published recruitment context, not independent legal ownership or verified same requisition. No active feed card pending original terms."
+        }
+      ],
+      "contact": {
+        "url": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246",
+        "kind": "Published careers/role route; no submission or message",
+        "sourceUrl": "https://in.indeed.com/viewjob?jk=8c52da38a01e5246"
+      }
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-17",
+    "researchedAt": "2026-12-18",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 423,
+    "directoryCount": 427,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-17"
+    "lastResearchRefresh": "2026-12-18"
   }
 }
