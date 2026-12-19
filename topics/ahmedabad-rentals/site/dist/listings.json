@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T03:25:33Z",
-  "summary": "Public ads in Ghatlodiya and Chandlodiya were checked first. No rental met all criteria at either budget. Housing.com restricted individual pages, and 99acres showed a CAPTCHA.",
+  "checkedAt": "2026-12-19T02:52:36Z",
+  "summary": "No independent or attached rentals met all checks at either budget. Magicbricks ads needed dated availability, tenant or layout confirmation. Housing.com restricted pages and 99acres returned a CAPTCHA.",
   "listings": [],
   "sources": [
     {
       "name": "Magicbricks",
       "initials": "MB",
       "status": "Public pages",
-      "note": "Checked public ads for Ghatlodiya, Chandlodiya Road, Sola Road, Memnagar and nearby areas. In-budget ads still need dated availability, tenant or layout confirmation.",
+      "note": "Checked Ghatlodiya, Chandlodiya Road, Sola, Sattadhar, Naranpura, Memnagar, Bodakdev and Jagatpur. In-budget ads still needed dated availability, tenant or layout confirmation.",
       "url": "https://www.magicbricks.com/1-bhk-flats-for-rent-in-ahmedabad-price-5000-to-10000-pppfr"
     },
     {
       "name": "Housing.com",
       "initials": "H",
       "status": "Some pages restricted",
-      "note": "The Science City search page opened. Individual ads in Ghatlodiya, Thaltej, Science City and Gota restricted access.",
+      "note": "Sampled public Science City and Gota search pages and individual Thaltej and Gota ads returned access restrictions.",
       "url": "https://housing.com/rent/1rk-flats-for-rent-in-science-city-ahmedabad-C1P1x93dihvdn0tl9tc"
     },
     {
       "name": "99acres",
       "initials": "99",
       "status": "Browser access needed",
-      "note": "Sampled public pages for Ghatlodiya, Chandlodiya and Science City showed a CAPTCHA.",
+      "note": "Public results for Ghatlodiya, Chandlodiya, Science City and Jagatpur returned a CAPTCHA.",
       "url": "https://www.99acres.com/rooms-for-rent-in-gota-ahmedabad-north-5-thousand-to-10-thousand-ffid"
     },
     {
       "name": "Facebook groups",
       "initials": "FB",
-      "status": "Membership needed",
-      "note": "Useful for recent Flat and Flatmates leads. Sign in and join the group to read restricted posts or message an owner.",
+      "status": "Sign-in required",
+      "note": "The sampled Flat and Flatmates Ahmedabad group feeds required sign-in to read their newest posts.",
       "url": "https://www.facebook.com/groups/658561818123997/"
     },
     {
