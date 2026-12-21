@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-19",
+  "researchedAt": "2026-12-21",
   "categoryNote": "Dream / Workable / Possible are editable suggested preference groups, not hiring probabilities or user-confirmed classifications.",
   "scopeNote": "Watchlist companies are not offers or verified open vacancies. Reported or modeled salaries are distinct from current employer-listed pay. Do not infer internship pay from senior salaries or treat annualized figures as internship stipends.",
   "companies": [
@@ -1206,7 +1206,7 @@
       "payLabel": "Pay needs confirmation",
       "payBenchmark": null,
       "paySources": [],
-      "researchedAt": "2026-12-06",
+      "researchedAt": "2026-12-21",
       "currentOpeningVerified": false,
       "companyType": "Services",
       "likelyRoles": [
@@ -1273,6 +1273,12 @@
           "checkedAt": "2026-12-06",
           "label": "Matching trainee employment advert;salary undisclosed",
           "evidenceStatus": "Normal exact Indeed3230b7767139252a advertises Moon Technolabs TraineeUIUX,permanent/full-time Ahmedabad,freshers/recent graduates. Salary is undisclosed inthis advert. Retained current29168595803b161c independently remains readable with15–18k/month employment salary;no transfer of that range to3230 ornew headcount. Current-student employment andjoining still conditional."
+        },
+        {
+          "url": "https://in.indeed.com/viewjob?jk=29168595803b161c",
+          "label": "21December specific-advert status",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Normal exact primary Indeed29168595803b161c explicitly This job has expired on Indeed. Renewed-intake search finds an indexed employer trainee title but the native extracted inventory has empty role headings; retained alternative7aad1192a3a50838 is401. Neither establishes current accepting renewal. Archive this specific advert; preserve15–18k/month employment salary and all earlier requisition/requirements history. This is not employer-wide closure or proof the alternative is closed."
         }
       ],
       "personalFitStatus": "Unassessed; no resume or portfolio reviewed.",
@@ -1369,11 +1375,17 @@
               "sourceUrl": "https://in.indeed.com/viewjob?jk=dd5d86affe937da3"
             }
           ],
-          "checkedAt": "2026-11-22",
-          "evidenceStatus": "Normal exact Indeed dd5d86affe937da3 advertises full-time Trainee UI/UX Designer, Ahmedabad, fresher/0–1 year, INR15,000–18,000 per month salary and a visible application route. Bachelor degree preferred, with 2025/26 pass-out preference. Design tools, wireframes/prototypes, basic research and developer collaboration are requested. Original publication is not shown. Separate older Indeed IDs45ad3491be217187 and eaa533209a303dc0 remain archived; their closure is not transferred to this new advert."
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Normal exact primary Indeed29168595803b161c explicitly This job has expired on Indeed. Renewed-intake search finds an indexed employer trainee title but the native extracted inventory has empty role headings; retained alternative7aad1192a3a50838 is401. Neither establishes current accepting renewal. Archive this specific advert; preserve15–18k/month employment salary and all earlier requisition/requirements history. This is not employer-wide closure or proof the alternative is closed.",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-22",
+              "evidenceStatus": "Normal exact Indeed dd5d86affe937da3 advertises full-time Trainee UI/UX Designer, Ahmedabad, fresher/0–1 year, INR15,000–18,000 per month salary and a visible application route. Bachelor degree preferred, with 2025/26 pass-out preference. Design tools, wireframes/prototypes, basic research and developer collaboration are requested. Original publication is not shown. Separate older Indeed IDs45ad3491be217187 and eaa533209a303dc0 remain archived; their closure is not transferred to this new advert."
+            }
+          ]
         }
       ],
-      "openingStatus": "New distinct Indeed trainee advert is readable with Apply with Indeed. The two older tracked trainee/intern advert IDs remain expired; current student employment and cohort need confirmation.",
+      "openingStatus": "Normal exact primary Indeed29168595803b161c explicitly This job has expired on Indeed. Renewed-intake search finds an indexed employer trainee title but the native extracted inventory has empty role headings; retained alternative7aad1192a3a50838 is401. Neither establishes current accepting renewal. Archive this specific advert; preserve15–18k/month employment salary and all earlier requisition/requirements history. This is not employer-wide closure or proof the alternative is closed.",
       "openingStatusHistory": [
         {
           "checkedAt": "2026-11-12",
@@ -1398,6 +1410,13 @@
             "openingStatus": "Both tracked Indeed adverts are expired: permanent trainee45ad3491be217187 and separate UI/UX internship eaa533209a303dc0. No renewed eligible cohort verified; not employer-wide closure.",
             "payNote": "Expired internship eaa533209a303dc0 historically stated INR11,283.96–48,560.89/month; retained role records preserve source/range caveats. No current internship offer or renewed paid cohort verified."
           }
+        }
+      ],
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://in.indeed.com/viewjob?jk=29168595803b161c",
+          "note": "Normal exact primary Indeed29168595803b161c explicitly This job has expired on Indeed. Renewed-intake search finds an indexed employer trainee title but the native extracted inventory has empty role headings; retained alternative7aad1192a3a50838 is401. Neither establishes current accepting renewal. Archive this specific advert; preserve15–18k/month employment salary and all earlier requisition/requirements history. This is not employer-wide closure or proof the alternative is closed."
         }
       ]
     },
@@ -1774,7 +1793,7 @@
         "Interaction Designer"
       ],
       "likelyRolesEvidence": "Inferred role families from the company product area; these are watch targets, not advertised vacancies or promises of internships.",
-      "openingStatus": "Design-team evidence found; no matching internship or junior vacancy verified",
+      "openingStatus": "Exact employer Product Design Intern is readable; salary, duration and eligibility held. Retained lead-design history remains separate.",
       "roles": [
         {
           "title": "Lead Product Designer",
@@ -1788,6 +1807,41 @@
           "pay": null,
           "payVerified": false,
           "id": "phonepe-97f9d673f9"
+        },
+        {
+          "id": "careers-phonepe-product-design-intern-8812",
+          "title": "Product Design Intern",
+          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern",
+          "seniority": "Internship; cohort and paid terms held",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Readable exact employer SmartRecruiters1000000000008812 Product Design Intern, Design department, matching employer LinkedIn4501639883 Bengaluru body. Merchant/consumer payments, cross-platform components, edge cases, research/testing, prototyping, handoff and senior-design mentorship. Portfolio and Figma components/auto-layout/prototyping plus AI-assisted workflows; no mandatory professional years stated. Stipend, duration, current-student/cohort eligibility, joining, attendance and paid/no-fee terms unstated. Employer careers inventory extraction is a Loading shell; native role is the vacancy evidence. No pay inferred from company reputation or senior roles.",
+          "requirements": [
+            {
+              "id": "careers-phonepe-product-design-intern-8812-1",
+              "text": "Portfolio demonstrating UX/UI problem solving, structured thinking, user flows, hierarchy and interaction details.",
+              "sourceUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern"
+            },
+            {
+              "id": "careers-phonepe-product-design-intern-8812-2",
+              "text": "Figma components, auto-layout and interactive prototyping; AI-assisted design/prototyping familiarity.",
+              "sourceUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern"
+            },
+            {
+              "id": "careers-phonepe-product-design-intern-8812-3",
+              "text": "Research/benchmarking and usability testing under senior guidance; consumer/merchant flows, edge states and Android/iOS/web consistency.",
+              "sourceUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern"
+            },
+            {
+              "id": "careers-phonepe-product-design-intern-8812-4",
+              "text": "Collaborate with designers, PMs and engineers; document specs/handoff and participate in critique.",
+              "sourceUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern"
+            },
+            {
+              "id": "careers-phonepe-product-design-intern-8812-5",
+              "text": "Stipend, duration, student cohort, attendance and joining unstated; confirm Bengaluru and at leastINR15,000/month with no fees.",
+              "sourceUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern"
+            }
+          ]
         }
       ],
       "contact": {
@@ -1816,6 +1870,12 @@
           "label": "11November established-employer visibility",
           "checkedAt": "2026-11-11",
           "evidenceStatus": "Recognised payments-product employer with official careers and retained design-team evidence. A lead-designer role is not an internship; do not infer an early-career vacancy."
+        },
+        {
+          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern",
+          "label": "21 December public research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Readable exact employer SmartRecruiters1000000000008812 Product Design Intern, Design department, matching employer LinkedIn4501639883 Bengaluru body. Merchant/consumer payments, cross-platform components, edge cases, research/testing, prototyping, handoff and senior-design mentorship. Portfolio and Figma components/auto-layout/prototyping plus AI-assisted workflows; no mandatory professional years stated. Stipend, duration, current-student/cohort eligibility, joining, attendance and paid/no-fee terms unstated. Employer careers inventory extraction is a Loading shell; native role is the vacancy evidence. No pay inferred from company reputation or senior roles."
         }
       ],
       "checkedAt": "2026-10-24",
@@ -1823,7 +1883,7 @@
       "tier": "Dream",
       "focus": "Consumer payments and financial services",
       "rationale": "Product team working in consumer payments and financial services. Watch published internship and early-career roles; current evidence is recorded below.",
-      "researchedAt": "2026-10-24",
+      "researchedAt": "2026-12-21",
       "personalFitStatus": "Unassessed; no resume or portfolio reviewed.",
       "employerProfile": {
         "status": "established",
@@ -1854,7 +1914,14 @@
         ],
         "limits": "No representative employee-review sample or workplace investigation completed. Team/manager experience may differ.",
         "nextAction": "Confirm reporting manager,design mentorship,written pay,hours,leave and grievance process. Speak to recent interns from the same team."
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812-product-design-intern",
+          "note": "Readable exact employer SmartRecruiters1000000000008812 Product Design Intern, Design department, matching employer LinkedIn4501639883 Bengaluru body. Merchant/consumer payments, cross-platform components, edge cases, research/testing, prototyping, handoff and senior-design mentorship. Portfolio and Figma components/auto-layout/prototyping plus AI-assisted workflows; no mandatory professional years stated. Stipend, duration, current-student/cohort eligibility, joining, attendance and paid/no-fee terms unstated. Employer careers inventory extraction is a Loading shell; native role is the vacancy evidence. No pay inferred from company reputation or senior roles."
+        }
+      ]
     },
     {
       "id": "groww",
@@ -18376,7 +18443,7 @@
       "rationale": "Remote fresher platform advert is relevant; current employer hiring, salary and student eligibility unconfirmed. Older experienced roles are separate.",
       "careersUrl": "https://himalayas.app/companies/proof-of-skill/jobs/ux-ui-designer-fresher",
       "locationNote": "Remote; India only",
-      "openingStatus": "Permanent fresher alternative with undisclosed salary; current hiring and student eligibility unconfirmed. Confirm current fresher intake, salary in original units, full-time employment eligibility for a current student and joining window. Ask for an employer-direct requisition; review any assessment terms before proceeding.",
+      "openingStatus": "21December exact employer-branded Zoho212925000000441100 body matches retained fresher UX/UI skills and responsibilities, Full time/Remote. Raw Salary field1200000 has no established currency or period; do not call it12LPA or monthly stipend. Opened07/02/2026 raw ambiguous format, older listing, not renewed original date. Current Himalayas rendered check restricted; earlier India-only evidence/history retained. Student employment, India residence, receiving intake and salary units need confirmation. Official proofofskill.org corroborates product identity, not this vacancy or numerical compensation.",
       "payNote": "Current numerical stipend/salary undisclosed or unverified; confirm employer terms.",
       "payConfidence": "Limited",
       "likelyRoles": [
@@ -18385,7 +18452,7 @@
         "Interaction Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
-      "researchedAt": "2026-11-21",
+      "researchedAt": "2026-12-21",
       "sources": [
         {
           "url": "https://himalayas.app/companies/proof-of-skill/jobs/ux-ui-designer-fresher",
@@ -18422,6 +18489,12 @@
           "label": "21 November public research",
           "checkedAt": "2026-11-21",
           "evidenceStatus": "Normal exact Himalayas fresher detail now displays Posted on2July2026 instead of the30October2026 label recorded earlier. Platform apply-before29December2026 remains. Preserve both observations; neither is independently established employer publication or renewed intake. Salary still undisclosed, India-only remote/full-time junior alternative, not internship."
+        },
+        {
+          "url": "https://proofofskill.zohorecruit.in/jobs/careers/212925000000441100/UX-UI-Designer-Fresher?source=CareerSite",
+          "label": "21 December public research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "21December exact employer-branded Zoho212925000000441100 body matches retained fresher UX/UI skills and responsibilities, Full time/Remote. Raw Salary field1200000 has no established currency or period; do not call it12LPA or monthly stipend. Opened07/02/2026 raw ambiguous format, older listing, not renewed original date. Current Himalayas rendered check restricted; earlier India-only evidence/history retained. Student employment, India residence, receiving intake and salary units need confirmation. Official proofofskill.org corroborates product identity, not this vacancy or numerical compensation."
         }
       ],
       "roles": [
@@ -18448,8 +18521,14 @@
               "sourceUrl": "https://himalayas.app/companies/proof-of-skill/jobs/ux-ui-designer-fresher"
             }
           ],
-          "evidenceStatus": "Fresh normal Himalayas exact detail labels full-time, entry-level and India-only remote, posted30October2026 with platform apply-before29December2026. Salary is undisclosed. proofofskill.org corroborates the product company, not this hiring intake. A different older Antler designer advert45365102 is closed,1–3years and Bengaluru office; another older advert says4–6years. Those are separate role evidence and do not corroborate this fresher vacancy or transfer their experience/location requirements.",
-          "checkedAt": "2026-11-06"
+          "evidenceStatus": "21December exact employer-branded Zoho212925000000441100 body matches retained fresher UX/UI skills and responsibilities, Full time/Remote. Raw Salary field1200000 has no established currency or period; do not call it12LPA or monthly stipend. Opened07/02/2026 raw ambiguous format, older listing, not renewed original date. Current Himalayas rendered check restricted; earlier India-only evidence/history retained. Student employment, India residence, receiving intake and salary units need confirmation. Official proofofskill.org corroborates product identity, not this vacancy or numerical compensation.",
+          "checkedAt": "2026-12-21",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-06",
+              "evidenceStatus": "Fresh normal Himalayas exact detail labels full-time, entry-level and India-only remote, posted30October2026 with platform apply-before29December2026. Salary is undisclosed. proofofskill.org corroborates the product company, not this hiring intake. A different older Antler designer advert45365102 is closed,1–3years and Bengaluru office; another older advert says4–6years. Those are separate role evidence and do not corroborate this fresher vacancy or transfer their experience/location requirements."
+            }
+          ]
         }
       ],
       "contact": {
@@ -18459,7 +18538,14 @@
       },
       "website": "https://proofofskill.org/",
       "currentOpeningVerified": false,
-      "evidenceConfidence": "Role detail readable where stated; intake, location, pay and eligibility caveats remain explicit. Tiers are preference suggestions, not hiring probabilities."
+      "evidenceConfidence": "Role detail readable where stated; intake, location, pay and eligibility caveats remain explicit. Tiers are preference suggestions, not hiring probabilities.",
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://proofofskill.zohorecruit.in/jobs/careers/212925000000441100/UX-UI-Designer-Fresher?source=CareerSite",
+          "note": "21December exact employer-branded Zoho212925000000441100 body matches retained fresher UX/UI skills and responsibilities, Full time/Remote. Raw Salary field1200000 has no established currency or period; do not call it12LPA or monthly stipend. Opened07/02/2026 raw ambiguous format, older listing, not renewed original date. Current Himalayas rendered check restricted; earlier India-only evidence/history retained. Student employment, India residence, receiving intake and salary units need confirmation. Official proofofskill.org corroborates product identity, not this vacancy or numerical compensation."
+        }
+      ]
     },
     {
       "id": "99px",
@@ -19596,7 +19682,7 @@
       "rationale": "Closed programme evidence only;monitor future paid relevant intakes if confirmed. Current role is not recommended;qualitativePossible tier.",
       "careersUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1793035229",
       "locationNote": "Historical remote;current eligible intake unverified",
-      "openingStatus": "Fresh exact Internshala explicitly applications closed/applyby2026-11-02;two-month part-time remote programme,joiningwindow26October–30November2026. FixedINR5,000–15,000/month plusconditionalINR2,000–5,000/month incentives. Combined headline is not guaranteed fixed pay. Other indexedmirrors show different amounts/deadlines andUTernexact404;no renewed eligible intake verified. No inference that all programmes charge fees.",
+      "openingStatus": "New exact accepting Internshala1797524546 body: remote India, two months, part-time, students from all college years/freshers, start17December–21January, apply-by16January2027. FixedINR15,000–20,000/month plus conditional3,000–5,000 incentives;18–25k headline is not guaranteed fixed pay. Company profile classifies Education/Teaching/Training and links opalcode.in; official site describes mentor-guided project learning/certification. Fee-free status, actual work/employment status and payment conditions not established; hold. Separate old closed1793035229 retains its lower-pay history and is not reopened.",
       "currentOpeningVerified": false,
       "payNote": "Fresh exact Internshala explicitly applications closed/applyby2026-11-02;two-month part-time remote programme,joiningwindow26October–30November2026. FixedINR5,000–15,000/month plusconditionalINR2,000–5,000/month incentives. Combined headline is not guaranteed fixed pay. Other indexedmirrors show different amounts/deadlines andUTernexact404;no renewed eligible intake verified. No inference that all programmes charge fees.",
       "payConfidence": "Limited; inspect exact role evidence",
@@ -19605,13 +19691,25 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional active openings.",
-      "researchedAt": "2026-11-08",
+      "researchedAt": "2026-12-21",
       "sources": [
         {
           "url": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1793035229",
           "label": "Closed exact platform evidence",
           "checkedAt": "2026-11-08",
           "evidenceStatus": "Fresh exact Internshala explicitly applications closed/applyby2026-11-02;two-month part-time remote programme,joiningwindow26October–30November2026. FixedINR5,000–15,000/month plusconditionalINR2,000–5,000/month incentives. Combined headline is not guaranteed fixed pay. Other indexedmirrors show different amounts/deadlines andUTernexact404;no renewed eligible intake verified. No inference that all programmes charge fees."
+        },
+        {
+          "url": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546",
+          "label": "21 December public research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "New exact accepting Internshala1797524546 body: remote India, two months, part-time, students from all college years/freshers, start17December–21January, apply-by16January2027. FixedINR15,000–20,000/month plus conditional3,000–5,000 incentives;18–25k headline is not guaranteed fixed pay. Company profile classifies Education/Teaching/Training and links opalcode.in; official site describes mentor-guided project learning/certification. Fee-free status, actual work/employment status and payment conditions not established; hold. Separate old closed1793035229 retains its lower-pay history and is not reopened."
+        },
+        {
+          "url": "https://opalcode.in/",
+          "label": "21 December public research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Published website from Internshala profile describes project-based learning, mentors and certification; does not establish no fees or stipend-payment terms. General internship contact is not a recruitment offer."
         }
       ],
       "roles": [
@@ -19646,13 +19744,60 @@
             "confidence": "Exact closed advert;historical fixed component",
             "note": "Conditional incentives2000–5000/month additional,not guaranteed. Not a current offer."
           }
+        },
+        {
+          "id": "internshala-opalcode-uiux-1797524546",
+          "title": "UI/UX Design — two-month part-time programme",
+          "url": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546",
+          "seniority": "Conditional learning programme / internship; fee/payment terms held",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "New exact accepting Internshala1797524546 body: remote India, two months, part-time, students from all college years/freshers, start17December–21January, apply-by16January2027. FixedINR15,000–20,000/month plus conditional3,000–5,000 incentives;18–25k headline is not guaranteed fixed pay. Company profile classifies Education/Teaching/Training and links opalcode.in; official site describes mentor-guided project learning/certification. Fee-free status, actual work/employment status and payment conditions not established; hold. Separate old closed1793035229 retains its lower-pay history and is not reopened.",
+          "requirements": [
+            {
+              "id": "internshala-opalcode-uiux-1797524546-1",
+              "text": "Remote, two months, part-time; start17December2026–21January2027; apply-by16January2027, cutoff time unknown.",
+              "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546"
+            },
+            {
+              "id": "internshala-opalcode-uiux-1797524546-2",
+              "text": "Current students from all college years, fresh graduates and career starters accepted; prior UI/UX experience helpful, not mandatory.",
+              "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546"
+            },
+            {
+              "id": "internshala-opalcode-uiux-1797524546-3",
+              "text": "Wireframes, user flows, prototypes, responsive interfaces, basic research and mentor-guided project reviews.",
+              "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546"
+            },
+            {
+              "id": "internshala-opalcode-uiux-1797524546-4",
+              "text": "Advertised fixedINR15–20k/month, conditional incentives3–5k separately; never treat18–25k headline as guaranteed fixed pay.",
+              "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546"
+            },
+            {
+              "id": "internshala-opalcode-uiux-1797524546-5",
+              "text": "Confirm no enrolment/certification fees, stipend-payment conditions, actual work status, hours and eligibility before enrolment.",
+              "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546"
+            }
+          ]
         }
       ],
       "contact": {
         "url": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1793035229",
         "kind": "Historical closed platform advert;no current official recruitment contact established",
         "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1793035229"
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-opalcode1797524546",
+          "note": "New exact accepting Internshala1797524546 body: remote India, two months, part-time, students from all college years/freshers, start17December–21January, apply-by16January2027. FixedINR15,000–20,000/month plus conditional3,000–5,000 incentives;18–25k headline is not guaranteed fixed pay. Company profile classifies Education/Teaching/Training and links opalcode.in; official site describes mentor-guided project learning/certification. Fee-free status, actual work/employment status and payment conditions not established; hold. Separate old closed1793035229 retains its lower-pay history and is not reopened."
+        },
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://opalcode.in/",
+          "note": "Published website from Internshala profile describes project-based learning, mentors and certification; does not establish no fees or stipend-payment terms. General internship contact is not a recruitment offer."
+        }
+      ]
     },
     {
       "id": "felicity-games",
@@ -25222,7 +25367,7 @@
       "rationale": "Workable editable preference for product flows, dashboards and direct founder collaboration. Product claims and marketplace sellers are not independently certified; published listing is not a workplace or hiring guarantee.",
       "careersUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-scoutsubs1795094502",
       "locationNote": "Remote India; three-month full-time role",
-      "openingStatus": "Exact employer-posted paid remote internship; current student joining and written terms to confirm",
+      "openingStatus": "21December exact original-platform advert explicitly Applications are closed and APPLY BY19December2026. Renewed-intake query finds same intake and a matching closed mirror, no independently renewed eligible cohort. Archive only this advert, not employer-wide closure or private application outcome. Prior12–15k/month and requirements retained.",
       "currentOpeningVerified": true,
       "payNote": "Exact Internshala role advertises INR12,000–15,000/month in body and MONTH schema; verified listing units, not a received offer.",
       "payConfidence": "Moderate for advertised range/unit; current written employer agreement unconfirmed",
@@ -25231,7 +25376,7 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future families, not additional vacancies.",
-      "researchedAt": "2026-11-20",
+      "researchedAt": "2026-12-21",
       "sources": [
         {
           "url": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-scoutsubs1795094502",
@@ -25244,6 +25389,12 @@
           "label": "20 November public research",
           "checkedAt": "2026-11-20",
           "evidenceStatus": "Normal employer-linked website corroborates business/product identity only; no independent workplace, stipend-payment or hiring-outcome claim."
+        },
+        {
+          "url": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-scoutsubs1795094502",
+          "label": "21 December public research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "21December exact original-platform advert explicitly Applications are closed and APPLY BY19December2026. Renewed-intake query finds same intake and a matching closed mirror, no independently renewed eligible cohort. Archive only this advert, not employer-wide closure or private application outcome. Prior12–15k/month and requirements retained."
         }
       ],
       "roles": [
@@ -25286,8 +25437,14 @@
               "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-scoutsubs1795094502"
             }
           ],
-          "checkedAt": "2026-11-20",
-          "evidenceStatus": "Normal exact employer-posted Internshala1795094502 is readable with Apply now, remote India/TELECOMMUTE, three months, INR12,000–15,000/MONTH in body and schema. Start18November–23December2026, applyby19December. Platform date19November, not independently verified employer-original publication. One opening. Founder collaboration on subscription-discovery/comparison website and dashboards; academic/personal/freelance portfolio accepted. Listed employer website scoutsubs.com corroborates marketplace/product identity only; seller/price/verification marketing is not independently verified or a workplace endorsement. Written fixed pay, current joining and supervision remain to confirm."
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "21December exact original-platform advert explicitly Applications are closed and APPLY BY19December2026. Renewed-intake query finds same intake and a matching closed mirror, no independently renewed eligible cohort. Archive only this advert, not employer-wide closure or private application outcome. Prior12–15k/month and requirements retained.",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-20",
+              "evidenceStatus": "Normal exact employer-posted Internshala1795094502 is readable with Apply now, remote India/TELECOMMUTE, three months, INR12,000–15,000/MONTH in body and schema. Start18November–23December2026, applyby19December. Platform date19November, not independently verified employer-original publication. One opening. Founder collaboration on subscription-discovery/comparison website and dashboards; academic/personal/freelance portfolio accepted. Listed employer website scoutsubs.com corroborates marketplace/product identity only; seller/price/verification marketing is not independently verified or a workplace endorsement. Written fixed pay, current joining and supervision remain to confirm."
+            }
+          ]
         }
       ],
       "contact": {
@@ -25295,7 +25452,14 @@
         "kind": "Exact employer-posted application route; not submitted",
         "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-scoutsubs1795094502"
       },
-      "website": "https://scoutsubs.com"
+      "website": "https://scoutsubs.com",
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-scoutsubs1795094502",
+          "note": "21December exact original-platform advert explicitly Applications are closed and APPLY BY19December2026. Renewed-intake query finds same intake and a matching closed mirror, no independently renewed eligible cohort. Archive only this advert, not employer-wide closure or private application outcome. Prior12–15k/month and requirements retained."
+        }
+      ]
     },
     {
       "id": "pollhall",
@@ -25310,7 +25474,7 @@
       "rationale": "Workable editable product/interaction preference. Limited independent employer evidence;published process is not a workplace-quality or hiring-probability certification.",
       "careersUrl": "https://pollhall.com/careers",
       "locationNote": "Remote India; employer also accepts worldwide contract arrangements",
-      "openingStatus": "Public original lists an internship; current joining,student terms and written compensation need confirmation",
+      "openingStatus": "Exact employer UX intern URL now redirects/renders Careers/general Open application, for future roles. Current careers inventory lists engineering/growth/partnerships and no specific UI/UX internship. This confirms the previously advertised specific role was removed/replaced by general expressions of interest, not a current design vacancy. Archive this role as no longer advertised; do not claim PollHall stopped all hiring. General no-fee intake is not renewed UX-intern intake.",
       "currentOpeningVerified": false,
       "payNote": "Numeric stipend undisclosed; confirm written paid/no-fee terms and applicable floor before applying.",
       "payConfidence": "Limited employer-self-reported listing evidence; not independently confirmed payment",
@@ -25319,13 +25483,19 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families,not additional vacancies.",
-      "researchedAt": "2026-11-20",
+      "researchedAt": "2026-12-21",
       "sources": [
         {
           "url": "https://pollhall.com/careers/ui-ux-design-intern",
           "label": "20 November discovery follow-up",
           "checkedAt": "2026-11-20",
           "evidenceStatus": "Normal exact employer role redirects from /design-intern to /ui-ux-design-intern. It advertises paid internship,remote worldwide including India,3–6months,students or graduates within12months,Figma basics and college portfolio accepted. Scope mixes small product screens,user tests,icons,share cards and social graphics. Employer says no fees,pay shared on first call before tasks,and tasks at most2hours or paid if longer; these are employer claims,not independently verified practice. Footer identifies Cano Solutions Private Limited. Current stipend amount,joining and supervision unconfirmed;original date unavailable."
+        },
+        {
+          "url": "https://pollhall.com/careers/ui-ux-design-intern",
+          "label": "21December specific-advert status",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact employer UX intern URL now redirects/renders Careers/general Open application, for future roles. Current careers inventory lists engineering/growth/partnerships and no specific UI/UX internship. This confirms the previously advertised specific role was removed/replaced by general expressions of interest, not a current design vacancy. Archive this role as no longer advertised; do not claim PollHall stopped all hiring. General no-fee intake is not renewed UX-intern intake."
         }
       ],
       "roles": [
@@ -25358,8 +25528,14 @@
               "sourceUrl": "https://pollhall.com/careers/ui-ux-design-intern"
             }
           ],
-          "checkedAt": "2026-11-20",
-          "evidenceStatus": "Normal exact employer role redirects from /design-intern to /ui-ux-design-intern. It advertises paid internship,remote worldwide including India,3–6months,students or graduates within12months,Figma basics and college portfolio accepted. Scope mixes small product screens,user tests,icons,share cards and social graphics. Employer says no fees,pay shared on first call before tasks,and tasks at most2hours or paid if longer; these are employer claims,not independently verified practice. Footer identifies Cano Solutions Private Limited. Current stipend amount,joining and supervision unconfirmed;original date unavailable."
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact employer UX intern URL now redirects/renders Careers/general Open application, for future roles. Current careers inventory lists engineering/growth/partnerships and no specific UI/UX internship. This confirms the previously advertised specific role was removed/replaced by general expressions of interest, not a current design vacancy. Archive this role as no longer advertised; do not claim PollHall stopped all hiring. General no-fee intake is not renewed UX-intern intake.",
+          "evidenceHistory": [
+            {
+              "checkedAt": "2026-11-20",
+              "evidenceStatus": "Normal exact employer role redirects from /design-intern to /ui-ux-design-intern. It advertises paid internship,remote worldwide including India,3–6months,students or graduates within12months,Figma basics and college portfolio accepted. Scope mixes small product screens,user tests,icons,share cards and social graphics. Employer says no fees,pay shared on first call before tasks,and tasks at most2hours or paid if longer; these are employer claims,not independently verified practice. Footer identifies Cano Solutions Private Limited. Current stipend amount,joining and supervision unconfirmed;original date unavailable."
+            }
+          ]
         }
       ],
       "contact": {
@@ -25367,7 +25543,14 @@
         "kind": "Published recruitment application route; not submitted",
         "sourceUrl": "https://pollhall.com/careers/ui-ux-design-intern"
       },
-      "website": "https://pollhall.com/"
+      "website": "https://pollhall.com/",
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://pollhall.com/careers/ui-ux-design-intern",
+          "note": "Exact employer UX intern URL now redirects/renders Careers/general Open application, for future roles. Current careers inventory lists engineering/growth/partnerships and no specific UI/UX internship. This confirms the previously advertised specific role was removed/replaced by general expressions of interest, not a current design vacancy. Archive this role as no longer advertised; do not claim PollHall stopped all hiring. General no-fee intake is not renewed UX-intern intake."
+        }
+      ]
     },
     {
       "id": "tradetrust",
@@ -29566,13 +29749,19 @@
         "Product Designer"
       ],
       "likelyRolesEvidence": "Inferred future role families, not additional advertised vacancies.",
-      "researchedAt": "2026-11-30",
+      "researchedAt": "2026-12-21",
       "sources": [
         {
           "url": "https://www.appuplabs.com/careers/uiux-designer",
           "label": "30 November public employer research",
           "checkedAt": "2026-11-30",
           "evidenceStatus": "Normal exact AppUp Labs advert explicitly seeks a Junior UI/UX Designer for full-time remote India work, reporting to a lead designer/founder. Must-haves include a mobile portfolio, Figma, prior design-system work, iOS HIG/Material Design, communication and independent delivery. No numerical years requirement or salary is stated. Employer lists a one-time INR 15k workspace allowance and INR 20k/year learning budget: neither is salary or stipend. Exact published application route returns a Loading shell in normal/index extraction; the detail remains readable. Student employment, joining, core hours and application functionality need confirmation. Team size/culture/benefits are employer claims, not workplace verification."
+        },
+        {
+          "url": "https://www.appuplabs.com/careers/uiux-designer",
+          "label": "21 December public research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "21December exact native detail returned404 in rendered read; current accepting intake remains unresolved, not an automatic employer-closure claim. Retain pay/requirement/source history and verify route/inventory before recommending."
         }
       ],
       "roles": [
@@ -29617,7 +29806,14 @@
         "url": "https://www.appuplabs.com/careers",
         "kind": "Published careers/role route; no message or submission",
         "sourceUrl": "https://www.appuplabs.com/careers"
-      }
+      },
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://www.appuplabs.com/careers/uiux-designer",
+          "note": "21December exact native detail returned404 in rendered read; current accepting intake remains unresolved, not an automatic employer-closure claim. Retain pay/requirement/source history and verify route/inventory before recommending."
+        }
+      ]
     },
     {
       "id": "rentit-technologies",
@@ -35534,17 +35730,677 @@
         "kind": "Published careers/role route; no submission or message",
         "sourceUrl": "https://www.uitouxsolutions.com/careers/career-details/F03"
       }
+    },
+    {
+      "id": "rashail-infotech",
+      "name": "Rashail Infotech",
+      "company": "Rashail Infotech",
+      "companyType": "Technology services team",
+      "sector": "Web/mobile software, UI/UX and product interfaces",
+      "focus": "Web/mobile software, UI/UX and product interfaces",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible: explicit native fresher UX role, with salary, remote residence, student employment and experience-credit questions unresolved.",
+      "careersUrl": "https://rashailinfotech.co.in/careers",
+      "locationNote": "Advertised remote option; Indore office outside usual geography",
+      "openingStatus": "Exact employer role body and careers inventory: full-time UI/UX Designer,0–1years/Freshers, Indore MP (On-site/Remote). Body also asks proven UI/UX experience without a minimum, so confirm project/internship credit rather than inventing professional years. Figma/XD/Sketch/Photoshop/Illustrator alternatives, portfolio/process, user flows, prototypes, reusable components, user research/testing and developer collaboration; HTML/CSS/JS a plus. Numerical salary, current-student employment, joining and permitted remote residence unstated. Indore office is outside usual geography; hold specifically on the advertised remote option, not an expanded office-location exception. Indexed Naukri141226504663 is corroborative discovery, not verified original Naukri access.",
+      "currentOpeningVerified": false,
+      "payNote": "Numerical employment salary undisclosed.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Exact employer role body and careers inventory: full-time UI/UX Designer,0–1years/Freshers, Indore MP (On-site/Remote). Body also asks proven UI/UX experience without a minimum, so confirm project/internship credit rather than inventing professional years. Figma/XD/Sketch/Photoshop/Illustrator alternatives, portfolio/process, user flows, prototypes, reusable components, user research/testing and developer collaboration; HTML/CSS/JS a plus. Numerical salary, current-student employment, joining and permitted remote residence unstated. Indore office is outside usual geography; hold specifically on the advertised remote option, not an expanded office-location exception. Indexed Naukri141226504663 is corroborative discovery, not verified original Naukri access.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "careers-rashail-uiux-designer",
+          "title": "UI/UX Designer — Fresher / 0–1 year",
+          "url": "https://rashailinfotech.co.in/careers/ui-ux-designer",
+          "seniority": "Junior employment; experience credit and remote residence held",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact employer role body and careers inventory: full-time UI/UX Designer,0–1years/Freshers, Indore MP (On-site/Remote). Body also asks proven UI/UX experience without a minimum, so confirm project/internship credit rather than inventing professional years. Figma/XD/Sketch/Photoshop/Illustrator alternatives, portfolio/process, user flows, prototypes, reusable components, user research/testing and developer collaboration; HTML/CSS/JS a plus. Numerical salary, current-student employment, joining and permitted remote residence unstated. Indore office is outside usual geography; hold specifically on the advertised remote option, not an expanded office-location exception. Indexed Naukri141226504663 is corroborative discovery, not verified original Naukri access.",
+          "requirements": [
+            {
+              "id": "careers-rashail-uiux-designer-1",
+              "text": "0–1year/Freshers header, but proven-experience wording requires confirmation of academic/internship credit.",
+              "sourceUrl": "https://rashailinfotech.co.in/careers/ui-ux-designer"
+            },
+            {
+              "id": "careers-rashail-uiux-designer-2",
+              "text": "Employer lists Indore MP (On-site/Remote); confirm India residence and any attendance requirement before treating remote as eligible.",
+              "sourceUrl": "https://rashailinfotech.co.in/careers/ui-ux-designer"
+            },
+            {
+              "id": "careers-rashail-uiux-designer-3",
+              "text": "Portfolio demonstrating design process; flows, wireframes, prototypes, high-fidelity interfaces and reusable components.",
+              "sourceUrl": "https://rashailinfotech.co.in/careers/ui-ux-designer"
+            },
+            {
+              "id": "careers-rashail-uiux-designer-4",
+              "text": "Figma/AdobeXD/Sketch/Photoshop/Illustrator alternatives, interaction principles, research/testing and collaboration; HTML/CSS/JS optional.",
+              "sourceUrl": "https://rashailinfotech.co.in/careers/ui-ux-designer"
+            },
+            {
+              "id": "careers-rashail-uiux-designer-5",
+              "text": "Full-time salary, current-student employment and joining unstated.",
+              "sourceUrl": "https://rashailinfotech.co.in/careers/ui-ux-designer"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://rashailinfotech.co.in/careers/ui-ux-designer",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact employer role body and careers inventory: full-time UI/UX Designer,0–1years/Freshers, Indore MP (On-site/Remote). Body also asks proven UI/UX experience without a minimum, so confirm project/internship credit rather than inventing professional years. Figma/XD/Sketch/Photoshop/Illustrator alternatives, portfolio/process, user flows, prototypes, reusable components, user research/testing and developer collaboration; HTML/CSS/JS a plus. Numerical salary, current-student employment, joining and permitted remote residence unstated. Indore office is outside usual geography; hold specifically on the advertised remote option, not an expanded office-location exception. Indexed Naukri141226504663 is corroborative discovery, not verified original Naukri access."
+        }
+      ],
+      "contact": {
+        "url": "https://rashailinfotech.co.in/careers",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://rashailinfotech.co.in/careers"
+      },
+      "categoryRationale": "Possible: explicit native fresher UX role, with salary, remote residence, student employment and experience-credit questions unresolved."
+    },
+    {
+      "id": "health-vectors",
+      "name": "Health Vectors",
+      "company": "Health Vectors",
+      "companyType": "Product company",
+      "sector": "Personal health analytics, reports and dashboards",
+      "focus": "Personal health analytics, reports and dashboards",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible: health-data product design exposure, with substantial graphic work, sole-designer responsibility, unknown salary and residence/student constraints.",
+      "careersUrl": "https://www.healthvectors.ai/careers/",
+      "locationNote": "Bengaluru office; residence/relocation policy to clarify",
+      "openingStatus": "Complete current employer Wellfound advert, Bengaluru office: freshers explicitly welcome with qualifying portfolio; intro says strict0–2years while must-haves says0–3. Sole designer, no senior designer guidance, roughly equal product and graphic/marketing work. Portfolio must show product/UI flows, graphic/branding work and process; Figma, Illustrator and Photoshop working skill. Internship/freelance shipped work preferred, not mandatory. Salary undisclosed, relocation-not-allowed policy and current-student terms need confirmation. Official careers currently exposes Inside Sales only; omission is not proof this advert closed. Reposted one month ago is board wording, not original publication or renewed intake.",
+      "currentOpeningVerified": false,
+      "payNote": "Salary undisclosed; no brand-based estimate.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Complete current employer Wellfound advert, Bengaluru office: freshers explicitly welcome with qualifying portfolio; intro says strict0–2years while must-haves says0–3. Sole designer, no senior designer guidance, roughly equal product and graphic/marketing work. Portfolio must show product/UI flows, graphic/branding work and process; Figma, Illustrator and Photoshop working skill. Internship/freelance shipped work preferred, not mandatory. Salary undisclosed, relocation-not-allowed policy and current-student terms need confirmation. Official careers currently exposes Inside Sales only; omission is not proof this advert closed. Reposted one month ago is board wording, not original publication or renewed intake.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "wellfound-health-vectors-uiux-4174547",
+          "title": "UI/UX & Graphic Designer",
+          "url": "https://wellfound.com/jobs/4174547-ui-ux-designer",
+          "seniority": "Fresher-friendly employment; sole-designer scope and residence held",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Complete current employer Wellfound advert, Bengaluru office: freshers explicitly welcome with qualifying portfolio; intro says strict0–2years while must-haves says0–3. Sole designer, no senior designer guidance, roughly equal product and graphic/marketing work. Portfolio must show product/UI flows, graphic/branding work and process; Figma, Illustrator and Photoshop working skill. Internship/freelance shipped work preferred, not mandatory. Salary undisclosed, relocation-not-allowed policy and current-student terms need confirmation. Official careers currently exposes Inside Sales only; omission is not proof this advert closed. Reposted one month ago is board wording, not original publication or renewed intake.",
+          "requirements": [
+            {
+              "id": "wellfound-health-vectors-uiux-4174547-1",
+              "text": "Freshers accepted if portfolio qualifies; retain0–2intro and0–3must-have wording.",
+              "sourceUrl": "https://wellfound.com/jobs/4174547-ui-ux-designer"
+            },
+            {
+              "id": "wellfound-health-vectors-uiux-4174547-2",
+              "text": "Bengaluru office, relocation-not-allowed policy; confirm local-residence requirement, student employment and joining.",
+              "sourceUrl": "https://wellfound.com/jobs/4174547-ui-ux-designer"
+            },
+            {
+              "id": "wellfound-health-vectors-uiux-4174547-3",
+              "text": "Only designer, no senior designer guidance; roughly equal product interfaces and graphic/marketing output.",
+              "sourceUrl": "https://wellfound.com/jobs/4174547-ui-ux-designer"
+            },
+            {
+              "id": "wellfound-health-vectors-uiux-4174547-4",
+              "text": "Portfolio must include product/UI flows, graphic/marketing work, iterations and reasoning.",
+              "sourceUrl": "https://wellfound.com/jobs/4174547-ui-ux-designer"
+            },
+            {
+              "id": "wellfound-health-vectors-uiux-4174547-5",
+              "text": "Working skill in Figma, Adobe Illustrator and Photoshop; relevant degree/diploma/formal certification or established design background; short online courses alone insufficient.",
+              "sourceUrl": "https://wellfound.com/jobs/4174547-ui-ux-designer"
+            },
+            {
+              "id": "wellfound-health-vectors-uiux-4174547-6",
+              "text": "Salary undisclosed; internship/freelance work used by real users is preferred, not an assumed applicant achievement.",
+              "sourceUrl": "https://wellfound.com/jobs/4174547-ui-ux-designer"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://wellfound.com/jobs/4174547-ui-ux-designer",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Complete current employer Wellfound advert, Bengaluru office: freshers explicitly welcome with qualifying portfolio; intro says strict0–2years while must-haves says0–3. Sole designer, no senior designer guidance, roughly equal product and graphic/marketing work. Portfolio must show product/UI flows, graphic/branding work and process; Figma, Illustrator and Photoshop working skill. Internship/freelance shipped work preferred, not mandatory. Salary undisclosed, relocation-not-allowed policy and current-student terms need confirmation. Official careers currently exposes Inside Sales only; omission is not proof this advert closed. Reposted one month ago is board wording, not original publication or renewed intake."
+        },
+        {
+          "url": "https://www.healthvectors.ai/careers/",
+          "label": "21 December public research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Official careers current inventory shows Inside Sales; exact Wellfound design advert is separate evidence, not inferred from this landing page."
+        }
+      ],
+      "contact": {
+        "url": "https://www.healthvectors.ai/careers/",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://www.healthvectors.ai/careers/"
+      },
+      "categoryRationale": "Possible: health-data product design exposure, with substantial graphic work, sole-designer responsibility, unknown salary and residence/student constraints.",
+      "researchObservations": [
+        {
+          "checkedAt": "2026-12-21",
+          "sourceUrl": "https://www.healthvectors.ai/careers/",
+          "note": "Official careers current inventory shows Inside Sales; exact Wellfound design advert is separate evidence, not inferred from this landing page."
+        }
+      ]
+    },
+    {
+      "id": "embarking-on-voyage",
+      "name": "EmbarkingOnVoyage Digital Solutions",
+      "company": "EmbarkingOnVoyage Digital Solutions",
+      "companyType": "Product engineering / services team",
+      "sector": "AI-native product engineering and UX",
+      "focus": "AI-native product engineering and UX",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible: a native fresher UX internship with clear project-based eligibility; salary, cohort, joining and attendance still unverified.",
+      "careersUrl": "https://embarkingonvoyage.com/careers/",
+      "locationNote": "Pune; attendance and student cohort to confirm",
+      "openingStatus": "Exact employer Keka169184 and current official careers inventory list EOV-UX-1126-03, Pune, Fresher/0–1year. Actual body explicitly says Internship Duration6Months and Employment Type Internship despite generic Full-Time header. Figma mandatory, motion/animation and AI-design familiarity; academic/personal/internship projects accepted. Degree/diploma Design/CS/IT/related, portfolio preferred. Stipend, paid/no-fee conditions, student cohort, start and attendance unstated. BuiltIn AI summary3months conflicts with its own and employer body6months; use employer6months, no junior-employment misclassification.",
+      "currentOpeningVerified": false,
+      "payNote": "Internship stipend undisclosed.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Exact employer Keka169184 and current official careers inventory list EOV-UX-1126-03, Pune, Fresher/0–1year. Actual body explicitly says Internship Duration6Months and Employment Type Internship despite generic Full-Time header. Figma mandatory, motion/animation and AI-design familiarity; academic/personal/internship projects accepted. Degree/diploma Design/CS/IT/related, portfolio preferred. Stipend, paid/no-fee conditions, student cohort, start and attendance unstated. BuiltIn AI summary3months conflicts with its own and employer body6months; use employer6months, no junior-employment misclassification.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "careers-eov-ux-trainee-169184",
+          "title": "UX Design Trainee (EOV-UX-1126-03)",
+          "url": "https://eovdigital.keka.com/careers/jobdetails/169184",
+          "seniority": "Internship — six months; fresher / 0–1year",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact employer Keka169184 and current official careers inventory list EOV-UX-1126-03, Pune, Fresher/0–1year. Actual body explicitly says Internship Duration6Months and Employment Type Internship despite generic Full-Time header. Figma mandatory, motion/animation and AI-design familiarity; academic/personal/internship projects accepted. Degree/diploma Design/CS/IT/related, portfolio preferred. Stipend, paid/no-fee conditions, student cohort, start and attendance unstated. BuiltIn AI summary3months conflicts with its own and employer body6months; use employer6months, no junior-employment misclassification.",
+          "requirements": [
+            {
+              "id": "careers-eov-ux-trainee-169184-1",
+              "text": "Actual employer body: six-month internship, Pune,0–1year/fresher; generic Full-Time header is not permanent employment.",
+              "sourceUrl": "https://eovdigital.keka.com/careers/jobdetails/169184"
+            },
+            {
+              "id": "careers-eov-ux-trainee-169184-2",
+              "text": "Figma mandatory; UI/UX fundamentals, wireframes, prototypes and responsive web/mobile design.",
+              "sourceUrl": "https://eovdigital.keka.com/careers/jobdetails/169184"
+            },
+            {
+              "id": "careers-eov-ux-trainee-169184-3",
+              "text": "Familiarity with AI-powered design tools and motion design/animations; HTML/CSS and Adobe tools are bonuses.",
+              "sourceUrl": "https://eovdigital.keka.com/careers/jobdetails/169184"
+            },
+            {
+              "id": "careers-eov-ux-trainee-169184-4",
+              "text": "Design/CS/IT/related degree or diploma; academic/personal/internship portfolio projects welcomed.",
+              "sourceUrl": "https://eovdigital.keka.com/careers/jobdetails/169184"
+            },
+            {
+              "id": "careers-eov-ux-trainee-169184-5",
+              "text": "Stipend, student cohort, attendance and joining unknown; verify at leastINR15,000/month and no fees before clearance.",
+              "sourceUrl": "https://eovdigital.keka.com/careers/jobdetails/169184"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://eovdigital.keka.com/careers/jobdetails/169184",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact employer Keka169184 and current official careers inventory list EOV-UX-1126-03, Pune, Fresher/0–1year. Actual body explicitly says Internship Duration6Months and Employment Type Internship despite generic Full-Time header. Figma mandatory, motion/animation and AI-design familiarity; academic/personal/internship projects accepted. Degree/diploma Design/CS/IT/related, portfolio preferred. Stipend, paid/no-fee conditions, student cohort, start and attendance unstated. BuiltIn AI summary3months conflicts with its own and employer body6months; use employer6months, no junior-employment misclassification."
+        }
+      ],
+      "contact": {
+        "url": "https://embarkingonvoyage.com/careers/",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://embarkingonvoyage.com/careers/"
+      },
+      "categoryRationale": "Possible: a native fresher UX internship with clear project-based eligibility; salary, cohort, joining and attendance still unverified."
+    },
+    {
+      "id": "reelon",
+      "name": "reelOn",
+      "company": "reelOn",
+      "companyType": "Product company",
+      "sector": "Entertainment talent, casting and creator network",
+      "focus": "Entertainment talent, casting and creator network",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Outside active recommendations under research-age policy.",
+      "careersUrl": "https://reelon.com/careers",
+      "locationNote": "Hyderabad office",
+      "openingStatus": "Current body supports junior research experience/training, design-related bachelors or equivalent, Figma and collaborative web/mobile UX. Extractor publication hint2December predates the14day cutoff; recent relative labels are not a verified original reset. Exact official careers page is generic, not independent vacancy evidence. Keep outside active recommendations until original date or renewed eligible employer intake is verified. Salary/student employment unknown.",
+      "currentOpeningVerified": false,
+      "payNote": "Pay evidence only where explicitly advertised in the exact role; otherwise unknown.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Current body supports junior research experience/training, design-related bachelors or equivalent, Figma and collaborative web/mobile UX. Extractor publication hint2December predates the14day cutoff; recent relative labels are not a verified original reset. Exact official careers page is generic, not independent vacancy evidence. Keep outside active recommendations until original date or renewed eligible employer intake is verified. Salary/student employment unknown.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "linkedin-reelon-junior-4502596050",
+          "title": "Junior Product Designer",
+          "url": "https://in.linkedin.com/jobs/view/junior-product-designer-at-reelon-the-entertainment-network-for-talent-casting-creators-brands-collaborations-4502596050",
+          "seniority": "Historical/age-unverified social-only junior evidence",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Current body supports junior research experience/training, design-related bachelors or equivalent, Figma and collaborative web/mobile UX. Extractor publication hint2December predates the14day cutoff; recent relative labels are not a verified original reset. Exact official careers page is generic, not independent vacancy evidence. Keep outside active recommendations until original date or renewed eligible employer intake is verified. Salary/student employment unknown.",
+          "requirements": [
+            {
+              "id": "linkedin-reelon-junior-4502596050-1",
+              "text": "Junior support role: research experience or training, flows, prototypes and UI.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/junior-product-designer-at-reelon-the-entertainment-network-for-talent-casting-creators-brands-collaborations-4502596050"
+            },
+            {
+              "id": "linkedin-reelon-junior-4502596050-2",
+              "text": "Design-related bachelors or equivalent; student employment/attendance and salary unknown.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/junior-product-designer-at-reelon-the-entertainment-network-for-talent-casting-creators-brands-collaborations-4502596050"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/junior-product-designer-at-reelon-the-entertainment-network-for-talent-casting-creators-brands-collaborations-4502596050",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Current body supports junior research experience/training, design-related bachelors or equivalent, Figma and collaborative web/mobile UX. Extractor publication hint2December predates the14day cutoff; recent relative labels are not a verified original reset. Exact official careers page is generic, not independent vacancy evidence. Keep outside active recommendations until original date or renewed eligible employer intake is verified. Salary/student employment unknown."
+        }
+      ],
+      "contact": {
+        "url": "https://reelon.com/careers",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://reelon.com/careers"
+      },
+      "categoryRationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Outside active recommendations under research-age policy."
+    },
+    {
+      "id": "new-age-surat",
+      "name": "New Age (Surat advert)",
+      "company": "New Age (Surat advert)",
+      "companyType": "Services / design team — identity to confirm",
+      "sector": "UI/UX, graphic and animation work",
+      "focus": "UI/UX, graphic and animation work",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Outside active recommendations under research-age policy.",
+      "careersUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779",
+      "locationNote": "Surat; office versus remote wording unresolved",
+      "openingStatus": "Exact body6months–2years,40hours/week,C1 contract,INR10–15k/month employment salary; students/fresh graduates encouraged and academic/freelance/internship portfolios preferred. On-site location versus remote wording held. Extractor publication hint1May conflicts with recent relative labels; no independently current native employer role verified. Historical/unresolved, not an employer closure or junior stipend-floor exclusion.",
+      "currentOpeningVerified": false,
+      "payNote": "Exact body6months–2years,40hours/week,C1 contract,INR10–15k/month employment salary; students/fresh graduates encouraged and academic/freelance/internship portfolios preferred. On-site location versus remote wording held. Extractor publication hint1May conflicts with recent relative labels; no independently current native employer role verified. Historical/unresolved, not an employer closure or junior stipend-floor exclusion.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Exact body6months–2years,40hours/week,C1 contract,INR10–15k/month employment salary; students/fresh graduates encouraged and academic/freelance/internship portfolios preferred. On-site location versus remote wording held. Extractor publication hint1May conflicts with recent relative labels; no independently current native employer role verified. Historical/unresolved, not an employer closure or junior stipend-floor exclusion.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "linkedin-new-age-uiux-4503933779",
+          "title": "UI/UX Designer",
+          "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779",
+          "seniority": "Historical/age-unverified social-only employment evidence",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact body6months–2years,40hours/week,C1 contract,INR10–15k/month employment salary; students/fresh graduates encouraged and academic/freelance/internship portfolios preferred. On-site location versus remote wording held. Extractor publication hint1May conflicts with recent relative labels; no independently current native employer role verified. Historical/unresolved, not an employer closure or junior stipend-floor exclusion.",
+          "requirements": [
+            {
+              "id": "linkedin-new-age-uiux-4503933779-1",
+              "text": "Six months–two years, with student/fresh-graduate encouragement; confirm experience credit and C1 contract.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779"
+            },
+            {
+              "id": "linkedin-new-age-uiux-4503933779-2",
+              "text": "Employment salaryINR10–15k/month as advertised, not internship stipend; remote/office and student terms held.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779"
+            }
+          ],
+          "advertisedCompensation": {
+            "min": 10000,
+            "max": 15000,
+            "currency": "INR",
+            "period": "month",
+            "verified": true,
+            "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779",
+            "note": "Advertised source range/unit, not a received offer or verified current eligible intake."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact body6months–2years,40hours/week,C1 contract,INR10–15k/month employment salary; students/fresh graduates encouraged and academic/freelance/internship portfolios preferred. On-site location versus remote wording held. Extractor publication hint1May conflicts with recent relative labels; no independently current native employer role verified. Historical/unresolved, not an employer closure or junior stipend-floor exclusion."
+        }
+      ],
+      "contact": {
+        "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779"
+      },
+      "categoryRationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Outside active recommendations under research-age policy.",
+      "careersUrlNote": "Public role/board source; independently verified official employer careers route not established."
+    },
+    {
+      "id": "stealth-ecommerce-designtokri-01687908",
+      "name": "Undisclosed e-commerce startup — via Design Tokri",
+      "company": "Undisclosed e-commerce startup — via Design Tokri",
+      "companyType": "Undisclosed product employer / job-board lead",
+      "sector": "AI-native e-commerce",
+      "focus": "AI-native e-commerce",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above.",
+      "careersUrl": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908",
+      "locationNote": "Remote India stated; employer identity and application destination unverified",
+      "openingStatus": "Design Tokri is a job board, not the identified employer. AdvertisesINR17,00,000/year, remote India and board-posted18December. Body normally1–4years full-time product design, exceptional under-one-year designers with strong shipped work accepted. LinkedIn4502968451 extraction3December and recent relative labels do not independently verify original renewal. Do not infer applicant shipped work, confidential employer identity or offer; gated contact/application and student eligibility need confirmation.",
+      "currentOpeningVerified": false,
+      "payNote": "Design Tokri is a job board, not the identified employer. AdvertisesINR17,00,000/year, remote India and board-posted18December. Body normally1–4years full-time product design, exceptional under-one-year designers with strong shipped work accepted. LinkedIn4502968451 extraction3December and recent relative labels do not independently verify original renewal. Do not infer applicant shipped work, confidential employer identity or offer; gated contact/application and student eligibility need confirmation.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Design Tokri is a job board, not the identified employer. AdvertisesINR17,00,000/year, remote India and board-posted18December. Body normally1–4years full-time product design, exceptional under-one-year designers with strong shipped work accepted. LinkedIn4502968451 extraction3December and recent relative labels do not independently verify original renewal. Do not infer applicant shipped work, confidential employer identity or offer; gated contact/application and student eligibility need confirmation.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "designtokri-stealth-product-01687908",
+          "title": "Product Designer — under-one-year exception",
+          "url": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908",
+          "seniority": "Stretch / unresolved employer intake, directory only",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Design Tokri is a job board, not the identified employer. AdvertisesINR17,00,000/year, remote India and board-posted18December. Body normally1–4years full-time product design, exceptional under-one-year designers with strong shipped work accepted. LinkedIn4502968451 extraction3December and recent relative labels do not independently verify original renewal. Do not infer applicant shipped work, confidential employer identity or offer; gated contact/application and student eligibility need confirmation.",
+          "requirements": [
+            {
+              "id": "designtokri-stealth-product-01687908-1",
+              "text": "Normally1–4years full-time product design; under-one-year exception requires strong shipped work.",
+              "sourceUrl": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908"
+            },
+            {
+              "id": "designtokri-stealth-product-01687908-2",
+              "text": "Consumer/e-commerce/AI portfolio, Figma/prototyping, product thinking; original annual advertised pay17lakh, not verified employer offer.",
+              "sourceUrl": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908"
+            }
+          ],
+          "advertisedCompensation": {
+            "min": 1700000,
+            "max": 1700000,
+            "currency": "INR",
+            "period": "year",
+            "verified": true,
+            "sourceUrl": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908",
+            "note": "Advertised source range/unit, not a received offer or verified current eligible intake."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Design Tokri is a job board, not the identified employer. AdvertisesINR17,00,000/year, remote India and board-posted18December. Body normally1–4years full-time product design, exceptional under-one-year designers with strong shipped work accepted. LinkedIn4502968451 extraction3December and recent relative labels do not independently verify original renewal. Do not infer applicant shipped work, confidential employer identity or offer; gated contact/application and student eligibility need confirmation."
+        }
+      ],
+      "contact": {
+        "url": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://designtokri.com/jobs/product-designer-at-stealth-e-commerce-startup-01687908"
+      },
+      "categoryRationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above.",
+      "careersUrlNote": "Public role/board source; independently verified official employer careers route not established."
+    },
+    {
+      "id": "accuknox",
+      "name": "AccuKnox",
+      "company": "AccuKnox",
+      "companyType": "Product company",
+      "sector": "Cloud/cybersecurity platform UX",
+      "focus": "Cloud/cybersecurity platform UX",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above.",
+      "careersUrl": "https://accuknox.com/careers",
+      "locationNote": "Remote; India permission for this role unverified",
+      "openingStatus": "Native Zoho body says0–1year/Freshers, Figma, research, design system and B2B dashboard/cybersecurity interest. Opened07/22/2026, not freshly posted. Remote alone does not explicitly permit India; other company roles mentioning India do not transfer permission. Paid employment versus internship, pay/student/intake unresolved.",
+      "currentOpeningVerified": false,
+      "payNote": "Pay evidence only where explicitly advertised in the exact role; otherwise unknown.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Native Zoho body says0–1year/Freshers, Figma, research, design system and B2B dashboard/cybersecurity interest. Opened07/22/2026, not freshly posted. Remote alone does not explicitly permit India; other company roles mentioning India do not transfer permission. Paid employment versus internship, pay/student/intake unresolved.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "careers-accuknox-ux-trainee-88774000024459177",
+          "title": "UX Designer Trainee",
+          "url": "https://accuknox.zohorecruit.in/jobs/Careers/88774000024459177/UX-Designer-Trainee",
+          "seniority": "Native old-listed trainee; country/terms unverified",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Native Zoho body says0–1year/Freshers, Figma, research, design system and B2B dashboard/cybersecurity interest. Opened07/22/2026, not freshly posted. Remote alone does not explicitly permit India; other company roles mentioning India do not transfer permission. Paid employment versus internship, pay/student/intake unresolved.",
+          "requirements": [
+            {
+              "id": "careers-accuknox-ux-trainee-88774000024459177-1",
+              "text": "Freshers0–1year with portfolio, UI/UX fundamentals, Figma and communication.",
+              "sourceUrl": "https://accuknox.zohorecruit.in/jobs/Careers/88774000024459177/UX-Designer-Trainee"
+            },
+            {
+              "id": "careers-accuknox-ux-trainee-88774000024459177-2",
+              "text": "Remote country permission, paid employment/internship type, salary and student terms unconfirmed.",
+              "sourceUrl": "https://accuknox.zohorecruit.in/jobs/Careers/88774000024459177/UX-Designer-Trainee"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://accuknox.zohorecruit.in/jobs/Careers/88774000024459177/UX-Designer-Trainee",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Native Zoho body says0–1year/Freshers, Figma, research, design system and B2B dashboard/cybersecurity interest. Opened07/22/2026, not freshly posted. Remote alone does not explicitly permit India; other company roles mentioning India do not transfer permission. Paid employment versus internship, pay/student/intake unresolved."
+        }
+      ],
+      "contact": {
+        "url": "https://accuknox.com/careers",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://accuknox.com/careers"
+      },
+      "categoryRationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above."
+    },
+    {
+      "id": "zoteflix",
+      "name": "Zoteflix",
+      "company": "Zoteflix",
+      "companyType": "Product engineering / services team",
+      "sector": "Web/mobile/software products",
+      "focus": "Web/mobile/software products",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above.",
+      "careersUrl": "https://zoteflix.in/careers",
+      "locationNote": "Jaunpur / Remote India; design role experienced",
+      "openingStatus": "Exact current careers inventory design role requires2–5years, advertised9–16lakh/year. Separate6month25–40k/month internship is Engineering React/Node, not design. No design-intern pay transfer or junior eligibility inferred; ratings/product/customer claims remain employer claims.",
+      "currentOpeningVerified": false,
+      "payNote": "Exact current careers inventory design role requires2–5years, advertised9–16lakh/year. Separate6month25–40k/month internship is Engineering React/Node, not design. No design-intern pay transfer or junior eligibility inferred; ratings/product/customer claims remain employer claims.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Exact current careers inventory design role requires2–5years, advertised9–16lakh/year. Separate6month25–40k/month internship is Engineering React/Node, not design. No design-intern pay transfer or junior eligibility inferred; ratings/product/customer claims remain employer claims.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "careers-zoteflix-uiux-designer",
+          "title": "UI/UX Designer",
+          "url": "https://zoteflix.in/careers",
+          "seniority": "Experienced design evidence; not fresher or design internship",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact current careers inventory design role requires2–5years, advertised9–16lakh/year. Separate6month25–40k/month internship is Engineering React/Node, not design. No design-intern pay transfer or junior eligibility inferred; ratings/product/customer claims remain employer claims.",
+          "requirements": [
+            {
+              "id": "careers-zoteflix-uiux-designer-1",
+              "text": "UI/UX role2–5years, research-led design and design systems.",
+              "sourceUrl": "https://zoteflix.in/careers"
+            },
+            {
+              "id": "careers-zoteflix-uiux-designer-2",
+              "text": "Advertised design employment9–16lakh/year; engineering internship pay is unrelated.",
+              "sourceUrl": "https://zoteflix.in/careers"
+            }
+          ],
+          "advertisedCompensation": {
+            "min": 900000,
+            "max": 1600000,
+            "currency": "INR",
+            "period": "year",
+            "verified": true,
+            "sourceUrl": "https://zoteflix.in/careers",
+            "note": "Advertised source range/unit, not a received offer or verified current eligible intake."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://zoteflix.in/careers",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Exact current careers inventory design role requires2–5years, advertised9–16lakh/year. Separate6month25–40k/month internship is Engineering React/Node, not design. No design-intern pay transfer or junior eligibility inferred; ratings/product/customer claims remain employer claims."
+        }
+      ],
+      "contact": {
+        "url": "https://zoteflix.in/careers",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://zoteflix.in/careers"
+      },
+      "categoryRationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above."
+    },
+    {
+      "id": "gravia",
+      "name": "Gravia",
+      "company": "Gravia",
+      "companyType": "Product company",
+      "sector": "Prediction-market trading/analytics product",
+      "focus": "Prediction-market trading/analytics product",
+      "tier": "Possible",
+      "categorySuggested": "Possible",
+      "categorySuggestedOnly": true,
+      "rationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above.",
+      "careersUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-gravia-4501467030",
+      "locationNote": "Bengaluru",
+      "openingStatus": "Internship body explicitly no experience checklist, portfolio, Figma and AI curiosity, Bengaluru; stipend/cohort/duration unknown. Extractor hint17December is not separately verified original publication in raw page; keep date verification unresolved. Distinct4501446990 product-designer body requires1–3years despite Internship metadata. Do not merge their requirements or infer VC/customer claims as hiring quality.",
+      "currentOpeningVerified": false,
+      "payNote": "Pay evidence only where explicitly advertised in the exact role; otherwise unknown.",
+      "payConfidence": "Source-specific evidence only; not a received offer.",
+      "caveats": "Internship body explicitly no experience checklist, portfolio, Figma and AI curiosity, Bengaluru; stipend/cohort/duration unknown. Extractor hint17December is not separately verified original publication in raw page; keep date verification unresolved. Distinct4501446990 product-designer body requires1–3years despite Internship metadata. Do not merge their requirements or infer VC/customer claims as hiring quality.",
+      "likelyRoles": [
+        "Product Designer",
+        "UX Designer",
+        "Interaction Designer"
+      ],
+      "likelyRolesEvidence": "Inferred future role families, not additional vacancies.",
+      "researchedAt": "2026-12-21",
+      "nextAction": "Verify exact current eligible intake, experience, student employment, location, joining and pay in original units.",
+      "roles": [
+        {
+          "id": "linkedin-gravia-product-design-intern-4501467030",
+          "title": "Product Design Intern",
+          "url": "https://in.linkedin.com/jobs/view/product-design-intern-at-gravia-4501467030",
+          "seniority": "Post-only intake/date verification held; directory awareness",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Internship body explicitly no experience checklist, portfolio, Figma and AI curiosity, Bengaluru; stipend/cohort/duration unknown. Extractor hint17December is not separately verified original publication in raw page; keep date verification unresolved. Distinct4501446990 product-designer body requires1–3years despite Internship metadata. Do not merge their requirements or infer VC/customer claims as hiring quality.",
+          "requirements": [
+            {
+              "id": "linkedin-gravia-product-design-intern-4501467030-1",
+              "text": "Internship body accepts portfolio-based early-career applicants, no numerical experience checklist.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-gravia-4501467030"
+            },
+            {
+              "id": "linkedin-gravia-product-design-intern-4501467030-2",
+              "text": "Bengaluru; stipend, duration, student eligibility and original publication need verification.",
+              "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-gravia-4501467030"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://in.linkedin.com/jobs/view/product-design-intern-at-gravia-4501467030",
+          "label": "21 December public role research",
+          "checkedAt": "2026-12-21",
+          "evidenceStatus": "Internship body explicitly no experience checklist, portfolio, Figma and AI curiosity, Bengaluru; stipend/cohort/duration unknown. Extractor hint17December is not separately verified original publication in raw page; keep date verification unresolved. Distinct4501446990 product-designer body requires1–3years despite Internship metadata. Do not merge their requirements or infer VC/customer claims as hiring quality."
+        }
+      ],
+      "contact": {
+        "url": "https://in.linkedin.com/jobs/view/product-design-intern-at-gravia-4501467030",
+        "kind": "Published careers or role route; no message/submission",
+        "sourceUrl": "https://in.linkedin.com/jobs/view/product-design-intern-at-gravia-4501467030"
+      },
+      "categoryRationale": "Possible awareness target based on product/design scope; current suitable intake is not established. Location, level, identity or terms require the source-specific checks above.",
+      "careersUrlNote": "Public role/board source; independently verified official employer careers route not established."
     }
   ],
   "meta": {
-    "researchedAt": "2026-12-19",
+    "researchedAt": "2026-12-21",
     "scope": "Product-first India design employer directory with studios/services; best-effort public research, not exhaustive.",
     "personalFit": "Unassessed until resume/portfolio evidence is reviewed. Checklist edits are private in browser storage.",
     "coverageLimits": "Public research now includes YC/Work at a Startup, HN, Wellfound, remote boards, India job boards and startup directories. Naukri/Internshala block automated access; some boards are limited or expired. Directories, talent pools and senior roles are not vacancies for this shortlist.",
-    "directoryCount": 432,
+    "directoryCount": 441,
     "employerScreeningUpdatedAt": "2026-11-11",
     "establishedEmployerCount": 21,
     "workplaceScreeningLimits": "This is a bounded screening aid, not a legal certification, employer quality score or hiring probability. Official policy is self-reported and not independent employee verification. No numerical review rating or inferred clean culture. Private Yes/No/Unknown assessments remain browser-local.",
-    "lastResearchRefresh": "2026-12-19"
+    "lastResearchRefresh": "2026-12-21"
   }
 }
