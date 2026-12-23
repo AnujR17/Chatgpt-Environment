@@ -1,3 +1,176 @@
+## 23 December 2026 — connector research saved; feed publication blocked
+
+Junior / fresher remains the primary discovery track, with independently researched internships. This is a partial research handoff, not a completed daily refresh. The selected Cloud executor explicitly failed startup with "failed to query executor configuration capabilities"; shell execution is unavailable. Public-source connectors and GitHub remained usable. No environment, schedule, UI or main-branch change was made.
+
+**Publication state:** no public feed JSON, stable job/company/requirement IDs, browser-local state or exports changed today. No production deployment is warranted for this documentation-only commit. The previous verified data publication was 21 December at `0beba3f9660bdbeb29fce663d2bd030378af7378`; that historical verification is not a new live-data check.
+
+**Required checks still blocked:** versioned social-search-plan execution, supported Python discovery audit, Python structured deadline preflight, CSV/Excel generation and application build. The generator and audit code were read. Manually executed queries are actual searches, but are not an executed generated plan. JavaScript accounting/deadline observations are provisional only and must not be called a supported audit PASS. Resume those requirements before applying pending feed edits.
+
+### Junior / fresher — new discovery and current limits
+
+- **New pending employer/role: Veuz Concepts, Junior UI/UX Designer, Calicut/Kozhikode.** Exact Glassdoor detail [1010357744996](https://www.glassdoor.co.in/job-listing/jv?jl=1010357744996) advertises **INR11,000–20,000/month**, in-person, **0–1 years professional experience**. This is employment compensation in its original monthly INR units, not an internship stipend or a salary benchmark. The readable description is incomplete. Indeed exact [e151b650f5d86ee4](https://in.indeed.com/viewjob?jk=e151b650f5d86ee4) is indexed, but attempted detail access returned401. The [native inventory](https://careers.veuzconcepts.com) currently lists HR Manager/Project Coordinator, not this role; omission alone does not prove closure. **Next24December:** verify native accepting intake, complete requirements, salary and current-student/full-time/joining terms. Hold; no listing added today. Do not invent a junior salary floor.
+- **Existing role rechecked: Pixster Studio**, `careers-pixster-junior-product-designer`, [exact role](https://www.pixsterstudio.com/jobs-opening/jr-product-designer). Header0–1, body mandatory **1+year Product Design/UIUX; internships count**. Ahmedabad on-site, two openings, portfolio projects accepted; pay and current-student/full-time terms unknown. Keep the stable record and distinguish design experience from a generic internship title.
+- **Kaizenith** [native UI/UX role](https://kaizenithtechnologies.com/careers/ui-ux-designer): Ahmedabad hybrid,1–3years, explicit **minimum1year professional UI/UX**. Entry-level labels do not establish fresher eligibility. Pay unknown; next24December determine whether relevant internships explicitly satisfy that minimum before recommendation.
+- **Bright Money** [Kula53976](https://careers.kula.ai/brightmoney/53976)404; alternate Skillate access failed. [HuntYourTribe](https://huntyourtribe.com/jobs/brightmoney/7f1a4b28-6cb8-45b6-9143-2fb6ec8dab8d) says the role is no longer on Bright Money careers. This does not establish a new eligible intake. Preserve the existing directory role and0–1/5-day Bangalore office/pay limitations; retry exact native ATS24December.
+- **Jobgether** [graduate remote-India ATS cf60](https://jobs.lever.co/jobgether/cf60d3bf-7b59-42da-aef3-3952bbd67f1e) remains indexed but exact ATS is bot-blocked. Partner identity, pay, student conditions and current intake remain unknown. Keep distinct from LinkedIn4502350973, whose actual body requires3–6years.
+- **Apna** [exact Product DesignerI / Associate detail](https://jobs.insightpartners.com/companies/apna/jobs/91747107-product-designer) explicitly says no longer accepting applications. A Foundit0–1 tag does not renew it.
+- **Stronger pay did not establish eligibility:** [Uplers / named client FinrepAI4505196399](https://in.linkedin.com/jobs/view/product-designer-at-uplers-4505196399) advertises **INR3,000,000–4,000,000/year**, but actual body requires2–5years production work and0-to-1 shipping. Exclude from fresher recommendations; retain annual units. Outsourced4503146718 and CoreFlex4504437001 require3+years. HireDesigners' UX Strategist client post requires5years; an unnamed client must remain unnamed.
+
+### Internships — two newly substantiated pending leads
+
+- **Flyo.ai, Product Design Intern** — [native careers](https://flyo.ai/en/careers): Hyderabad **on-site**, **6months**, **INR20,000–40,000/month**. [Original employer-associated author Chirag Gadhvi post](https://www.linkedin.com/posts/chiraggadhvi7272_productdesign-internships-hiring-activity-7538861502133501952-WdeK) is dated **16December2026**, and his [18December follow-up](https://www.linkedin.com/posts/chiraggadhvi7272_productdesign-internships-hiring-activity-7539568956521549824-_iJi) explicitly says still hiring. Public profile gives Flyo/founding-engineer context; do not call him a founder. Design-college students encouraged; ASAP joining; no numerical professional minimum verified. Native current careers links a readable [Product Design Intern application form](https://docs.google.com/forms/d/e/1FAIpQLSdM-IABeNQkvnAGVoUOLrgCYNyiuQvCFq7Diph8kgbNbmIp9A/viewform?usp=pp_url&entry.596489432=Product+Design+Intern+-+Hyderabad). **Conflicts:** [legacy apply route](https://flyo.ai/en/careers/apply/productdesign) says all current openings closed; social brief asks30–60second introduction/work video while current form asks2–3minute face-visible video via unlisted YouTube. Form rendering is not submission-acceptance verification. **Next24December:** resolve current accepting route/video instructions and confirm student eligibility, ASAP joining, attendance and guaranteed paid/no-fee written terms. Pay meets Hyderabad15k floor, but retain on hold. No form, video, email or application sent. Flyo company absent from baseline; possible directory addition would be product-first, suggested **Possible**, qualitative, not hiring probability.
+- **reelOn, Junior Product Designer (UI/UX) Intern** — [original HR-associated Sai Krishna Rohit Veldi post](https://www.linkedin.com/posts/sai-krishna-rohit-veldi_hiring-internship-uiuxintern-activity-7540021102908116992-TcS8), original **19December2026**, explicitly says the JD was updated to **6months / INR15,000/month**, Hyderabad full-time internship. [Vasanth reshare](https://www.linkedin.com/posts/vasanthkumarpabolu_hiring-uiuxdesign-uiuxdesigner-activity-7540072388923764737-vufB) is additional evidence; its wrapper date alone would not establish the original hiring date. Figma/Visily, user flows, prototypes, responsive web/mobile and product/developer collaboration; no numerical professional minimum verified. Existing directory company `reelon` and old role `linkedin-reelon-junior-4502596050` must be retained. Old Jobs URL now404; no exact requisition mapping from the new post was verified. Do not transfer the old junior degree requirements or older remote Internshala10–15k terms to this specific Hyderabad internship. **Next24December:** confirm student/joining/full-time attendance and paid/no-fee contract; add a held internship only after supported audit/validation. No feed role added today.
+- **Correction to22December:** TheInterviews India internship was **already on the feed since30October**, stable ID `careers-theinterviews-product-design-intern-ux-accessibility`. Yesterday's "new/unpublished" description was incorrect. India-remote eligibility was already recorded. [Exact existing role](https://www.theinterviews.ai/careers/product-design-intern-ux-accessibility-india) and India landing route remain readable; stipend amount, current joining and contract/student conditions still require verification. Do not create a duplicate.
+- **Pending retirement:** Honeywell `careers-honeywell-ux-intern-162363`, [original requisition162363](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162363), now explicitly says **"This job is no longer available."** This is original closure evidence, unlike a blocked page. Retire the existing stable record using supported schema once validation is available; retain all history. No feed retirement was performed today.
+
+### Source accountability and limitations
+
+69 actual public search queries were executed, beginning with broad new-employer discovery, simple titles, UX research, employment trainees, independent internships, referrals and public form destinations.15 sampled due candidates were retried before final named-target checks; the1256 due unresolved backlog was **not** exhausted. Queries cover original careers/ATS; Indeed,Naukri andX; LinkedIn Jobs versus Posts/company Updates/authors separately; YC/Work at a Startup,Wellfound,HN,remote boards,Cutshort,Unstop,Internshala,Instahyre,Prosple,Peerlist,Hirist,Foundit,Apna,Shine,Freshersworld,AICTE and startup directories. Grouped targeted/index searches are not complete direct platform-feed access.
+
+Two public signed-out board runs completed: **25LinkedIn cards**, and **15Indeed cards (partial; next page sign-in wall)**. All raw `listing_id` fields returned null; IDs inferred from URL parameters are derived, not provider-populated fields. Naukri evidence is public-index limited; inaccessible original details must remain limited. X exact Flyo status returned a JavaScript-disabled shell; indexed social snippets are not authenticated access or proof of original X dates.
+
+Every-pass targets were separately searched: Onething and HireDesigners Posts/Updates/X; Brahmaverse/Brahmaa.ai/Fastor7/Abhinav Kumar Dwivedi; Snapdeal/Navya Grover/Prateek Dayal. Onething current careers is empty; no renewed original internship inferred. HireDesigners senior client hiring is not its own eligible vacancy. Brahmaverse Abhinav19November post is older than14days; keep separate from12October-deadline history and Jobs4468586366 requiring3+years. Alias relationships are hiring context, not legal ownership proof. Snapdeal Prateek18February explicitly closed, Navya joining/profile result is not a vacancy, fashion/content work is not UX; no NCR-wide exception or current eligible intake inferred. Devoq current native internship wording still lacks pay/cohort confirmation.
+
+**Whole-board maintenance:** all168 distinct primary URLs for170 active/held records were attempted:112 readable responses or shells,56errors. This is URL maintenance, not automatic complete requirement/pay/intake recertification. Only the Honeywell exact original yielded the explicit closure noted above. Access errors alone never establish closure.
+
+**Receipts outside Git:** verified saved to a personal private Page: all69 exact actual search responses; both terminal board-run results; all seven direct-source fetch batches;15 due retries;168 compact active-source observations and exact Honeywell closure receipt.313 provisional supplied-corpus decisions are retained there (238unresolved,53not_role,13duplicate,7excluded,2historical). This JavaScript keyword review is not the required Python audit. New provisional accounting IDs must be replaced with supported source-hash IDs before public ledger insertion; existing IDs are preserved. Unrelated profiles/CVs/reference/category noise stays out of public research data. No raw tool receipts, applicant data or private browser state are committed.
+
+**Next24December:** retrieve the archived JSON receipts, losslessly adapt structured search/board results into the versioned auditor's expected receipt text outside Git; run `discovery_audit.py` with actual decisions and existing jobs/companies, retain all additional manually identified candidates, resolve any omissions/errors, then run the supported deadline preflight. Reconcile pending listings/company requirements and histories, regenerate supported exports, validate/build, and only then commit changed public feeds and deploy that exact topic commit to the existing production project. Confirm READY and live bytes. Neither audit accounting nor a fresh crawl establishes original-date freshness.
+
+### Actual query register (23December2026)
+
+- `dec23-discovery-0`: "junior product designer" (India OR remote) careers -site:linkedin.com -site:11jobs.co
+- `dec23-discovery-1`: "associate product designer" (fresher OR graduate OR "0-1") India -site:linkedin.com
+- `dec23-discovery-2`: "product designer I" India careers graduate
+- `dec23-discovery-3`: "UX UI designer I" India graduate
+- `dec23-discovery-4`: "interaction designer" ("0-2" OR "0–2" OR fresher) India hiring
+- `dec23-discovery-5`: "junior UX researcher" remote India careers
+- `dec23-discovery-6`: "UX designer trainee" India careers paid -site:glassdoor.co.in
+- `dec23-discovery-7`: "graduate product designer" remote India hiring
+- `dec23-discovery-8`: ("junior UX designer" OR "UI UX fresher") remote India careers salary -site:linkedin.com
+- `dec23-discovery-9`: "product design intern" India careers paid -site:linkedin.com -site:myinternships.in
+- `dec23-discovery-10`: "UX research intern" India hiring -site:myinternships.in
+- `dec23-discovery-11`: ("UI UX" OR UX) (trainee OR apprentice) India hiring
+- `dec23-discovery-12`: ("product design" OR "UX research") (junior OR intern) (referral OR roundup) India
+- `dec23-discovery-13`: ("product design intern" OR "UX research intern" OR "junior designer") ("forms.gle" OR "docs.google.com/forms")
+- `dec23-discovery-14`: site:linkedin.com/posts/ ("junior product designer" OR "junior UX designer" OR "UIUX fresher") hiring after:2026-12-08 before:2026-12-24
+- `dec23-boards-0`: site:in.indeed.com/viewjob ("junior" OR fresher OR graduate) ("UX" OR "product designer") India
+- `dec23-boards-1`: site:naukri.com/job-listings ("junior" OR fresher OR graduate) ("UX" OR "product designer")
+- `dec23-boards-2`: site:x.com ("junior product designer" OR "junior UX designer" OR "UI UX fresher") hiring after:2026-12-08 before:2026-12-24
+- `dec23-boards-3`: (site:jobs.lever.co OR site:jobs.ashbyhq.com OR site:boards.greenhouse.io) (junior OR graduate OR associate) designer India
+- `dec23-boards-4`: (site:wellfound.com/jobs OR site:cutshort.io/job OR site:instahyre.com) (junior OR fresher) ("UX" OR "product design") India
+- `dec23-boards-5`: (site:ycombinator.com/companies OR site:workatastartup.com/jobs) (junior OR graduate OR "new grads") designer India
+- `dec23-boards-6`: (site:himalayas.app OR site:remotive.com OR site:weworkremotely.com OR site:remoteok.com OR site:remote.co OR site:workingnomads.com) (junior OR graduate) designer India
+- `dec23-boards-7`: (site:unstop.com OR site:internshala.com OR site:in.prosple.com OR site:peerlist.io) (junior OR fresher) UX India
+- `dec23-boards-8`: (site:hirist.tech OR site:foundit.in OR site:apna.co OR site:shine.com OR site:freshersworld.com) ("UI/UX" OR "product designer") fresher India
+- `dec23-boards-9`: site:internship.aicte-india.org ("UX" OR "product design") paid internship
+- `dec23-boards-10`: (site:startupmap.in OR site:startupblink.com OR "Indian Startup Map") design product SaaS (Gujarat OR Pune OR Bengaluru)
+- `dec23-boards-11`: (site:news.ycombinator.com OR site:hnhiring.com) "December 2026" designer India
+- `dec23-boards-12`: site:linkedin.com/feed/update/ ("design intern" OR "junior designer") India after:2026-12-08 before:2026-12-24
+- `dec23-boards-13`: site:linkedin.com/posts/ ("design intern" OR "UX intern") (founder OR recruiter OR "design lead") after:2026-12-08 before:2026-12-24
+- `dec23-boards-14`: site:x.com ("product design intern" OR "UX research intern") India hiring after:2026-12-08 before:2026-12-24
+- `dec23-follow-0`: "reelOn" "Rohit" "15000" designer internship
+- `dec23-follow-1`: site:linkedin.com/posts/ "reelOn" "6-month" "15,000"
+- `dec23-follow-2`: "reelOn" "Junior Product Designer" internship hiring
+- `dec23-follow-3`: "Cradlewise" "Junior Product Designer" careers India
+- `dec23-follow-4`: "Affogato" "Visual Designer" "Product" careers
+- `dec23-follow-5`: "LOYLTWO3KS" "UI/UX" trainee careers
+- `dec23-follow-6`: "Bright Money" "Associate Product Designer" Kula
+- `dec23-adaptive-0`: "Flyo.ai" "Chirag Gadhvi" founder
+- `dec23-adaptive-1`: "Flyo.ai" careers design Hyderabad
+- `dec23-adaptive-2`: "0e927ed054ff0929"
+- `dec23-adaptive-3`: "9c9a4c338dca43e0"
+- `dec23-adaptive-4`: "junior UX designer" India "careers" -site:linkedin.com -site:glassdoor.co.in -site:myinternships.in
+- `dec23-adaptive-5`: "junior product designer" (Pune OR Mumbai OR Ahmedabad OR Bengaluru) careers -site:linkedin.com -site:glassdoor.co.in
+- `dec23-adaptive-6`: "reelOn" "Rohit Veldi" design internship
+- `dec23-target-0`: site:linkedin.com/posts/ "Onething Design" (intern OR junior OR hiring) after:2026-12-08 before:2026-12-24
+- `dec23-target-1`: site:linkedin.com/company/ "Onething Design" internship
+- `dec23-target-2`: site:x.com "Onething Design" (intern OR hiring)
+- `dec23-target-3`: site:linkedin.com/posts/ "HireDesigners" ("UX" OR "product design") hiring after:2026-12-08 before:2026-12-24
+- `dec23-target-4`: site:linkedin.com/company/ "HireDesigners" internship
+- `dec23-target-5`: site:x.com "HireDesigners" design hiring
+- `dec23-target-6`: "Brahmaverse AI" ("UX" OR "product design") hiring
+- `dec23-target-7`: "Brahmaa.ai" ("UX" OR "product design") hiring
+- `dec23-target-8`: "Fastor7 Technology" ("UX" OR design) hiring
+- `dec23-target-9`: site:linkedin.com/posts/ "Abhinav Kumar Dwivedi" design hiring
+- `dec23-target-10`: site:x.com ("Brahmaverse" OR "Brahmaa.ai" OR "Fastor7") design hiring
+- `dec23-target-11`: site:linkedin.com/posts/ "Snapdeal" design hiring after:2026-12-08 before:2026-12-24
+- `dec23-target-12`: site:linkedin.com/posts/ "Navya Grover" Snapdeal design
+- `dec23-target-13`: site:linkedin.com/posts/ "Prateek Dayal" Snapdeal design
+- `dec23-target-14`: site:x.com "Snapdeal" design hiring after:2026-12-08 before:2026-12-24
+- `dec23-target-15`: "Devoq" ("design intern" OR "junior designer") careers
+- `dec23-target-16`: ("boAt" OR "BORN XDS" OR "Tech Mahindra") ("design intern" OR "junior product designer") hiring after:2026-12-08 before:2026-12-24
+- `dec23-card-follow-0`: "Veuz Concepts" "Junior UI/UX Designer" careers
+- `dec23-card-follow-1`: "Kaizenith Technologies" "UI/UX Designer" careers
+- `dec23-card-follow-2`: "ITP Software" "UI/UX Designer" fresher careers
+- `dec23-card-follow-3`: "Zomentum" junior product designer careers
+- `dec23-card-follow-4`: "reelOn" "7540021102908116992"
+- `dec23-renewal-0`: "Honeywell" "162363" internship design
+- `dec23-renewal-1`: "Veuz Concepts" "Junior UI/UX Designer" salary "0"
+- `dec23-renewal-2`: "reelOn" "Junior Product Designer" "Intern" "15,000"
+
+### Pending public-role/source inventory
+
+This bounded follow-through index covers sampled board cards and selected directly reviewed sources. It is not the full keyword corpus, new feed entries or audited eligibility. All313 provisional supplied-corpus decisions, including excluded non-role noise, are retained in the private external receipt archive. Unresolved: follow the exact original destination and verify intake, geography, actual experience, pay period and student/joining terms on24December. Duplicate: preserve the existing ID and reconcile current source; excluded/historical: retain evidence and reopen only a distinct verified eligible intake. No role count establishes source completeness.
+
+- **unresolved** [Jobgether - Junior Product Designer](https://jobs.lever.co/jobgether/cf60d3bf-7b59-42da-aef3-3952bbd67f1e); next check24December.
+- **unresolved** [Associate Product Designer - Bright Money](https://careers.kula.ai/brightmoney/53976); next check24December.
+- **duplicate** [Product Design Intern — UX/UI and Accessibility for a Voice-AI Product (India) | Careers | TheInterviews](https://theinterviews.ai/careers/product-design-intern-ux-accessibility-india) — existing `careers-theinterviews-product-design-intern-ux-accessibility`; next check24December.
+- **unresolved** [UI/UX Designer Intern Wanted | Vasanth Kumar Reddy ...](https://www.linkedin.com/posts/vasanthkumarpabolu_hiring-uiuxdesign-uiuxdesigner-activity-7540072388923764737-vufB); next check24December.
+- **unresolved** [🚀 We're hiring a Product Design Intern at Flyo.ai!Flyo.ai!](https://linkedin.com/posts/chiraggadhvi7272_productdesign-internships-hiring-activity-7538861502133501952-WdeK); next check24December.
+- **duplicate** [Product Designer Job Opening | Pixster Studio | Ahmedabad, Gujarat](https://pixsterstudio.com/jobs-opening/jr-product-designer) — existing `careers-pixster-junior-product-designer`; next check24December.
+- **unresolved** [Veuz Concepts hiring Junior UI/UX Designer Job in Calicut | Glassdoor](https://www.glassdoor.co.in/job-listing/jv?jl=1010357744996); next check24December.
+- **excluded** [Product Designer](https://in.linkedin.com/jobs/view/product-designer-at-uplers-4505196399); next check24December.
+- **unresolved** [Product Designer](https://in.linkedin.com/jobs/view/product-designer-at-jobgether-4502350973); next check24December.
+- **unresolved** [Product Designer](https://in.linkedin.com/jobs/view/product-designer-at-kodekloud-4502358778); next check24December.
+- **excluded** [Product Designer](https://in.linkedin.com/jobs/view/product-designer-at-outsourced-4503146718); next check24December.
+- **unresolved** [User Experience Designer](https://in.linkedin.com/jobs/view/user-experience-designer-at-koru-ux-design-4494801915); next check24December.
+- **unresolved** [Ui/Ux intern](https://in.linkedin.com/jobs/view/ui-ux-intern-at-xander-continental-llp-4504466386); next check24December.
+- **unresolved** [UI/UX Design Intern](https://in.linkedin.com/jobs/view/ui-ux-design-intern-at-thinknovaa-pvt-ltd-4504447416); next check24December.
+- **unresolved** [User Interface Designer](https://in.linkedin.com/jobs/view/user-interface-designer-at-zetheta-algorithms-private-limited-4504428749); next check24December.
+- **unresolved** [UI/UX Designer](https://in.linkedin.com/jobs/view/ui-ux-designer-at-new-age-4503933779); next check24December.
+- **unresolved** [UI/UX Designer](https://in.linkedin.com/jobs/view/ui-ux-designer-at-kaizenith-technologies-4505173392); next check24December.
+- **unresolved** [Interaction Designer](https://in.linkedin.com/jobs/view/interaction-designer-at-cavitak-4501871724); next check24December.
+- **unresolved** [UI UX Designer + React.JS](https://in.linkedin.com/jobs/view/ui-ux-designer-+-react-js-at-celebal-technologies-4502118413); next check24December.
+- **unresolved** [Product Design & UX Engineer](https://in.linkedin.com/jobs/view/product-design-ux-engineer-at-adani-enterprises-limited-4504435597); next check24December.
+- **unresolved** [Product Designer (UI/UX) – AI SaaS](https://in.linkedin.com/jobs/view/product-designer-ui-ux-–-ai-saas-at-discovr-ai-4502888049); next check24December.
+- **unresolved** [UI/UX Designer](https://in.linkedin.com/jobs/view/ui-ux-designer-at-mtechzilla-4504453695); next check24December.
+- **unresolved** [uiux designer](https://in.linkedin.com/jobs/view/uiux-designer-at-swa-aha-4502873288); next check24December.
+- **excluded** [UI-UX Designer](https://in.linkedin.com/jobs/view/ui-ux-designer-at-coreflex-solutions-inc-4504437001); next check24December.
+- **unresolved** [Brand, UI & Content Designer](https://in.linkedin.com/jobs/view/brand-ui-content-designer-at-synoriq-4504461266); next check24December.
+- **unresolved** [Associate – Design System Specialist](https://in.linkedin.com/jobs/view/associate-–-design-system-specialist-at-htc-global-services-4495233065); next check24December.
+- **unresolved** [Product Designer](https://in.linkedin.com/jobs/view/product-designer-at-navi-4503936892); next check24December.
+- **unresolved** [User Experience Designer](https://in.linkedin.com/jobs/view/user-experience-designer-at-recrew-ai-4504567547); next check24December.
+- **unresolved** [UI/UX Designer](https://in.linkedin.com/jobs/view/ui-ux-designer-at-skild-ai-4118096029); next check24December.
+- **unresolved** [Product Designer (Design + Code)](https://in.linkedin.com/jobs/view/product-designer-design-+-code-at-tinypal-4502092369); next check24December.
+- **unresolved** [AI Native Experience Designer](https://in.linkedin.com/jobs/view/ai-native-experience-designer-at-motorola-solutions-4504575818); next check24December.
+- **duplicate** [Product Design Intern](https://in.linkedin.com/jobs/view/product-design-intern-at-phonepe-4501639883) — existing `careers-phonepe-product-design-intern-8812`; next check24December.
+- **unresolved** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=154e8b470ebd7434&cmp=ETDOX&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [Junior UI/UX Designer](https://in.indeed.com/rc/clk?jk=848c939834cfc18f&fccid=177081b380ea73a6&cmp=Softices-Consultancy-Pvt.-Ltd.&ti=Junior+User+Interface+Designer&vjs=3); next check24December.
+- **unresolved** [Junior UI/UX Designer](https://in.indeed.com/rc/clk?jk=e151b650f5d86ee4&fccid=4ff2bbcfbbbab3e9&cmp=Veuz-Concepts&ti=Junior+User+Interface+Designer&vjs=3); next check24December.
+- **excluded** [Jr. UI/UX Designer](https://in.indeed.com/rc/clk?jk=63238be27921fe56&fccid=70e7b1660271006c&cmp=App-Deft&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **excluded** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=fb71cc0bdac34728&fccid=816ede4edccfb6cf&cmp=SpiceTech-IT-Solutions&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **excluded** [Junior UI/UX Designer](https://in.indeed.com/rc/clk?jk=f6e67892a28f7c9f&fccid=bac43f1d57c95f58&cmp=New-media-Guru-Pvt.-Ltd&ti=Junior+User+Interface+Designer&vjs=3); next check24December.
+- **unresolved** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=61114bebfc7ca71f&fccid=b503f7d0396d499a&cmp=Codeflix-Web-LLP&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=c89d3b2325faa265&fccid=9be859143cf9d454&cmp=ITP-Software-India-Pvt-Ltd&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=a643b850a973fd12&fccid=959442a1f6605ee9&cmp=Violet-Infosystems-Private-Limited&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [UI UX Designer](https://in.indeed.com/rc/clk?jk=a559188d2db0fd3a&fccid=bddd218f3c4f6f22&vjs=3); next check24December.
+- **unresolved** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=2ac3de89ece59bec&fccid=edfb4891065a6980&cmp=Skill-Learning-Academy&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [UI/UX & Graphic Designer](https://in.indeed.com/rc/clk?jk=eeb8bfbea3b6d53e&cmp=Expressdaak-Technologies-Pvt-Ltd&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=637ae45de6c3610d&fccid=ba4d1fb995199d43&cmp=Probit-Plus-Pvt-Ltd&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **excluded** [UI/UX Designer](https://in.indeed.com/rc/clk?jk=e60816194dff282c&cmp=Diksha-Elite-Academy&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [UI & UX Designer](https://in.indeed.com/rc/clk?jk=81516b0f15040408&fccid=79c555e1624eb879&cmp=Merida-Tech-Minds-Pvt-Ltd&ti=Ux/ui+Designer&vjs=3); next check24December.
+- **unresolved** [Flyo.ai Product Design Intern](https://flyo.ai/en/careers); next check24December.
+- **unresolved** [Flyo original author post 16 December](https://www.linkedin.com/posts/chiraggadhvi7272_productdesign-internships-hiring-activity-7538861502133501952-WdeK); next check24December.
+- **unresolved** [Flyo still hiring 18 December](https://www.linkedin.com/posts/chiraggadhvi7272_productdesign-internships-hiring-activity-7539568956521549824-_iJi); next check24December.
+- **unresolved** [reelOn HR original internship post 19 December](https://www.linkedin.com/posts/sai-krishna-rohit-veldi_hiring-internship-uiuxintern-activity-7540021102908116992-TcS8); next check24December.
+- **unresolved** [Veuz Concepts native careers inventory](https://careers.veuzconcepts.com); next check24December.
+- **unresolved** [Kaizenith UI/UX Designer](https://kaizenithtechnologies.com/careers/ui-ux-designer); next check24December.
+- **duplicate** [Pixster existing junior role](https://www.pixsterstudio.com/jobs-opening/jr-product-designer) — existing `careers-pixster-junior-product-designer`; next check24December.
+- **historical** [Honeywell existing requisition 162363](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162363) — existing `careers-honeywell-ux-intern-162363`; next check24December.
+
+---
+
 ## 22 December — connector research; publication blocked
 
 This is a partial research handoff, not a completed daily refresh. The selected Cloud environment reported a startup configuration-capability failure. A normal shell probe returned “Selected environment … is unavailable”; a later provider status said running/connected, but a second shell probe remained unavailable. No environment configuration, schedule, task, assistant or session was changed. GitHub read/write tools remain available. The versioned social generator, discovery_audit.py, audit_deadlines.py, supported exports, build/tests and UI checks could not run. No feed/export data was edited and no production deployment was requested. The last independently verified production data remains 21 December commit `0beba3f9660bdbeb29fce663d2bd030378af7378`.
