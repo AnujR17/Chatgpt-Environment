@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T03:11:49Z",
-  "summary": "No independent or private attached 1 RK or 1 BHK passed all checks in either budget tier. In-budget ads lacked dated availability confirmation, including a furnished ad in Vastrapur and a semi-furnished ad in Naranpura.",
+  "checkedAt": "2026-12-24T03:19:09Z",
+  "summary": "No independent or private attached 1 RK or 1 BHK passed all checks at either budget tier. In-budget Magicbricks ads lacked dated availability. The accessible ₹12,000 semi-furnished 99acres ad in Ghatlodiya was for families only.",
   "listings": [],
   "sources": [
     {
       "name": "Magicbricks",
       "initials": "MB",
       "status": "Public pages",
-      "note": "Checked Sattadhar, Ghatlodiya, Chandlodiya, Sola, Hebatpur, Gota, Ognaj, Jagatpur, Shilaj, Bhadaj, Memnagar, Thaltej and Bodakdev. In-budget ads on original pages lacked a dated availability check. Other Chandlodiya and Jagatpur ads were above the rent ceiling.",
+      "note": "Checked Science City Road, Ghatlodiya, Sattadhar, Chandlodiya, Sola, Hebatpur, Gota, Ognaj, Jagatpur, Bhadaj, Shilaj, Thaltej, Memnagar, Bodakdev, Vastrapur and the SG Highway corridor. Opened in-budget listings and a new Ghatlodiya ad. The in-budget listings lacked dated availability confirmation and the new ad was over budget.",
       "url": "https://www.magicbricks.com/1-bhk-flats-for-rent-in-ahmedabad-price-5000-to-10000-pppfr"
     },
     {
       "name": "Housing.com",
       "initials": "H",
       "status": "Access restricted",
-      "note": "The Science City and Gota search pages and individual rentals in Ghatlodiya, Thaltej and Gota returned HTTP 406.",
+      "note": "Science City, Sola, Ghatlodiya and Gota search pages and individual Ghatlodiya, Gota and Thaltej ads returned HTTP 406.",
       "url": "https://housing.com/rent/1rk-flats-for-rent-in-science-city-ahmedabad-C1P1x93dihvdn0tl9tc"
     },
     {
       "name": "99acres",
       "initials": "99",
-      "status": "Browser access needed",
-      "note": "The public Ghatlodiya, Sola, Gota and SG Highway search pages showed a CAPTCHA.",
+      "status": "Some pages restricted",
+      "note": "Ghatlodiya search results were accessible. Individual studio listings and searches for SG Highway, Gota and Thaltej showed a CAPTCHA. An accessible ₹12,000 1 BHK was listed for families only.",
       "url": "https://www.99acres.com/rooms-for-rent-in-gota-ahmedabad-north-5-thousand-to-10-thousand-ffid"
     },
     {
