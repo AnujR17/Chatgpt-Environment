@@ -1,3 +1,142 @@
+## 24 December 2026 — junior-first research; publication still blocked
+
+This is a partial research handoff, not a completed daily refresh. The selected executor `953c23977e888191a161d3c3168f8024` reported failure: "failed to query executor configuration capabilities". The Cloud provider connector described the older encoded instance as offline/starting, which does not establish readiness of the selected machine. Public research and GitHub connectors remained usable; no environment-setting change or replacement instance was requested.
+
+**No feed publication:** jobs.json,review-queue.json,companies.json,sources.json,public ledger/plan,exports and UI are unchanged. No production deployment for this documentation-only update. The previous verified data publication remains the historical21December commit `0beba3f9660bdbeb29fce663d2bd030378af7378`; this is not a new verification of live production bytes.
+
+Required Python social-plan execution, discovery_audit.py, structured deadline preflight, supported CSV/Excel generation and application build could not run. Their source/workflow was read. Manual queries were executed and recorded, but must not be described as an executed generated plan. JavaScript accounting is provisional; no supported audit PASS or complete research pass is claimed.
+
+### Junior / fresher — new pending roles
+
+1. **Coremacasia Technologies — UI/UX Designer, fresher, work from home (India listing).** [Exact current Internshala1798002572](https://internshala.com/job/detail/fresher-remote-ui-ux-designer-job-at-coremacasia-technologies1798002572?referral=similar_post_detail_page) gives **INR500,000–1,000,000/year annual CTC**, **no experience required**, five openings, five-day week and **apply by22January2027**. Actual responsibilities cover flows/layouts, Figma or Sketch wireframes/prototypes/high-fidelity UI, Photoshop assets, usability feedback and developer implementation review. The [employer's board profile](https://internshala.com/company/coremacasia-technologies-1637046017/) lists the same role as actively hiring; its Kolkata base does not make this advertised work-from-home role on-site Kolkata. The source says "Posted today"; no canonical original publication timestamp was independently verified, so postedAt stays null in the pending proposal. The linked nativewebsite http://coremacasia.com / https://coremacasia.com returned tool invalid_url; native vacancy/acceptance is unverified. The published application route renders sign-up, not submission acceptance. **Next25December:** verify original employer intake, current-student/full-time/immediate joining, fixed-variable/probation CTC and written paid/no-fee employment terms. Proposed held ID `internshala-coremacasia-uiux-fresher-1798002572` is not yet inserted; annual CTC is not a stipend or received offer.
+2. **Maayasthra — UI/UX Designer, remote advert with a native hybrid conflict.** [Current Internshala1797655506](https://internshala.com/job/detail/remote-ui-ux-designer-job-at-maayasthra1797655506?referral=similar_post_detail_page) gives **INR400,000–900,000/year CTC**, four openings, five-day week, immediate start and **apply by18January2027**. The body explicitly says minimum1year **"can be overlooked if you have a strong portfolio"**, while the board Who can apply still has a1-year gate. This supports conditional portfolio-based graduate consideration, not invented professional years or guaranteed eligibility. Requirements emphasise advanced Figma, websites/landing pages/marketing funnels, structured interaction flows, developer handoff and AI-assisted workflows. [Native careers](https://maayasthra.com/careers) says **"All hybrid"** and lists separate bands; do not transfer a native band or assume it is the same remote requisition. Employer identity corroborated through the exact board's published website link, native site and company page. **Next25December:** resolve remote/hybrid, exact requisition identity, portfolio waiver, current-student/full-time/joining and written salary terms. Proposed held ID `internshala-maayasthra-uiux-1797655506`, not published. Keep distinct from [old1791521365](https://internshala.com/job/detail/fresher-remote-ui-ux-designer-job-at-maayasthra1791521365), explicitly applications closed/applyby16October despite stale Fresher/Actively hiring labels. No reopening inferred.
+3. **Greendzine Technologies — Brand & Experience Design, Product development Trainee Program (PTP).** [Original employer Zoho395901000025869045](https://careers.greendzine.in/jobs/Careers/395901000025869045/Brand-Experience-Design---Product-development-Trainee-Program-PTP-?source=CareerSite) verifies **opened22December2026**, **0–1year**, one position, Bangalore South, a **12-month trainee programme** and domestic/international travel. This is a conditional employment-trainee alternative, not a monthly-stipend internship match. Original fixed monthly compensation is degree-specific:
+   - Bachelor holders: **INR25,000/month first3months; INR30,000/month afterward**.
+   - Master holders: **INR30,000/month first3months; INR40,000/month afterward**.
+   - Separate performance incentives are conditional; the first-three-month band mentions incentives while another paragraph says incentives become applicable only after the initial3months. Clarify that contradiction. Possible permanent conversion **up to10LPA** is conditional future employment, not current guaranteed annual pay.
+   Required bachelor's/master's degree in listed design disciplines **or equivalent**, plus visual/branding, UIUX, Figma/Adobe, motion/video, packaging/print and travel capabilities. Do not assume an ongoing degree is a completed master's or invent design-degree equivalence. **Next25December:** confirm completed-degree/equivalent/current-student eligibility,12-month attendance/travel, programme employment/no-fee status and fixed/incentive contract. Target Date28February2027 is an ATS target, not an established applicant deadline. Proposed held ID `careers-greendzine-design-ptp-395901000025869045`; not inserted. LinkedIn4505927965 and the native source describe the same specific programme; Indeed372a6f66977bf401 detail returned401, so its index range is not the pay authority.
+
+**No automatic fresher match from labels:** Vexynta4506107609/4505998826 require minimum3years professional experience and explicitly say internships/projects do not replace it. NNE4503853715 requires3years; KodeKloud4502358778 is Mid-Level/3–6years. Foiwe4505110448 is graphic/illustration/marketing-oriented with2+years despite Entry level. Original Aeroqube68939 is Noida office; EduRankAI associate role is on-site Kolkata; Bask Health Junior UX Researcher is USA Only. Smartsheet8441353 index requires2+years and native/detail attempts404. No stronger salary or Junior/ProductDesignerI title overrides these body/geography requirements.
+
+**Other junior evidence:** [DataVinci1796046965](https://internshala.com/job/detail/remote-ui-ux-designer-job-at-datavinci-private-limited1796046965?referral=similar_post_detail_page) is remote but requires minimum1year without explicit internship credit; compensation **INR25,000/month during3-month probation, then INR600,000/year only if cleared**. Keep periods/conditions separate. GoProtoz Cutshort0–1.5remote2–3.5LPA advert is explicitly20July2023; current intake not established. ALTRD exact0–2/internship/project-friendly Bangalore page says **not accepting applications**. Moonfire exact paid2.5–4LPA trainee remains explicitly postponed/no longer accepting; preserve its already-closed stable ID. StudioSitara original1795421994 says applications closed/applyby23December and minimum1year; GullyHire0–1/current labels do not override it. These are exclusions/historical awareness, not new active cards.
+
+### Internships — independent discovery and pending follow-through
+
+- **New pending: Papigen, UI/UX Design Intern.** [Exact PyjamaHR445733](https://jobs.pyjamahr.com/papigen/ui-ux-design-intern-1) confirms title, **Remote India** and **0–2years**. Normal render is incomplete and its published application destination404. [Remotive6957922](https://remotive.com/remote/jobs/design/ui-ux-design-intern-6957922) reports **INR10,000/month**; indexed exact ATS text reports3–6months, and the copy accepts personal/student portfolio work. Full original compensation/current cohort/no-fee terms are not yet established: pending payMin/payMax remain null, rather than treating a mirror as a confirmed original stipend. Native Papigen jobs/careers are generic. [Naukri exact231226504639](https://www.naukri.com/job-listings-ui-ux-design-intern-papigen-private-limited-remote-0-to-2-years-231226504639) is indexed with23December/one-day labels, but original detail fetch is blocked; those labels and Remotive first-discovered timestamps do not establish original employer publication. **Next25December:** obtain the complete original ATS description, accepting route, guaranteed monthly pay≥10k, student/duration/hours and paid/no-fee terms. Proposed held ID `careers-papigen-uiux-intern-445733`, not published.
+- **Rechecked, not new today:** Flyo.ai native careers still lists Hyderabad on-site,6months,20–40k/month; original author posts16/18December remain within14days. Legacy route still says closed; current form asks2–3minute face-visible video, versus original social30–60second work/introduction brief. Resolve route/video/student/ASAP joining and written terms before upgrading. reelOn HR original19December still gives Hyderabad,6months,15k/month; student/joining/attendance/no-fee checks remain pending. Both were discovered23December and remain uninserted; do not call them new24December or reset original dates.
+- Xander4504675944 and ThinkNovaa4504671179 offer only **up to10k,performance-based** for3-month remote programmes. A guaranteed10k/month floor and fee-free terms are not established. MakerVerse4505499235 is CAD/BOM/DFM physical product design, outside the requested digital UX scope. No unsuitable role is added to fill a source quota.
+- TheInterviews remains existing stable `careers-theinterviews-product-design-intern-ux-accessibility`, not new. Honeywell162363's23December original **"This job is no longer available"** remains prior evidence for pending retirement; today's fetch is empty. No feed retirement was performed today, and an empty page alone would not prove closure.
+
+### Company suggestions — pending, not published
+
+Four genuinely new role/employer profiles are prepared outside Git, absent from the baseline230roles/441companies. Suggested **Possible** for Coremacasia (software/services/product context, nativeaccess and employment terms incomplete), Maayasthra (native UX/digital studio with remote/hybrid conflict), Greendzine (electric-mobility product company, paid long trainee programme with degree/travel constraints), and Papigen (staffing/IT services; exact intern description/intake/pay incomplete). These are editable preference/evidence suggestions, not hiring probabilities or offers. No company tier or role requirement ID changed publicly today. Public company contact routes retain their actual purpose; no guessed recruitment email.
+
+### Coverage, accounting and resume actions
+
+**87 actual unique queries**, with broad new-employer junior discovery first and separate internship discovery, then bounded employer/role/author follow-through and due retries before final named targets. Sources include original careers/ATS, Indeed,Naukri,X,LinkedIn Jobs versus Posts/Updates,YC/Work at a Startup,Wellfound,Cutshort,Unstop,Internshala,Instahyre,Prosple,Peerlist,Hirist,Foundit,Apna,Shine,Freshersworld,AICTE,Himalayas,WWR,RemoteOK,Remotive,Remote.co,WorkingNomads,HN and startup maps. Grouped queries establish targeted index coverage only, not full direct access to every source.
+
+LinkedIn public signed-out run collected **25cards**, a first-page sample; body checks subsequently rejected several experience mismatches. Relative card ages are not original timestamps. **Indeed first-page fetch was bot-blocked twice** under the current supported workflow; no signed-out browser workaround or authenticated profile was used. This differs from23December's15-card sample and must not inherit its freshness. Naukri remains index-limited; Papigen detail blocked. X queries are public index samples; no signed-in feed or original publication verification inferred. StartupMap/StartupBlink/Indian Startup Map query and Pune design-page check yielded directory/reference context, not a vacancy; the detailed map had account/paid limits. HN December thread was read with bounded term sampling, not every comment verified: MANI's UIUXDesignFellow is equity-only1.5–5%/12–20hours, with India/eligible-country ambiguity, not a verified paid internship.
+
+Every-pass Onething/HireDesigners/Devoq and Brahmaverse/Brahmaa.ai/Fastor7/Abhinav,Snapdeal/Navya/Prateek were separately queried, with dated Posts and company/X variants plus boAt/TechMahindra/BORN rotations. Onething current careers empty/company blocked; do not report no openings. HireDesigners21December UXStrategist post requires5years; client unnamed. Abhinav19November original is older than14days/GurugramWFO, distinct12October deadline history and3+Jobs4468586366. Alias/parent wording is sourced hiring context, not independent legal proof. Snapdeal Prateek18February original explicitly not accepting; Navya portfolio/profile result is not a role. No new NCR-wide exception. Devoq native still lists Ahmedabad internship-to4years with no commercial experience for interns; pay/cohort unknown.
+
+Whole-board permitted-source maintenance observed **167 distinct primary URLs:113 readable responses or shells,54 access errors**. This does not recertify every requirement/pay/current intake. Three batches initially hit the150URLs/minute limit with15–16second reset and were retried after reset; each source counts once. No new explicit closure was found in today's retained active-source responses. Prior Honeywell closure still needs supported retirement. A10-URL due-retry batch plus23December pending follow-through ran before final named-target queries; the1256due-ledger backlog was not exhausted.
+
+Actual87 search responses and the25-card board result were saved **exactly outside Git** in a personal private Page, with both blocked Indeed receipts,75 selected source extracts/errors (explicitly marked excerpts, not claimed byte-for-byte full fetch receipts),10due URL receipts,167 source observations and four structured held-role proposals. Read-back verified all87 exact responses and the board receipt. **367 provisional supplied-corpus decisions:**227unresolved,66not_role,15duplicate,48historical,11excluded. Every unresolved decision has a next action/check for25December. Existing discovery/job IDs are retained; new local accounting IDs require the supported source-hash adapter before ledger insertion. Irrelevant personal profiles/CVs/contact aggregates/reference noise stays outside public data. No raw receipts or private applicant context committed.
+
+**Resume25December:** retrieve the private archived receipts and pending proposals; losslessly adapt structured JSON results into the versioned auditor's expected receipt text outside Git, run discovery_audit.py including all supplied keyword matches and additional manual sources, reconcile omissions/errors and preserve stable IDs. Run the required Python deadline preflight; resolve pending held additions and Honeywell retirement with source history; regenerate supported CSV/Excel,validate/build and review the data diff. Only after changed public feeds are committed should the exact topic commit be deployed to the existing production project/default scope; verify READY and live bytes. No applications,messages,memory writes,private browser access,main/UI/task/schedule/environment-setting changes.
+
+### Actual query register —24December2026
+
+- `dec24-junior-8`: "UI UX designer trainee" "India" paid full time
+- `dec24-junior-13`: "junior UX" India site:wellfound.com/jobs
+- `dec24-junior-10`: "junior product designer" India site:boards.greenhouse.io OR site:job-boards.greenhouse.io
+- `dec24-junior-11`: "junior product designer" India site:jobs.lever.co -jobgether
+- `dec24-junior-14`: "junior product designer" India site:in.indeed.com/viewjob
+- `dec24-junior-4`: "junior UX designer" "India" "remote" careers salary
+- `dec24-junior-19`: "design trainee" paid India careers
+- `dec24-junior-6`: "junior UX researcher" (India OR remote) careers -site:linkedin.com/in/
+- `dec24-junior-3`: "associate product designer" ("0-2" OR "0–2" OR "internship") India careers
+- `dec24-junior-9`: "junior product designer" India site:jobs.ashbyhq.com
+- `dec24-junior-7`: "user researcher" (graduate OR "0-1" OR "0–2") India hiring
+- `dec24-junior-15`: "UI UX fresher" (remote OR Gujarat OR Pune OR Bengaluru) site:naukri.com/job-listings
+- `dec24-junior-0`: "junior product designer" "India" ("salary" OR "₹" OR "LPA") careers -site:linkedin.com -site:glassdoor.co.in
+- `dec24-junior-17`: "UX researcher" (junior OR intern) hiring site:linkedin.com/posts/ after:2026-12-10 before:2026-12-25
+- `dec24-junior-18`: ("UIUX" OR "UX UI") (junior OR fresher) hiring site:x.com after:2026-12-10 before:2026-12-25
+- `dec24-junior-1`: "product designer" ("0-1" OR "0–1" OR "fresh graduates") "remote" India careers
+- `dec24-junior-12`: "junior" "designer" "India" site:workatastartup.com/jobs OR site:ycombinator.com/companies
+- `dec24-junior-5`: "interaction designer" (fresher OR graduate OR "0-2") (India OR Bengaluru OR Pune OR Ahmedabad)
+- `dec24-junior-16`: "junior product designer" hiring site:linkedin.com/posts/ after:2026-12-10 before:2026-12-25
+- `dec24-junior-2`: "product designer I" "India" careers -senior
+- `dec24-intern-7`: site:x.com ("product design intern" OR "UX intern") hiring India after:2026-12-10 before:2026-12-25
+- `dec24-intern-0`: "product design intern" hiring India remote stipend
+- `dec24-intern-1`: "UX research intern" hiring India
+- `dec24-intern-6`: site:linkedin.com/feed/update/ ("design intern" OR "UX internship") India
+- `dec24-intern-5`: site:linkedin.com/posts/ "product design intern" after:2026-12-10 before:2026-12-25
+- `dec24-intern-2`: "UI UX" (trainee OR apprentice) India hiring
+- `dec24-intern-3`: ("product design" OR "UX research") (intern OR internship) (referral OR PPO)
+- `dec24-intern-4`: ("product design intern" OR "UX research intern") ("forms.gle" OR "docs.google.com/forms")
+- `dec24-broad-13`: "product designer" "0–1" "Wisemonk" careers
+- `dec24-broad-11`: "UI UX designer" graduate "India" site:jobs.zoho.in OR site:keka.com/careers
+- `dec24-broad-12`: "UX design trainee" "EOV" careers
+- `dec24-broad-10`: "junior designer" "remote" "India" "portfolio" "salary" -site:linkedin.com/in/ -site:glassdoor.co.in
+- `dec24-broad-1`: (site:remotive.com OR site:remote.co OR site:workingnomads.com) "designer" "India" (junior OR intern)
+- `dec24-broad-8`: "junior product designer" ("0-2" OR "0–2" OR "0-1") "Bengaluru" salary -site:linkedin.com/in/ -site:glassdoor.co.in
+- `dec24-broad-9`: "UI UX designer" "fresher" ("₹" OR "LPA") (Pune OR Hyderabad OR Gandhinagar OR Goa) careers -site:glassdoor.co.in
+- `dec24-broad-6`: (site:freshersworld.com OR site:internship.aicte-india.org OR site:internshala.com) ("UX" OR "product design") (intern OR fresher) stipend
+- `dec24-broad-0`: (site:himalayas.app OR site:weworkremotely.com OR site:remoteok.com) (junior OR graduate) "designer" "India"
+- `dec24-broad-7`: (site:startupmap.in OR site:startupblink.com OR "Indian Startup Map") (SaaS OR design OR product) (Gujarat OR Pune OR Kerala)
+- `dec24-broad-4`: (site:in.prosple.com OR site:peerlist.io/company OR site:hirist.tech) (junior OR intern) (UX OR "product design")
+- `dec24-broad-5`: (site:foundit.in OR site:apna.co/job OR site:shine.com/jobs) (fresher OR "0 - 1") "UX" designer
+- `dec24-broad-3`: (site:cutshort.io/job OR site:unstop.com OR site:instahyre.com) (fresher OR junior) (UX OR "product designer")
+- `dec24-broad-2`: site:news.ycombinator.com "Who is hiring" "December 2026" (design OR UX) remote India
+- `dec24-follow-6`: "Upcurve" "UI UX Designer Trainee" salary
+- `dec24-follow-7`: "Papigen" "UI/UX Design Intern" stipend
+- `dec24-follow-2`: "Smartsheet" "Product Designer I" "8441353" experience
+- `dec24-follow-0`: "GoProtoz" "Junior UX Designer" salary careers
+- `dec24-follow-1`: "100.keka.com" "UI/UX" "170616"
+- `dec24-follow-4`: "junior product designer" "0-2" "India" "₹" -site:glassdoor.co.in -site:linkedin.com/in/
+- `dec24-follow-3`: "UI/UX Designer" "fresher" "₹" "remote India" careers -site:glassdoor.co.in
+- `dec24-follow-5`: "Advertflair" UI UX careers
+- `dec24-newemployer-1`: "Studio Sitara" design official careers
+- `dec24-newemployer-5`: "Smartsheet" "8441353" "2+"
+- `dec24-newemployer-0`: "Studio Sitara" "UI/UX Designer" salary remote
+- `dec24-newemployer-6`: "Wisemonk" "Associate Product Designer" "0"
+- `dec24-newemployer-3`: "Papigen" "UI/UX Design Intern" site:linkedin.com/posts/
+- `dec24-newemployer-2`: "Papigen" careers "UI/UX"
+- `dec24-newemployer-4`: "Advertflair" "UI/UX Designer" "0" careers
+- `dec24-adaptive-1`: "Coremacasia Technologies" official
+- `dec24-adaptive-0`: "Coremacasia Technologies" "UI/UX" careers
+- `dec24-adaptive-3`: "Papigen" "UI/UX Design Intern" "10000"
+- `dec24-adaptive-2`: "Greendzine" "Brand" "PTP" stipend careers
+- `dec24-adaptive-5`: "Studio Sitara" "UI/UX" "23" December
+- `dec24-adaptive-4`: "Data Eminence" "UI/UX Designer" careers
+- `dec24-native-2`: "Coremacasia" "UI/UX Designer" "5,00,000"
+- `dec24-native-0`: "Maayasthra" "UI/UX designer" "4,00,000"
+- `dec24-native-3`: "Greendzine" "Brand & Experience Design"
+- `dec24-native-1`: "Maayasthra" official careers
+- `dec24-native-4`: "Papigen" "UI/UX Design Intern" site:jobs.pyjamahr.com
+- `dec24-native-6`: "Maayasthra" hiring site:linkedin.com/posts/ after:2026-12-10 before:2026-12-25
+- `dec24-native-5`: "Coremacasia Technologies" hiring site:linkedin.com/posts/ after:2026-12-10 before:2026-12-25
+- `dec24-target-10`: site:x.com (Brahmaverse OR Brahmaa.ai OR Fastor7) design hiring
+- `dec24-target-11`: site:linkedin.com/posts/ "Snapdeal" "Product Design Intern" after:2026-12-10 before:2026-12-25
+- `dec24-target-6`: "Brahmaverse AI" "UI UX" hiring
+- `dec24-target-0`: site:linkedin.com/posts/ "Onething Design" (intern OR hiring) after:2026-12-10 before:2026-12-25
+- `dec24-target-15`: "Devoq Design" UI UX internship careers
+- `dec24-target-9`: site:linkedin.com/posts/ "Abhinav Kumar Dwivedi" (design OR hiring)
+- `dec24-target-4`: site:linkedin.com/company/ "HireDesigners" internship
+- `dec24-target-12`: site:linkedin.com/posts/ "Navya Grover" hiring design
+- `dec24-target-16`: site:linkedin.com/posts/ ("boAt" OR "BORN XDS" OR "Tech Mahindra") (design OR UX) (intern OR junior) after:2026-12-10 before:2026-12-25
+- `dec24-target-8`: "Fastor7 Technology" (UX OR design) careers
+- `dec24-target-14`: site:x.com "Snapdeal" "design" (intern OR hiring)
+- `dec24-target-3`: site:linkedin.com/posts/ "HireDesigners" (UX OR UI OR product) hiring after:2026-12-10 before:2026-12-25
+- `dec24-target-13`: site:linkedin.com/posts/ "Prateek Dayal" hiring design
+- `dec24-target-7`: "Brahmaa.ai" (UX OR design) (hiring OR intern)
+- `dec24-target-5`: site:x.com "HireDesigners" (intern OR hiring)
+- `dec24-target-1`: site:linkedin.com/company/ "Onething Design" internship after:2026-12-10 before:2026-12-25
+- `dec24-target-2`: site:x.com "Onething Design" (intern OR hiring)
+
+---
+
 ## 23 December 2026 — connector research saved; feed publication blocked
 
 Junior / fresher remains the primary discovery track, with independently researched internships. This is a partial research handoff, not a completed daily refresh. The selected Cloud executor explicitly failed startup with "failed to query executor configuration capabilities"; shell execution is unavailable. Public-source connectors and GitHub remained usable. No environment, schedule, UI or main-branch change was made.
